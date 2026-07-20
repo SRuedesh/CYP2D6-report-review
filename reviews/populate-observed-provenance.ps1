@@ -49,9 +49,9 @@ function Get-StudySignature {
     return $null
   }
 
-  $author = (Normalize-Text $match.Groups['author'].Value) -replace '\s+.*$', ''
+  $author = (Normalize-Text ($match.Groups['author'].Value)) -replace '\s+.*$', ''
   if ($aliases.ContainsKey($author)) {
-    $author = Normalize-Text $aliases[$author]
+    $author = Normalize-Text ($aliases[$author])
   }
 
   return [pscustomobject]@{
@@ -62,6 +62,10 @@ function Get-StudySignature {
 
 function Get-ObservedDose {
   param([string]$ObservedDataId)
+
+  if ($ObservedDataId -match '\d+(?:[_/]\d+)+\s*mg') {
+    return $null
+  }
 
   $match = [regex]::Match($ObservedDataId, '(?<dose>\d+(?:\.\d+)?)\s*mg(?:\s*/\s*kg)?', 'IgnoreCase')
   if ($match.Success) {
@@ -74,9 +78,6 @@ function Get-ObservedN {
   param([string]$ObservedDataId)
 
   $match = [regex]::Match($ObservedDataId, '\bn\s*=\s*(?<n>\d+)', 'IgnoreCase')
-  if (-not $match.Success) {
-    $match = [regex]::Match($ObservedDataId, '(?:fasted|fed)\s*\((?<n>\d+)\)', 'IgnoreCase')
-  }
   if ($match.Success) {
     return [int]$match.Groups['n'].Value
   }
@@ -141,6 +142,24 @@ function Get-FedState {
     return 'Fed'
   }
   return 'Not reported in source clinical table'
+}
+
+function Get-ObservedFrequency {
+  param([string]$ObservedDataId)
+
+  if ($ObservedDataId -match '(?<![A-Za-z])(?:b\.i\.d\.|bid)(?![A-Za-z])') {
+    return 'Twice daily'
+  }
+  if ($ObservedDataId -match '(?<![A-Za-z])(?:t\.i\.d\.|tid)(?![A-Za-z])') {
+    return 'Three times daily'
+  }
+  if ($ObservedDataId -match '(?<![A-Za-z])(?:q\.i\.d\.|qid)(?![A-Za-z])') {
+    return 'Four times daily'
+  }
+  if ($ObservedDataId -match '(?<![A-Za-z])(?:q\.d\.|qd)(?![A-Za-z])') {
+    return 'Once daily'
+  }
+  return ''
 }
 
 function Convert-Formulation {
@@ -268,16 +287,45 @@ function Get-TableMetadata {
 }
 
 function Get-TableDose {
-  param([string]$Format, [string]$Entry)
+  param([string]$Format, [string]$Entry, [string]$ObservedDataId)
 
   switch ($Format) {
-    'Quinidine' { $match = [regex]::Match($Entry, '^\S+\s+(?<dose>\d+(?:\.\d+)?)') }
+    'Quinidine' {
+      if ($ObservedDataId -match 'quinidine base') {
+        $match = [regex]::Match($Entry, '^\S+\s+(?<dose>\d+(?:\.\d+)?)')
+      } else {
+        $match = [regex]::Match($Entry, '^(?<dose>\d+(?:\.\d+)?)')
+      }
+    }
     default { $match = [regex]::Match($Entry, '^(?<dose>\d+(?:\.\d+)?)') }
   }
   if ($match.Success) {
     return [double]::Parse($match.Groups['dose'].Value, [Globalization.CultureInfo]::InvariantCulture)
   }
   return $null
+}
+
+function Test-TableCypMatch {
+  param([string]$ObservedGroup, [string]$Entry)
+
+  if ([string]::IsNullOrWhiteSpace($ObservedGroup) -or $ObservedGroup -eq 'Not declared') {
+    return $false
+  }
+
+  $scoreMatch = [regex]::Match($ObservedGroup, '^AS=(?<score>\d+(?:\.\d+)?)$', 'IgnoreCase')
+  if ($scoreMatch.Success) {
+    $score = [regex]::Escape($scoreMatch.Groups['score'].Value)
+    return $Entry -match "AS\s*=\s*$score(?:\*|\b)"
+  }
+
+  switch ($ObservedGroup.ToUpperInvariant()) {
+    'PM' { return $Entry -match '\bPM\b' }
+    'NM' { return $Entry -match '\bNM\b' }
+    'EM' { return $Entry -match '\b(?:EM|NM)\b' }
+    'IM' { return $Entry -match '\bIM\b' }
+    'UM' { return $Entry -match '\bUM\b' }
+    default { return $false }
+  }
 }
 
 function Get-TableN {
@@ -322,7 +370,19 @@ foreach ($configuration in $tableConfigurations) {
   $rows = @(Import-Csv -LiteralPath $provenancePath)
 
   foreach ($row in $rows) {
-    $signature = Get-StudySignature $row.StudyLabel
+    if ($row.SourceFile -eq $configuration.LiteratureFile) {
+      $row.SourceFile = ''
+      $row.SourceSHA256 = ''
+      $row.SourceLocation = ''
+      $row.Analyte = ''
+      $row.DoseRegimen = ''
+      $row.Population = ''
+      $row.Sex = ''
+      $row.FedState = ''
+      $row.ReviewStatus = 'Needs source and metadata confirmation'
+    }
+
+    $signature = Get-StudySignature ($row.StudyLabel)
     if (-not $signature) {
       $row.ReviewStatus = 'Source clinical-table match required'
       $results += [pscustomobject]@{ Repository = $configuration.Repository; ObservedDataId = $row.ObservedDataId; Match = 'No study signature'; SourceLocation = '' }
@@ -330,8 +390,8 @@ foreach ($configuration in $tableConfigurations) {
     }
 
     $candidates = @($tableEntries | Where-Object {
-      $normalizedEntry = Normalize-Text $_.Text
-      $normalizedEntry -match "\\b$([regex]::Escape($signature.Author))\\s+(?:et\\s+al\\s+)?$($signature.Year)\\b"
+      $normalizedEntry = Normalize-Text ($_.Text)
+      $normalizedEntry -match "\b$([regex]::Escape($signature.Author))\s+(?:et\s+al\s+)?$($signature.Year)\b"
     })
     if ($candidates.Count -eq 0) {
       $row.ReviewStatus = 'Source clinical-table match required'
@@ -339,23 +399,34 @@ foreach ($configuration in $tableConfigurations) {
       continue
     }
 
-    $observedDose = Get-ObservedDose $row.ObservedDataId
+    $discrepancies = [Collections.Generic.List[string]]::new()
+    $observedDose = Get-ObservedDose ($row.ObservedDataId)
     if ($null -ne $observedDose) {
       $doseMatches = @($candidates | Where-Object {
-        $tableDose = Get-TableDose $configuration.Format $_.Text
+        $tableDose = Get-TableDose $configuration.Format ($_.Text) ($row.ObservedDataId)
         $null -ne $tableDose -and [Math]::Abs($tableDose - $observedDose) -lt 0.001
       })
       if ($doseMatches.Count -gt 0) {
         $candidates = $doseMatches
+      } elseif (@($candidates | Where-Object { $null -ne (Get-TableDose $configuration.Format ($_.Text) ($row.ObservedDataId)) }).Count -gt 0) {
+        $discrepancies.Add('dose')
       }
     }
 
-    $observedN = Get-ObservedN $row.ObservedDataId
+    $observedN = Get-ObservedN ($row.ObservedDataId)
     if ($null -ne $observedN) {
-      $nMatches = @($candidates | Where-Object { (Get-TableN $configuration.Format $_.Text) -eq $observedN })
+      $nMatches = @($candidates | Where-Object { (Get-TableN $configuration.Format ($_.Text)) -eq $observedN })
       if ($nMatches.Count -gt 0) {
         $candidates = $nMatches
+      } elseif (@($candidates | Where-Object { $null -ne (Get-TableN $configuration.Format ($_.Text)) }).Count -gt 0) {
+        $discrepancies.Add('sample size')
       }
+    }
+
+    $observedCyp = Get-ObservedCypGroup ($row.ObservedDataId) ($row.CYP2D6Group)
+    $cypMatches = @($candidates | Where-Object { Test-TableCypMatch $observedCyp ($_.Text) })
+    if ($cypMatches.Count -gt 0) {
+      $candidates = $cypMatches
     }
 
     if ($candidates.Count -ne 1) {
@@ -365,18 +436,29 @@ foreach ($configuration in $tableConfigurations) {
     }
 
     $candidate = $candidates[0]
-    $metadata = Get-TableMetadata $configuration.Format $candidate.Text $row.Route $row.CYP2D6Group
+    $metadata = Get-TableMetadata $configuration.Format ($candidate.Text) ($row.Route) ($row.CYP2D6Group)
     $row.SourceFile = $configuration.LiteratureFile
     $row.SourceSHA256 = $sourceHash
     $row.SourceLocation = "$($configuration.SourceLocation), text extract line $($candidate.LineNumber)"
-    $row.Analyte = Get-Analyte $configuration.Repository $row.ObservedDataId
+    $row.Analyte = Get-Analyte $configuration.Repository ($row.ObservedDataId)
     $row.Route = $metadata.Route
     $row.Formulation = $metadata.Formulation
     $row.DoseRegimen = $metadata.DoseRegimen
     $row.Population = $metadata.Population
     $row.Sex = $metadata.Sex
-    $row.FedState = Get-FedState $row.ObservedDataId
-    $row.CYP2D6Group = Get-ObservedCypGroup $row.ObservedDataId $metadata.CYP2D6Group
+    $row.FedState = Get-FedState ($row.ObservedDataId)
+    $row.CYP2D6Group = Get-ObservedCypGroup ($row.ObservedDataId) ($metadata.CYP2D6Group)
+    $observedFrequency = Get-ObservedFrequency ($row.ObservedDataId)
+    if ($observedFrequency -and $metadata.DoseRegimen -notin @('Not reported in source clinical table', 'Multiple dose') -and $observedFrequency -ne $metadata.DoseRegimen) {
+      $discrepancies.Add('dose frequency')
+    }
+
+    if ($discrepancies.Count -gt 0) {
+      $row.ReviewStatus = "Clinical-table discrepancy: $($discrepancies -join ', ')"
+      $results += [pscustomobject]@{ Repository = $configuration.Repository; ObservedDataId = $row.ObservedDataId; Match = "Discrepancy ($($discrepancies -join ', '))"; SourceLocation = $row.SourceLocation }
+      continue
+    }
+
     $row.ReviewStatus = 'Complete'
     $results += [pscustomobject]@{ Repository = $configuration.Repository; ObservedDataId = $row.ObservedDataId; Match = 'Matched'; SourceLocation = $row.SourceLocation }
   }
