@@ -1,0 +1,45 @@
+table_id,title,pdf_page,line_number,text
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,1,AUClast Cmax
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,2,Study Compound Pred[
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,3,ng⋅h
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,4,] Obs[
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,5,ng⋅h
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,6,] Pred/Obs Pred[
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,7,ng
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,8,] Obs[
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,9,ng
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,10,] Pred/Obs Reference
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,11,ml ml ml ml
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,12,"PKPanelStudy,PM(AS=0) (E)-Clom 919.01 1095.56 0.84 27.00 44.53 0.61 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,13,"PKPanelStudy,PM(AS=0) (E)-4-OH-Clom 102.28 93.66 1.09 0.98 1.23 0.79 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,14,"PKPanelStudy,PM(AS=0) (E)-DE-Clom 3389.54 3473.88 0.98 29.59 27.34 1.08 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,15,"PKPanelStudy,PM(AS=0) (E)-4-OH-DE-Clom 61.68 62.33 0.99 0.47 0.44 1.09 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,16,"PKPanelStudy,IM(AS=0.5) (E)-Clom 401.77 422.50 0.95 20.81 26.89 0.77 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,17,"PKPanelStudy,IM(AS=0.5) (E)-4-OH-Clom 330.20 513.99 0.64 5.61 14.50 0.39 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,18,"PKPanelStudy,IM(AS=0.5) (E)-DE-Clom 741.34 446.69 1.66 14.89 14.86 1.00 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,19,"PKPanelStudy,IM(AS=0.5) (E)-4-OH-DE-Clom 610.91 562.68 1.09 8.39 7.63 1.10 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,20,"PKPanelStudy,IM(AS=0.75) (E)-Clom 344.04 136.73 2.52 19.30 9.96 1.94 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,21,"PKPanelStudy,IM(AS=0.75) (E)-4-OH-Clom 349.10 246.20 1.42 5.89 13.33 0.44 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,22,"PKPanelStudy,IM(AS=0.75) (E)-DE-Clom 575.65 102.23 5.63 12.62 6.39 1.98 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,23,"PKPanelStudy,IM(AS=0.75) (E)-4-OH-DE-Clom 556.31 226.19 2.46 7.89 8.01 0.98 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,24,"PKPanelStudy,IM(AS=1) (E)-Clom 168.98 89.54 1.89 14.93 8.53 1.75 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,25,"PKPanelStudy,IM(AS=1) (E)-4-OH-Clom 306.54 214.87 1.43 7.69 9.29 0.83 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,26,"PKPanelStudy,IM(AS=1) (E)-DE-Clom 187.42 79.09 2.37 6.88 2.59 2.66 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,27,"PKPanelStudy,IM(AS=1) (E)-4-OH-DE-Clom 348.35 161.70 2.15 7.62 4.92 1.55 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,28,"PKPanelStudy,NM(AS=2) (E)-Clom 101.66 82.93 1.23 12.20 10.82 1.13 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,29,"PKPanelStudy,NM(AS=2) (E)-4-OH-Clom 236.46 218.30 1.08 12.59 15.72 0.80 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,30,"PKPanelStudy,NM(AS=2) (E)-DE-Clom 53.16 58.47 0.91 4.09 4.50 0.91 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,31,"PKPanelStudy,NM(AS=2) (E)-4-OH-DE-Clom 185.45 193.74 0.96 7.81 7.49 1.04 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,32,"PKPanelStudy,UM(AS=3) (E)-Clom 75.53 66.21 1.14 10.74 7.72 1.39 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,33,"PKPanelStudy,UM(AS=3) (E)-4-OH-Clom 205.20 94.52 2.17 12.76 9.26 1.38 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,34,"PKPanelStudy,UM(AS=3) (E)-DE-Clom 32.98 23.91 1.38 3.05 1.93 1.58 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,35,"PKPanelStudy,UM(AS=3) (E)-4-OH-DE-Clom 120.44 74.07 1.63 6.01 4.21 1.43 [19]"
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,36,Mikkelsonetal. 1986 (E)-Clom 35.20 35.70 0.99 5.86 4.27 1.37 [1]
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,37,Milleretal. 2018 (E)-Clom 7484.01 5121.29 1.46 17.89 10.51 1.70 [4]
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,38,StudyRatioph. 1991 (E)-Clom 39.73 33.60 1.18 5.55 2.96 1.88 [2]
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,39,Wiehleetal. 2013(a) (E)-Clom 22.34 21.59 1.03 1.76 1.69 1.04 [3]
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,40,Wiehleetal. 2013(b) (E)-Clom 36.73 36.53 1.01 3.16 2.93 1.08 [3]
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,41,Wiehleetal. 2013(c) (E)-Clom 161.63 158.86 1.02 10.49 14.72 0.71 [3]
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,42,GMFE: 1.43 (1.01–5.63) GMFE: 1.41 (1.00–2.66)
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,43,(continued)
+Table S11,Table S11 Geometric Mean Fold Error (GMFE) of AUClast and Cmax DGI Predictions.,41,44,41

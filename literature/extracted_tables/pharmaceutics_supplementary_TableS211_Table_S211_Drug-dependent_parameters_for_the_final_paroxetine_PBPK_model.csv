@@ -1,0 +1,37 @@
+table_id,title,pdf_page,line_number,text
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,1,Parameter Unit Value Source Literature Reference
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,2,MW g/mol 329.37 Literature 329.37 [57]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,3,pKa (base) - 9.90 Literature 9.90 [1]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,4,Solubility (pH 4.5) mg/mL 7.31 Literature 7.31 [20]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,5,logP - 3.95 Literature 3.95 [1]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,6,f % 5.00 Literature 5.00 [19]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,7,u
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,8,CYP3A4 K µmol/L 4.70 Literature 4.70† [17]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,9,M
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,10,CYP3A4 k 1/min 1.01 Optimized 5.32 [17]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,11,cat
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,12,CYP2D6 K µmol/L 0.03 Literature 0.03† [17]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,13,M
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,14,CYP2D6 k EM 1/min 1.37 Optimized 9.70 [17]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,15,cat
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,16,CYP2D6 k PM 1/min 0.00 Assumed - [17]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,17,cat
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,18,Unspecific CL 1/min 1.37 Optimized - [17]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,19,hep
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,20,CYP2D6 K µmol/L 0.17 Optimized 0.32 [52]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,21,i
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,22,CYP2D6 k 1/min 0.17 Literature 0.17 [52]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,23,inact
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,24,CYP3A4 K µmol/L 4.48 Literature 4.48† [5]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,25,i
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,26,CYP3A4 k 1/min 0.01 Literature 0.01 [5]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,27,inact
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,28,GFR fraction - 1.00 Assumed - -
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,29,CR Weibull shape - 7.17 Optimized - -
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,30,"CR Weibull time min 276.35 Optimized - [9, 21]"
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,31,Partition coefficients - Diverse Calculated R&R [40]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,32,Cellular permeabilities cm/min 0.28 Calculated PK-Sim [18]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,33,Specific intestinal perm. cm/min 3.93E-05 Calculated 4.89E-04 [18]
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,34,"-: not given, †: in vitro values corrected for binding in the assay fu calculated according to [2]."
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,35,mic
+Table S2.1.1,Table S2.1.1 : Drug-dependent parameters for the final paroxetine PBPK model,5,36,5

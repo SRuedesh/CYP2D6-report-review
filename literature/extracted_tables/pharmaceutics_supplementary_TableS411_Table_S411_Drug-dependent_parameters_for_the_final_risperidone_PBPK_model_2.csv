@@ -1,0 +1,17 @@
+table_id,title,pdf_page,line_number,text
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,1,Parameter Unit Value Source Literature Reference
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,2,logP - 2.10 Literature 2.10 [24]
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,3,f % 29.00 Literature 29.00 [24]
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,4,u
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,5,Unspecific CL 1/min 0.08 Optimized 0.04 [24]
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,6,hep
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,7,P-gp K µmol/L 26.30 Literature 26.30 [24]
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,8,M
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,9,P-gp k 1/min 5.70E-03 Optimized 9.64E-03 [24]
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,10,cat
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,11,GFR fraction - 1.00 Assumed - -
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,12,Partition coefficients - Diverse Calculated R&R [40]
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,13,Cell permeabilities cm/min 7.69E-04 Calculated PK-Sim [18]
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,14,Specific intestinal perm. cm/min 3.53E-06 Calculated 3.53E-06 [18]
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,15,"-: not available, 9-HR: 9-hydroxyrisperidone, perm.: permeabilities."
+Table S4.1.1,Table S4.1.1 : Drug-dependent parameters for the final risperidone PBPK model,26,16,26

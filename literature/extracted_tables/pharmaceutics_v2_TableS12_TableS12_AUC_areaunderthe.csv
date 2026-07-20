@@ -1,0 +1,6 @@
+table_id,title,pdf_page,line_number,text
+TableS1.2,TableS1.2 AUC :areaunderthe,10,1,last
+TableS1.2,TableS1.2 AUC :areaunderthe,10,2,plasmaconcentration-timecurvecalculatedfromthefirsttothelastconcentrationmeasurement;
+TableS1.2,TableS1.2 AUC :areaunderthe,10,3,Cmax: maximumplasmaconcentration;DFI:drug–foodinteraction;fasted: fastedcondition;fed:
+TableS1.2,TableS1.2 AUC :areaunderthe,10,4,"fedcondition,M1:N-deacetylketoconazole;n:numberofstudyparticipants;unknown:unknown"
+TableS1.2,TableS1.2 AUC :areaunderthe,10,5,foodintake.

@@ -1,0 +1,25 @@
+table_id,title,pdf_page,line_number,text
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,1,Parameter Value Unit Source Literature Reference Description
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,2,MW 421.97 g/mol Literature 421.97 [34] Molecularweight
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,3,pKa(acid) 8.64 - Literature 8.64 [34] Aciddissociationconstant
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,4,pKa(base) 7.90 - Optimized 9.41 [34] Aciddissociationconstant
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,5,Solubility(pH6.5) 0.06 mg/ml Literature 0.06 [34] Solubility
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,6,"logP 5.50 - Optimized 5.31,5.64 [25,34] Lipophilicity"
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,7,"fu 0.45 % Optimized 0.6,1.33a [21,35] Fractionunbound"
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,8,CYP2D6Km→undef. 3.60 µmol/l Literature 3.60b [19] Michaelis-Mentenconstant
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,9,CYP2D6kcat→undef. 855.2c 1/min Optimized - - Catalyticrateconstant
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,10,"CYP3A4Km→(E)-4-OH-DE-Clom 3.40 µmol/l Literature 3.40b [17,18] Michaelis-Mentenconstant"
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,11,CYP3A4kcat→(E)-4-OH-DE-Clom 19.5 1/min Optimized - - Catalyticrateconstant
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,12,Unspec. hep. CL→undef. 23.78 1/min Optimized - - Eliminationfromplasma
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,13,(first-orderprocessintheliver)
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,14,GFRfraction 0.24 - Optimized - - Fractionoffiltereddrugintheurine
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,15,EHCcontinuousfraction 1.00 - Assumed - - Fractionofbilecontinuallyreleased
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,16,Partitioncoefficients Diversed - Calculated Berez. [36] Celltoplasmapartitioncoefficients
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,17,Cellularpermeability 2.23 cm/min Calculated PK-Sim [37] Permeabilityintothecellularspace
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,18,"Berez.: Berezhkovskiycalculationmethod,CYP:cytochromeP450,(E)-4-OH-DE-Clom: (E)-4-hydroxy-N-desethylclomiphene,"
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,19,"EHC:enterohepaticcirculation,GFR:glomerularfiltrationrate,IM:intermediatemetabolizers,IVSF:invitroscalingfactor,"
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,20,"NM:normalmetabolizers,PK-Sim: PK-Simstandardcalculationmethod,UM:ultrarapidmetabolizers,undef.: undefinedmetabolite,"
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,21,unspec. hep. CL:unspecifichepaticclearance
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,22,afuwasestimatedwiththeclassificationmodelbyWatanabeetal. [21]
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,23,"bKmvaluesfromliteraturewereadaptedwiththecalculatedfu,inc=0.099,consideringnonspecificbindingininvitroassaysaccordingto[15,16]"
+Table S6,Table S6 Drug-dependent parameters for (E )-4-hydroxyclomiphene.,10,24,cOnlyCYP2D6kcatvaluesofNMareshownwhileIM-andUM-kcatvalueswereextrapolatedaccordingtoEquation1inthemainmanuscript

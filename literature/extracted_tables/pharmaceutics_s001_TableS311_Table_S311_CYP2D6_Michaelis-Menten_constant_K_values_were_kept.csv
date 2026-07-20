@@ -1,0 +1,26 @@
+table_id,title,pdf_page,line_number,text
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,1,m
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,2,constant over the whole range of modeled activity scores. Since study populations
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,3,"were grouped by their CYP2D6 activity score or phenotype, no variability in CYP2D6"
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,4,reference concentrations was implemented for population simulations (see Section S4
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,5,fordetailsontheimplementationofCYP2D6).
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,6,S1.3.2 DGIModelEvaluation
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,7,The drug-gene interaction (DGI) modeling performance was assessed by comparison
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,8,"ofpredictedversusobservedplasmaconcentration-timeprofilesofracemicmetoprolol,"
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,9,"its enantiomers and α-hydroxymetoprolol (see Chapter S3). Furthermore, predicted"
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,10,DGIAUC ratios(EquationS7)andDGIC ratios(EquationS8)wereevaluated.
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,11,last max
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,12,AUC
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,13,"DGI AUC ratio = last,DGI (S7)"
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,14,last
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,15,AUC
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,16,"last,reference"
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,17,"where AUC =AUC ofvariantactivityscoreorphenotype, AUC ="
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,18,"last,DGI last last,reference"
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,19,AUC ofAS=2ornormalmetabolizerphenotype.
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,20,last
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,21,C
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,22,"DGI C ratio = max,DGI (S8)"
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,23,max
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,24,C
+Table S3.1.1,Table S3.1.1 CYP2D6 Michaelis-Menten constant (K ) values were kept,7,25,"max,reference"

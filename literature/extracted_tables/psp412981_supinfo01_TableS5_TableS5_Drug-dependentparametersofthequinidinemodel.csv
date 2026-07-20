@@ -1,0 +1,32 @@
+table_id,title,pdf_page,line_number,text
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,1,Quinidine 3-Hydoxyquinidine
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,2,Parameter Valueor95%CIa Source Literature Valueor95%CIa Source Literature Description
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,3,"MW[g/mol] 324.42 Lit. 324.42[47,48] 340.42 Lit. 340.42[47,49] Molecularweightofquinidinebase"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,4,pKa(base1) 4.02 Lit. 4.02[50] 4.03 Lit. 4.03[51] Aciddissociationconstant
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,5,"pKa(base2) 9.05 Lit. 9.05[47,48] 8.63 Lit. 8.63[47,49] Aciddissociationconstant"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,6,"pKa(acid) 13.89 Lit. 13.89[47,48] 13.55 Lit. 13.55[47,49] Aciddissociationconstant"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,7,Solubility(pH7.0)[g/L] 11.11 Lit. 11.11(quinidinesulfate)[52] 12.57 Lit. 12.57[51] Solubility
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,8,"Lipophilicity 2.51 Lit. 2.51(logP)[47,48] 1.66 Lit. 1.66(logP)[51] Lipophilicity"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,9,"fu,p[%] 21 Lit. 21b[53] 31 Lit. 31b[53] Fractionunboundplasma"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,10,P-gpKM[µmol/L] 0.23 Lit. 0.23[54] - - - Michaelis-Mentenconstant
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,11,P-gpkcat[1/min] 0.77±0.08 Opt. - - - - Transportrateconstant
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,12,"CYP3A4(QUI→OHQ)KM[µmol/L] 51.8 Lit. 74.0×0.70c[55,56] - - - Michaelis-Mentenconstant"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,13,CYP3A4(QUI→OHQ)kcat[1/min] 2.21±1.02 Opt. - - - - Catalyticrateconstant
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,14,"CYP3A4(QUI→sink)KM[µmol/L] 65.03 Lit. 92.9×0.70c[55,56] - - - Michaelis-Mentenconstant"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,15,CYP3A4(QUI→sink)kcat[1/min] 3.84±1.39 Opt. - - - - Catalyticrateconstant
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,16,CYP3A4CL[1/min] - - - 0.08±0.06 Opt. - First-orderclearance
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,17,CLhep[1/min] - - - 0.45±0.39 Opt. - Hepaticmetabolicclearance
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,18,GFRfraction 1 Asm. - 1 Asm. - Fractionoffiltereddrugintheurine
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,19,EHCcontinuousfraction 1 Asm. - 1 Asm. - Fractionofbilecontinuallyreleased
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,20,P-gpKi[µmol/L] 0.10 Lit. 0.10[57] - - - Conc.for50%inhibition(comp.)
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,21,CYP2D6Ki[µmol/L] 0.017 Lit. 0.017d[58] 2.30 Lit. 2.30[59] Conc.for50%inhibition(comp.)
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,22,Partitioncoefficients Diverse Calc. Berezhkovskiy[60] Diverse Calc. Berezhkovskiy[60] Celltoplasmapartitioncoefficients
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,23,Cell.perm.[cm/min] 7.99·10-3 Calc. PK-Sim[61] 8.45·10-4 Calc. PK-Sim[61] Permeabilityintothecellularspace
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,24,Intest.perm.[cm/min] 6.47·10-6±5.78·10-7 Opt. 2.59·10-5(calc.) 2.94·10-6 Calc 2.94·10-6 Transcellularintestinalpermeability
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,25,"Formulation Weibulle Lit. [62,63] - - - Formulationusedinpredictions"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,26,"asm.:assumed,Berezhkovskiy:Berezhkovskiycalculationmethod,calc.:calculated,cell.:cellular,CI:confidenceinterval,CL:clearance,comp.:competitive,conc.:concentration,CYP:cytochromeP450,"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,27,"EHC:enterohepaticcirculation,GFR:glomerularfiltrationrate,intest.:intestinal,lit.:literature,OHQ:3-hydroxyquinidine,opt.:optimized,P-gp:P-glycoprotein,PK-Sim:PK-Simstandardcalculationmethod,"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,28,"QUI:quinidine,-:notimplemented/notavailable.a95%confidenceintervalcalculatedforoptimizedparameters,bCalculatedwithfu,ppredictor[53].cReportedKMvaluesadjustedforfractionunboundinthe"
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,29,incubation(fuinc)=70%(calculated)[56].dEstimatedinvivoKivaluereported[58].eWeibullfunction[64]withadissolutiontimeof8.76min(50%dissolved)andadissolutionshapeof0.42forimmediate
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,30,"releasequinidinesulfateformulations(calculatedwithDDSolver)[62,63]."
+TableS5,TableS5 : Drug-dependentparametersofthequinidinemodel,9,31,8

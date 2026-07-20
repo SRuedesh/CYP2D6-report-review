@@ -1,0 +1,16 @@
+table_id,title,pdf_page,line_number,text
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,1,last max
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,2,Drugadministration DDIAUClastratio DDICmaxratio
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,3,Perpetrator Paroxetine tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs Phenotype Molecule Reference
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,4,Itraconazole
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,5,100mgb.i.d.po 20mgs.d.po 36 1.17 1.65 0.81 1.03 1.40 0.74 - PAR Yasui-Furukori2007[114]
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,6,"MeanGMFE(range): 1.41(-),1/1withGMFE≤2 1.36(-),1/1withGMFE≤2"
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,7,QUI/DEX
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,8,30mgb.i.d.po 20mgq.d.po 24 1.04 1.29 0.81 1.04 1.14 0.91 NM PAR Schoedel2012[101]
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,9,"MeanGMFE: 1.23(-),1/1withGMFE≤2 1.10(-),1/1withGMFE≤2"
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,10,"OverallGMFE(range): 1.32(1.23–1.41),2/2withGMFE≤2 1.23(1.10–1.36),2/2withGMFE≤2"
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,11,"AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,b.i.d.:twicedaily,Cmax:maximumplasmaconcentration,"
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,12,"DDI:drug-druginteraction,DEX:dextromethorphan,GMFE:geometricmeanfolderror,obs:observed,PAR:paroxetine,po:oral,pred:predicted,q.d.:oncedaily,QUI:quinidine,s.d.:"
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,13,"singledose,tlast:timeofthelastconcentrationmeasurement.Ifperpetratororvictimdrugswereappliedinformofsalts,therespectivedoseofbasewascalculatedandincorporatedin"
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,14,simulations.
+TableS33,TableS33 : PredictedandobservedDDIAUC andC ratiosinvolvingparoxetineasvictimdrug,101,15,100

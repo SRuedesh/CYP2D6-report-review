@@ -1,0 +1,37 @@
+table_id,title,pdf_page,line_number,text
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,1,Study Dose[mg] n Females[%] Age[Years] Weight[kg] CYP2D6Status References
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,2,Paroxetine
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,3,"Belleetal.,2002 20,p.o.(tab) 22 23 38(20–49) - EM [25]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,4,"Calvoetal.,2004 20,p.o.(tab) 25 64 26 64 - [26]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,5,"Chenetal.,2015 25,p.o.(cr) 24 42 26(18–45) 61 0.5,1.0,1.5,2 [27]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,6,"Lundetal.,1982 23–28,i.v.(inf.);45,p.o.(sol) 4 0 (24–28) (66–88) - [28]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,7,"Massarotietal.,2005 20,p.o.(tab) 28 0 28(18–42) 72(57–87) - [29]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,8,"McClellandetal.,1984 70,p.o.(tab) 28 0 31(22–44) - - [30]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,9,"Mürdteretal.,2016 40,p.o.(tab) 16 100 26(21–43) 61(48–74) 0,0.5,0.75,1,2,3 [31–33]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,10,"Schoedeletal.,2012 20,p.o.(tab) 14 14 34(19–55) 75 - [34]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,11,"Seguraetal.,2005 20,p.o.(tab) 7 0 23 65 EM [35]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,12,"Sindrupetal.,1992 40,p.o.(tab) 17 0 25(20–39) 77(65–95) EM,PM [36]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,13,"vanderLeeetal.,2007 20,p.o.(tab) 26 69 44(18–64) 69(51–89) EM [37]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,14,"Yasui-Furukorietal.,2006 20,p.o.(tab) 12 25 25(20–35) 58(46–75) 1.25 [38]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,15,"Yasui-Furukorietal.,2007 20,p.o.(tab) 13 23 24(21–35) 57(45–67) EM [39]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,16,"Yoonetal.,2000 40,p.o.(tab) 16 13 22 64 0,0.5,1.25,2 [40]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,17,Atomoxetine
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,18,"Belleetal.,2002 20,p.o.(tab) 22 23 38(20–49) - EM [25]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,19,"Byeonetal.,2015 40,p.o.(tab) 62 0 23 66 0,1.25,2 [41]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,20,"Cuietal.,2007 40-80,p.o.(tab) 16 33 (20–29) (53–72) 1 [42]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,21,"Kimetal.,2018 20,p.o.(tab) 19 0 (19–25) (49–73) 0.5,2 [43]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,22,"Nakanoetal.,2016 50,p.o.(tab,sol) 42 0 23(20–37) 62(52–76) EM [44]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,23,"Saueretal.,2003 20,p.o.(tab) 7 0 41(19–54) - EM,PM [45]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,24,"Todoretal.,2016 40,p.o.(tab) 30 0 (18–55) - EM,PM [46]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,25,Risperidone
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,26,"Bondolfietal.,2001 2,p.o.(tab) 11 27 43(18–63) - EM,PM [47]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,27,"Darwishetal.,2015 2,p.o.(tab) 36 33 32 79 - [48]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,28,"Kimetal.,2008 1,p.o.(tab) 10 0 (23–38) (65–80) 1.25 [49]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,29,"Markowitzetal.,2002 1,p.o.(tab) 11 21 28(22–42) - - [50]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,30,"Mahatthanatrakul2007 4,p.o.(tab) 10 0 31 (55–76) - [51]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,31,"Mahatthanatrakul2012 2,p.o.(tab) 10 0 33(23–44) 64(55–76) - [52]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,32,"Nakagamietal.,2005 1,p.o.(tab) 12 0 24(20–28) 65(53–86) 1 [53]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,33,"Novalbosetal.,2010 1,p.o.(tab) 71 51 23(19–34) 66(43–106) 0,1,2,3 [21,54]"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,34,Demographicparametersaregivenasthemean(range).CYP2D6statusisreportedasthemodeofthestudypopulationphenotypeoractivityscoreorthedifferentphenotypesand
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,35,"activityscoresreportedfortherespectivestudysub-populations.-:notgiven,cr:controlledreleasetablet,EM:extensivemetabolizer,inf:infusion,i.v.intravenous,PM:poormetabolizer,"
+Table1,Table1 Summaryofclinicalstudiesusedformodeldevelopmentandevaluation.,7,36,"p.o.:oral,sol:oralsolution,andtab:tablet."

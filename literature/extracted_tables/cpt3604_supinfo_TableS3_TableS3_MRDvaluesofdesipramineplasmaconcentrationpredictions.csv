@@ -1,0 +1,46 @@
+table_id,title,pdf_page,line_number,text
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,1,Dose[mg]a Route MRDDES MRDOHD Phenotype/AS Dataset Reference
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,2,Intravenous
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,3,50(44) s.d.iv60mininf 1.20 - PM training Brøsen1988[4]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,4,50(44) s.d.iv60mininf 1.16 - NM training Brøsen1988[4]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,5,50(44) s.d.iv60mininf 1.72 - fastNM training Brøsen1988[4]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,6,Oral
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,7,25(22) s.d.po 1.11 - PM training Spina1987[5]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,8,25(22) s.d.po 1.23 - NM training Spina1987[5]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,9,50(44) s.d.po 1.37 - - training Aarnoutse2005[6]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,10,50(44) s.d.po 1.84 - - test Bergstrom1992[8]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,11,50(44) s.d.po 1.14 1.28 - training Boni2009[9]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,12,50(44) s.d.po 1.45 - - training Harris2007[10]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,13,50(44) s.d.po 1.50 1.63 - test Hynes2015[11]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,14,50(44) s.d.po 1.44 - - training Madani2002[12]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,15,50(44) s.d.po 2.26 1.76 - test Nichols2009[13]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,16,50(44) s.d.po 1.56 - - test Nichols2013[14]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,17,50(44) s.d.po 1.85 1.80 - test Patroneva2008[15]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,18,50(44) s.d.po 1.21 - - test Reese2008[16]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,19,50(44) s.d.po 1.63 - - test Sauer2004[17]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,20,50(44) s.d.po 1.55 - - test Skinner2003[18]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,21,50(44) q.d.po 1.15 - - test Alderman1997[19]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,22,100(88) s.d.po 1.13 1.29 AS=2 test Bergmann2001[20]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,23,100(88) s.d.po 1.09 1.46 AS=2.5 test Bergmann2001[20]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,24,100(88) s.d.po 1.34 - PM training Brøsen1986[21]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,25,100(88) s.d.po 1.39 1.22 NM training Brøsen1986[21]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,26,100(88) s.d.po 1.44 1.24 fastNM training Brøsen1986[21]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,27,100(88) s.d.po 1.58 - PM test Brøsen1993[22]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,28,100(88) s.d.po 1.54 1.31 NM test Brøsen1993[22]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,29,100(88) s.d.po 1.95 1.60 fastNM test Brøsen1993[22]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,30,100(88) s.d.po 1.22 1.45 - test Brøsen1989[23]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,31,100(88) s.d.po 1.20 - - test Spina1995[24]
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,32,"MeanDESMRDtrainingdataset(range): 1.33(1.11–1.72),12/12withMRD≤2"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,33,"MeanDESMRDtestdataset(range): 1.52(1.09–2.26),15/16withMRD≤2"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,34,"OverallDESMRD(range): 1.44(1.09–2.26),27/28withMRD≤2"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,35,"MeanOHDMRDtrainingdataset(range): 1.24(1.22–1.28),3/3withMRD≤2"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,36,"MeanOHDMRDtestdataset(range): 1.54(1.29–1.80),8/8withMRD≤2"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,37,"OverallOHDMRD(range): 1.46(1.22–1.80),11/11withMRD≤2"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,38,"OverallMRDtrainingdataset(range): 1.32(1.11–1.72),15/15withMRD≤2"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,39,"OverallMRDtestdataset(range): 1.52(1.09–2.26),23/24withMRD≤2"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,40,"OverallMRD(range): 1.44(1.09–2.26),38/39withMRD≤2"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,41,"AS:CYP2D6activityscore,DES:desipramine,inf:infusion,iv:intravenous,MRD:meanrelativedeviation,NM:CYP2D6normal"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,42,"metabolizer,OHD:2-hydroxydesipramine,PM:CYP2D6poormetabolizer,po:oral,q.d.:oncedaily,s.d.:singledose.Respective"
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,43,doses of desipramine base were calculated and incorporated in simulations. a Dose given as desipramine hydrochloride
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,44,(desipraminebase).
+TableS3,TableS3 : MRDvaluesofdesipramineplasmaconcentrationpredictions,12,45,11

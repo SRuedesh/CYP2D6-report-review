@@ -1,0 +1,37 @@
+table_id,title,pdf_page,line_number,text
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,1,Model(PK-Sim®Version) Mechanism Parameter Value Publication Modelrepository
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,2,Dextromethorphan(V11) Rüdesheimetal.2022[69] Dextromethorphan-Model
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,3,Dextromethorphan MetabolismtoDXT CYP2D6KM[µmol/L] 4.65
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,4,MetabolismtoDXT CYP2D6kkat[1/min](NM) 90.89
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,5,Metabolism CYP4A4KM[µmol/L] 176.80
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,6,Metabolism CYP3A4kkat[1/min] 5.65
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,7,Dextrorphan Metabolism CYP4A4KM[µmol/L] 910.00
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,8,Metabolism CYP3A4kkat[1/min] 7.41
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,9,Dextrorphan-O-glucuronide - - -
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,10,Digoxin(V11) Hankeetal.2018[50] Digoxin-Model(OSP)a
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,11,Digoxin Transport P-gpKM[µmol/L] 177.00
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,12,Transport P-gpkcat[1/min] 71.16
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,13,Metoprolol(V11) Rüdesheimetal.2020[70] Metoprolol-Model
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,14,R-Metoprolol MetabolismtoOHM CYP2D6KM[µmol/L] 10.08
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,15,MetabolismtoOHM CYP2D6kcat[1/min](NM) 6.02
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,16,Metabolism CYP2D6KM[µmol/L] 8.82
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,17,Metabolism CYP2D6kcat[1/min](NM) 9.87
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,18,Metabolism CYP3A4CL[1/min] 0.02b
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,19,S-Metoprolol MetabolismtoOHM CYP2D6KM[µmol/L] 10.75
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,20,MetabolismtoOHM CYP2D6kcat[1/min](NM) 8.27
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,21,Metabolism CYP2D6KM[µmol/L] 12.43
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,22,Metabolism CYP2D6kcat[1/min](NM) 10.37
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,23,Metabolism CYP3A4CL[1/min] 0.02b
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,24,α-Hydroxymetoprolol - - -
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,25,"Mexiletine(V11) Kanacheretal.2020[54] Mexiletine-Model(OSP,v1.1)a"
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,26,Mexiletine Metabolism CYP2D6CL[1/min](NM) 0.46
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,27,"Midazolam(V11) Hankeetal.2018[50] Midazolam-Model(OSP,v1.1)a"
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,28,Midazolam Metabolism CYP3A4KM[µmol/L] 4.00
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,29,Metabolism CYP3A4kcat[1/min] 8.76
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,30,"α-OHA:α-hydroxyalprazolam,CL:clearance,CYP:cytochromeP450,DXT:dextrorphan,HDC/(E)-4-OH-DE-clomiphene:(E)-4-hydroxy-N-desethylclomiphene,kcat:catalytic"
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,31,"ortransportrateconstant,KM: Michaelis-Mentenconstant,NDC:(E)-N-desethylclomiphene,NM:CYP2D6normalmetabolizer,4-OHA:4-hydroxyalprazolam,OHC:(E)-"
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,32,"4-hydroxyclomiphene,OHM:α-hydroxymetoprolol,OHQ:3-hydroxyquinidine,OHR:9-hydroxyrisperidone,OSP:OpenSystemsPharmacology,P-gp: P-glycoprotein. If"
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,33,"nototherwiseindicated,processparameterswereadoptedfromtherespectivepublishedmodels. CYP2D6NMkcatvalueswereadjustedaccordingtotherespective"
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,34,publications to account for varying CYP2D6 activity levels. Hyperlinks refer to the respective model repositories. a Open Systems Pharmacology model repository
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,35,(https://github.com/Open-Systems-Pharmacology).bReplacementoforiginalunspecifichepaticmetabolicclearanceprocess.
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),34,36,33

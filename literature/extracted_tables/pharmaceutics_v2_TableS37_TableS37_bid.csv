@@ -1,0 +1,4 @@
+table_id,title,pdf_page,line_number,text
+TableS3.7,TableS3.7 bid:,13,1,twicedaily;DDI:drug–druginteraction;KTZ:ketoconazole;M1:N-deacetylketoconazole;M2:N-
+TableS3.7,TableS3.7 bid:,13,2,hydroxy-N-deacetylketoconazole;n:numberofparticipants;P:ketoconazolealone;qd:oncedaily;
+TableS3.7,TableS3.7 bid:,13,3,"sd:singledose,sol:solution;tab:tablet."

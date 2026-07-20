@@ -1,0 +1,37 @@
+table_id,title,pdf_page,line_number,text
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,1,Drugadministration Dosegap[h] N Age[years] Weight[kg] Females[%] Dataset Reference
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,2,Ketoconazole Victim
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,3,Alfentanil
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,4,- 1mgivbolseq(D0) - 6 28(21–33) 79(63–106) 50.00 test Kharash2011Control[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,5,400mgpotabqd(D1–D4) 0.5mgivbolseq(D5) +8 6 28(21–33) 79(63–106) 50.00 test Kharash2011DDI[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,6,- 1mgivbolsim(D0) - 6 28(21–33) 79(63–106) 50.00 test Kharash2011Control[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,7,400mgpotabqd(D1–D4) 0.5mgivbolsim(D5) +8 6 28(21–33) 79(63–106) 50.00 training Kharash2011DDI[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,8,- 4mgpotabseq(D0) - 6 28(21–33) 79(63–106) 50.00 test Kharash2011Control[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,9,400mgpotabqd(D1–D4) 1mgpotabseq(D5) +8 6 28(21–33) 79(63–106) 50.00 test Kharash2011DDI[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,10,- 4mgpotabsim(D0) - 6 28(21–33) 79(63–106) 50.00 test Kharash2011Control[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,11,400mgpotabqd(D1–D4) 1mgpotabsim(D5) +8 6 28(21–33) 79(63–106) 50.00 test Kharash2011DDI[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,12,- 1mgivbol&4mgpotabs.d.seq(D0) - 6 28(21–33) 79(63–106) 50.00 test Kharash2011Control[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,13,400mgpotabqd(D1–D4) 0.5mgivbol&1mgpotabseq(D5) +8 6 28(21–33) 79(63–106) 50.00 test Kharash2011DDI[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,14,- 1mgivbol&4mgpotabs.d.sim(D0) - 6 28(21–33) 79(63–106) 50.00 test Kharash2011Control[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,15,400mgpotabqd(D1–D4) 0.5mgivbol&1mgpotabsim(D5) +8 6 28(21–33) 79(63–106) 50.00 test Kharash2011DDI[51]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,16,Alprazolam
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,17,- 0.5mgpotab(D0) - 8 18–38 - - test Boulenc2016Control[52]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,18,200mgpotabbid(D1–D6) 0.5mgpotab(D4) 0 8 18–38 - - test Boulenc2016DDI[52]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,19,400mgpotabqd(D1–D6) 0.5mgpotab(D4) 0 8 18–38 - - test Boulenc2016DDI[52]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,20,- 1mgpocap(D0) - 8 18–38 - - test Greenblatt1998Control[32]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,21,200mgpotabbid(D1–D3) 1mgpocap(D3) +1 7 21–44 - - training Greenblatt1998DDI[32]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,22,Midazolam
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,23,- 0.0003mgposol(D0) - 6 18–50 - 41.67 test Halama2013Control[53]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,24,400mgpotabqd(D1–D15) 0.0003mgposol(D2) 0 6 18–50 - 41.67 test Halama2013DDI[53]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,25,- 0.075mgposol(D0) - 4 33(23-55) 62(50-78) 61.9 test Eap2004Control[54]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,26,200mgpotabbid(D1–D4) 0.075mgposol(D4) 0 4 33(23-55) 62(50-78) 61.9 test Eap2004DDI[54]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,27,- 0.075mg/kgposol(D0) - 19 38.7 73.4 52.63 test Chung2006Control[55]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,28,400mgpotabqd(D1–D10) 0.075mg/kgposol(D6) -2 19 38.7 73.4 52.63 training Chung2006DDI[55]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,29,- 0.4mgivbol(D0) - 6 42.80(28–53) - - test Krishna2009Control[56]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,30,400mgpotabqd(D1–D7) 0.4mgivbol(D7) 0 6 42.80(28–53) - - test Krishna2009DDI[56]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,31,- 2mgpotab(D0) - 8 18–38 - - test Boulenc2016Control[52]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,32,200mgpotabbid(D1–D5) 2mgpotab(D4) 0 8 18–38 - - test Boulenc2016DDI[52]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,33,400mgpotabqd(D1–D5) 2mgpotab(D4) 0 8 18–38 - - test Boulenc2016DDI[52]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,34,- 2mgpotab(D0) - 7 38.80(21–54) - - test Stoch2009Control[57]
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,35,(ContinuedonNextPage...)
+TableS3.7,TableS3.7 : ClinicalstudydatausedforketoconazoleDDImodeldevelopment,35,36,34

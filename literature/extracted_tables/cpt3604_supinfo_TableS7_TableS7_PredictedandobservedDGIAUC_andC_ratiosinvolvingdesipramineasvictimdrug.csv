@@ -1,0 +1,25 @@
+table_id,title,pdf_page,line_number,text
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,1,last max
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,2,DGIAUClastratio DGICmaxratio
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,3,Dose[mg]a Route tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs Phenotype/AS Molecule Reference
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,4,Intravenous
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,5,50(44) s.d.iv60mininf 432/72 4.55 4.45 1.02 0.81 1.29 0.63 PM/NM DES Brøsen1988[4]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,6,50(44) s.d.iv60mininf 72/72 0.57 0.88 0.65 0.77 1.28 0.60 fastNM/NM DES Brøsen1988[4]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,7,"MeanGMFE(range): 1.28(1.02–1.54),2/2withGMFE≤2 1.62(1.59–1.65),2/2withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,8,Oral
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,9,25(22) s.d.po 96/48 4.08 4.64 0.88 1.47 1.80 0.82 PM/NM DES Spina1987[5]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,10,100(88) s.d.po 14/14 0.55 0.52 1.06 0.70 0.60 1.16 AS2.5/AS2 DES Bergmann2001[20]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,11,100(88) s.d.po 24/24 1.49 0.92 1.63 2.19 1.33 1.65 AS2.5/AS2 OHD Bergmann2001[20]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,12,100(88) s.d.po 408/72 6.43 7.04 0.91 1.39 1.35 1.04 PM/NM DES Brøsen1986[21]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,13,100(88) s.d.po 72/72 0.63 0.64 0.98 0.86 0.75 1.15 fastNM/NM DES Brøsen1986[21]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,14,100(88) s.d.po 48/72 1.12 1.01 1.11 1.72 1.99 0.86 fastNM/NM OHD Brøsen1986[21]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,15,100(88) s.d.po 240/72 5.40 4.56 1.19 1.37 1.66 0.83 PM/NM DES Brøsen1993[22]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,16,100(88) s.d.po 48/72 0.51 0.34 1.49 0.80 0.53 1.50 fastNM/NM DES Brøsen1993[22]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,17,100(88) s.d.po 72/72 1.16 0.84 1.39 1.61 1.54 1.05 fastNM/NM OHD Brøsen1993[22]
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,18,"MeanGMFE(range): 1.24(1.02–1.63),9/9withGMFE≤2 1.24(1.04–1.65),9/9withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,19,"OverallGMFE(range): 1.24(1.02–1.63),11/11withGMFE≤2 1.31(1.04–1.65),11/11withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,20,"AS:CYP2D6activityscore,AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,Cmax:maximumplasmaconcentration,"
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,21,"DES:desipramine,DGI:drug-geneinteraction,GMFE:geometricmeanfolderror,inf:infusion,iv:intravenous,NM:CYP2D6normalmetabolizer,obs:observed,OHD:2-hydroxydesipramine,"
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,22,"PM:CYP2D6poormetabolizer,po:oral,pred:predicted,s.d.:singledose,tlast:timeofthelastconcentrationmeasurement.Respectivedosesofdesipraminebasewerecalculatedand"
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,23,incorporatedinsimulations.aDosegivenasdesipraminehydrochloride(desipraminebase).
+TableS7,TableS7 : PredictedandobservedDGIAUC andC ratiosinvolvingdesipramineasvictimdrug,24,24,23

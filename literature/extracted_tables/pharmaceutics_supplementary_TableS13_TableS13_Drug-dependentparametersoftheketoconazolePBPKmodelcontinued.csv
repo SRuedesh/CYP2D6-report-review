@@ -1,0 +1,39 @@
+table_id,title,pdf_page,line_number,text
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,1,Parameter Unit Value Source Literature Reference
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,2,N-Deacetyl-N-hydroxyketoconazole
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,3,MW g/mol 505.40 lit. 505.40 [48]
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,4,logP - 4.20 lit. 4.20 [48]
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,5,f % 1 asm. e1 [12]
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,6,u
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,7,"pka(base) - 3.42,6.42 lit. 3.42,6.42 [48]"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,8,Solubility(pH) mg/ml 4400(6.5) lit. 4400(6.5) [48]
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,9,Organpermeability cm/min 0 asm. *0.05 [4]
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,10,Cellularpermeabilities - Ch.d.S. - - [45]
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,11,Partitioncoefficient - Berez. - - [40]
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,12,GFRfraction - 1 asm. - -
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,13,EHCfraction - 1 asm. - -
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,14,FMO3Cl l/µmol/min 0.09 opt. - -
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,15,"CYP3A4K nmol/l 22 asm. a,f52 [27]"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,16,i
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,17,"P-gpK nmol/l 119 asm. a,f119 [27]"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,18,i
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,19,"AADAC:arylacetamidedeacetylase,asm.: assumed,Berez.: Berezhkovskiycalculationmethod,calc.: calculated,"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,20,"Ch.d.S.: chargedependentSchmittcalculationmethod,Cl: firstorderclearancerateconstant,CYP3A4: cytochrome"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,21,"P4503A4,EHC:enterohepaticcirculation,FMO3: flavin-containingmonooxygenase3,f : fractionunbound,GET:"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,22,u
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,23,"gastricemptyingtime,GFR:glomerularfiltrationrate,intest.: intestinal,k : catalytic/transportrateconstant,K:"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,24,cat i
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,25,"concentration for half-maximal inhibition, K : Michaelis-Menten constant, lit.: literature, logP: lipophilicity, MW:"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,26,M
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,27,"molecularweight,opt.: optimized,P-gp: P-glycoprotein,perm.: permeability,pka: aciddissociationconstant,PK-Sim:"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,28,"PK-Sim®standardcalculationmethod,r: particleradiiusedforparticledissolution,R&R:RodgersandRowland,"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,29,"spec.: specific,tab: tablet,UGT1A4: uridinediphosphateglucuronosyltransferase1A4,"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,30,*calculatedbythesoftware
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,31,ain-vitrovaluescalculatedfromrespectiveIC50values. Inhibitionswereimplementedascompetitiveinhibitions.
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,32,brespectiveparticleradiifor99.0025%ofdose(calculatedaccordingtoDallmannetal. [34])
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,33,crespectiveparticleradiifor0.895%ofdose(calculatedaccordingtoDallmannetal. [34])
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,34,drespectiveparticleradiifor0.1025%ofdose(calculatedaccordingtoDallmannetal. [34])
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,35,"eassumedfromvalueforketoconazole,asnodataavailable"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,36,"fassumedfromvalueforN-deacetylketoconazole,asnodataavailable"
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,37,-: nodataavailable.
+TableS1.3,TableS1.3 : Drug-dependentparametersoftheketoconazolePBPKmodel(continued),9,38,8

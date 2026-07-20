@@ -1,0 +1,26 @@
+table_id,title,pdf_page,line_number,text
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,1,last max
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,2,AUClast Cmax
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,3,Dose[mg]a Route tlast[h] Pred[ng*h/mL] Obs[ng*h/mL] Pred/Obs Pred[ng/mL] Obs[ng/mL] Pred/Obs Phenotype/AS Molecule Dataset Reference
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,4,2-Hydroxydesipramine
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,5,50(44) s.d.po 48 188.12 219.93 0.86 10.32 8.63 1.20 - OHD training Boni2009[9]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,6,50(44) s.d.po 120 304.64 365.80 0.83 12.97 12.40 1.05 - OHD test Hynes2015[11]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,7,50(44) s.d.po 120 234.84 292.76 0.80 10.37 10.50 0.99 - OHD test Nichols2009[13]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,8,50(44) s.d.po 120 238.64 325.03 0.73 10.69 11.30 0.95 - OHD test Patroneva2008[15]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,9,100(88) s.d.po 24 340.07 417.57 0.81 27.89 39.33 0.71 AS=2 OHD test Bergmann2001[20]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,10,100(88) s.d.po 24 508.29 382.58 1.33 61.22 52.34 1.17 AS=2.5 OHD test Bergmann2001[20]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,11,100(88) s.d.po 72 437.29 487.03 0.90 17.98 16.30 1.10 NM OHD training Brøsen1986[21]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,12,100(88) s.d.po 48 490.01 489.54 1.00 30.96 32.50 0.95 fastNM OHD training Brøsen1986[21]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,13,100(88) s.d.po 72 487.49 482.02 1.01 19.96 14.10 1.42 NM OHD test Brøsen1993[22]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,14,100(88) s.d.po 72 566.50 402.70 1.41 32.22 21.70 1.48 fastNM OHD test Brøsen1993[22]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,15,100(88) s.d.po 30 303.09 362.43 0.84 18.07 22.50 0.80 - OHD test Brøsen1989[23]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,16,"MeanOHDGMFEtrainingdataset(range): 1.09(1.00–1.17),3/3withGMFE≤2 1.12(1.05–1.20),3/3withGMFE≤2"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,17,"MeanOHDGMFEtestdataset(range): 1.25(1.01–1.41),8/8withGMFE≤2 1.23(1.01–1.48),8/8withGMFE≤2"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,18,"OverallOHDGMFE(range): 1.21(1.00–1.41),11/11withGMFE≤2 1.20(1.01–1.48),11/11withGMFE≤2"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,19,"MeanGMFEtrainingdataset(range): 1.16(1.00–1.61),15/15withGMFE≤2 1.20(1.05–1.40),15/15withGMFE≤2"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,20,"MeanGMFEtestdataset(range): 1.19(1.00–1.54),24/24withGMFE≤2 1.19(1.01–1.54),24/24withGMFE≤2"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,21,"OverallGMFE(range): 1.18(1.00–1.61),39/39withGMFE≤2 1.19(1.01–1.54),39/39withGMFE≤2"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,22,"AS:CYP2D6activityscore,AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,Cmax:maximumplasmaconcentration,DES:desipramine,GMFE:"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,23,"geometricmeanfolderror,inf:infusion,iv:intravenous,obs:observed,NM:CYP2D6normalmetabolizer,OHD:2-hydroxydesipramine,PM:CYP2D6poormetabolizer,po:oral,q.d.:oncedaily,s.d.:singledose,tlast:time"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,24,"ofthelastconcentrationmeasurement,-:notavailable.Respectivedosesofdesipraminebasewerecalculatedandincorporatedinsimulations.aDosegivenasdesipraminehydrochloride(desipraminebase)."
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values(continued),15,25,14

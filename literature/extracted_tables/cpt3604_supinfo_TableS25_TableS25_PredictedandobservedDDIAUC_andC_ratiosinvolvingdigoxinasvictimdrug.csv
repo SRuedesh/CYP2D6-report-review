@@ -1,0 +1,17 @@
+table_id,title,pdf_page,line_number,text
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,1,last max
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,2,Drugadministration DDIAUC ratio DDIC ratio
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,3,last max
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,4,Perpetrator Digoxin t [h] Pred Obs Pred/Obs Pred Obs Pred/Obs Molecule Reference
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,5,last
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,6,Quinidine
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,7,200mgb.i.d. po 10µg/kgs.d. iv 80 1.08 0.96 1.12 - - - DIG Steiness1980[103]
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,8,200mgq.i.d. po 1mgs.d. iv 72 1.75 2.05 0.85 0.99 1.65 0.60 DIG Ochs1981[104]
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,9,"MeanGMFE(range): 1.15(1.12–1.17),2/2withGMFE≤2 1.66(-),1/1withGMFE≤2"
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,10,"AUC : areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,b.i.d.: twicedaily,C : maximum"
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,11,last max
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,12,"plasmaconcentration,DDI:drug-druginteraction,DIG:digoxin,GMFE:geometricmeanfolderror,obs: observed,po: oral,pred: predicted,q.i.d. fourtimesdaily,"
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,13,"s.d.: singledose,t : timeofthelastconcentrationmeasurement,-: notavailable. Ifperpetratororvictimdrugswereappliedinformofsalts,therespectivedoseof"
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,14,last
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,15,basewascalculatedandincorporatedinsimulations.
+TableS25,TableS25 : PredictedandobservedDDIAUC andC ratiosinvolvingdigoxinasvictimdrug,82,16,81

@@ -1,0 +1,29 @@
+table_id,title,pdf_page,line_number,text
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,1,Drugadministration
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,2,Perpetrator Metoprolol n Populationa Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Phenotype Molecule Reference
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,3,Cimetidine
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,4,800mgq.d.po 100mgs.d.po(IR) 12 European[3] 50 21.8(19–34) - - - MET Chellingsworth1988[105]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,5,800mgq.d.po 100mgb.i.d.po(IR) 12 European[3] 0 23.2(19–32) - - - MET Chellingsworth1988[105]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,6,800mgq.d.po 100mgb.i.d.po(IR) 12 European[3] 0 25(20–33) 71(63–84) 180(171–191)b - MET Toon1988[106]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,7,200/400mgq.i.d.po 100mgb.i.d.po(IR) 6 European[3] 0 23.6±1.9 68.7±5.1 - - MET Kirch1982[107]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,8,Paroxetine
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,9,10mgb.i.d.po 50mgs.d.po(IR) 10 American[7] 0 28±10 81.6±9.9 179.0±6.0b NM MET Stout2011[108]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,10,10mgb.i.d.po 100mgs.d.po(ER) 10 American[7] 0 28±10 81.6±9.9 179.0±6.0b NM MET Stout2011[108]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,11,"20mgq.d.po 100mgs.d.po(IR) 12 American[7] 27 (21–45) - - NM RME,SME Parker2011[109]"
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,12,"20mgq.d.po 100mgb.i.d.po(IR) 12 American[7] 27 (21–45) - - NM RME,SME Parker2011[109]"
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,13,"20mgq.d.po 200mgs.d.po(ER) 12 American[7] 27 (21–45) - - NM RME,SME Parker2011[109]"
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,14,"10mgb.i.d.po 100mgs.d.po(IR) 8 European[3] 0 (20–29) - - - RME,SME Hemeryck2000[110]"
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,15,Quinidine
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,16,50mgs.d.po 20mgs.d.iv 3 European[3] 0 (22–34) (58–80) - PM MET Leemann1993[82]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,17,50mgs.d.po 20mgs.d.iv 4 European[3] 0 (22–34) (58–80) - NM MET Leemann1993[82]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,18,250mgb.i.d.po 20mgs.d.iv 3 European[3] 0 (22–34) (58–80) - PM MET Leemann1993[82]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,19,250mgb.i.d.po 20mgs.d.iv 4 European[3] 0 (22–34) (58–80) - NM MET Leemann1993[82]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,20,"100mgq.d.po 200mgs.d.po 10 American[7] 0 28.9(24–40) 85.2 - NM RME,SME Johnson1996[111]"
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,21,"100mgq.d.po 200mgs.d.po 10 American[7] 0 28.5(24–36) 82.2 - NM RME,SME Johnson1996[111]"
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,22,Rifampicin
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,23,600mgq.d.po 100mgs.d.po 12 European[3] 0 28(21–35) 71(62–82) - - MET Bennett1982[112]
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,24,"b.i.d.:twicedaily,BMI:bodymassindex,DD(G)I:drug-drug(-gene)interaction,ER:extendedreleaseformulation,fem:females,IR:immediatereleaseformulation,iv:intravenous,MET:metoprolol,"
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,25,"n:numberofstudyparticipants,NM:CYP2D6normalmetabolizer,PM:CYP2D6poormetabolizer,po:oral,q.d.:oncedaily,q.i.d.:fourtimesdaily,RME:R-metoprolol,s.d:singledose,SME:"
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,26,"S-metoprolol,-:notavailable.Valuesaregivenasmean(range).Ifperpetratororvictimdrugswereappliedinformofsalts,therespectivedoseofbasewascalculatedandincorporatedinsimulations."
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,27,aPopulationusedinsimulations.bHeightofsubjects[cm].
+TableS26,TableS26 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmetoprololasvictim,83,28,82

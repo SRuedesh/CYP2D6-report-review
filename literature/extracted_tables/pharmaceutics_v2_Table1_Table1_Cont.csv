@@ -1,0 +1,66 @@
+table_id,title,pdf_page,line_number,text
+Table1,Table1 Cont.,7,1,Parameter Unit Value Literature Value Literature Value Literature Reference Description
+Table1,Table1 Cont.,7,2,Ketoconazole M1 M2
+Table1,Table1 Cont.,7,3,GFR Fractionoffiltereddrug
+Table1,Table1 Cont.,7,4,- 1.00 - 1.00 - 1.00 - -
+Table1,Table1 Cont.,7,5,fraction inurine
+Table1,Table1 Cont.,7,6,EHCcont. Bilefraction
+Table1,Table1 Cont.,7,7,- 1.00 - 1.00 - 1.00 - -
+Table1,Table1 Cont.,7,8,fraction continuouslyreleased
+Table1,Table1 Cont.,7,9,Intest.
+Table1,Table1 Cont.,7,10,perm. cm/min o1.56·10−5 c4.28·10−6 - - - - [37] Transcellularintestinal
+Table1,Table1 Cont.,7,11,permeability
+Table1,Table1 Cont.,7,12,fasted
+Table1,Table1 Cont.,7,13,Intest. cm/min o9.95·10−6 c4.28·10−6 - - - - [37] Transcellularintestinal
+Table1,Table1 Cont.,7,14,perm.fed permeability
+Table1,Table1 Cont.,7,15,GETfasted min 15 d15 - - - - [37] Gastricemptyingtime
+Table1,Table1 Cont.,7,16,GETfed min a45 45–120 - - - - [38] Gastricemptyingtime
+Table1,Table1 Cont.,7,17,KM
+Table1,Table1 Cont.,7,18,µmol/L 1.88 1.88 - - - - [7]
+Table1,Table1 Cont.,7,19,Michaelis–Menten
+Table1,Table1 Cont.,7,20,AADAC constant
+Table1,Table1 Cont.,7,21,kcat
+Table1,Table1 Cont.,7,22,1/min o0.87 - - - - - - Catalyticrateconstant
+Table1,Table1 Cont.,7,23,AADAC
+Table1,Table1 Cont.,7,24,Michaelis–Menten
+Table1,Table1 Cont.,7,25,KMCYP34 µmol/L a0.008 - - - - - -
+Table1,Table1 Cont.,7,26,constant
+Table1,Table1 Cont.,7,27,kcatCYP34 1/min o0.10 - - - - - - Catalyticrateconstant
+Table1,Table1 Cont.,7,28,KM
+Table1,Table1 Cont.,7,29,µmol/L 7.00 7.00 - - - - [10]
+Table1,Table1 Cont.,7,30,Michaelis–Menten
+Table1,Table1 Cont.,7,31,UGT1A4 constant
+Table1,Table1 Cont.,7,32,kcat
+Table1,Table1 Cont.,7,33,1/min o0.31 - - - - - - Catalyticrateconstant
+Table1,Table1 Cont.,7,34,UGT1A4
+Table1,Table1 Cont.,7,35,Michaelis–Menten
+Table1,Table1 Cont.,7,36,KMFMO3 µmol/L - - 1.77 1.77 - - [39]
+Table1,Table1 Cont.,7,37,constant
+Table1,Table1 Cont.,7,38,kcatFMO3 1/min - - o378.65 - - - - Catalyticrateconstant
+Table1,Table1 Cont.,7,39,Firstorderclearance
+Table1,Table1 Cont.,7,40,ClFMO3 l/µmol/min - - - - o0.09 - -
+Table1,Table1 Cont.,7,41,rateconstant
+Table1,Table1 Cont.,7,42,Michaelis–Menten
+Table1,Table1 Cont.,7,43,KMP-gp µmol/L a0.035 - - - - - -
+Table1,Table1 Cont.,7,44,constant
+Table1,Table1 Cont.,7,45,kcatP-gp 1/min o0.33 - - - - - - Catalyticrateconstant
+Table1,Table1 Cont.,7,46,Conc.forhalf-maximal
+Table1,Table1 Cont.,7,47,KiCYP3A4 µmol/L 0.008 ‡0.008 0.022 ‡0.022 a0.022 - [13]
+Table1,Table1 Cont.,7,48,inhibition
+Table1,Table1 Cont.,7,49,Conc.forhalf-maximal
+Table1,Table1 Cont.,7,50,KiP-gp µmol/L 0.035 ‡0.035 0.119 ‡0.119 a0.119 - [13]
+Table1,Table1 Cont.,7,51,inhibition
+Table1,Table1 Cont.,7,52,‡InvitrovaluescalculatedfromrespectiveIC50values.aAssumed;ccalculated;ddefaultvalue;ooptimized
+Table1,Table1 Cont.,7,53,value. AADAC:arylacetamidedeacetylase;Berez.: Berezhkovskiycalculationmethod[40];Ch.d.S.: charge-
+Table1,Table1 Cont.,7,54,dependent Schmitt calculation method [41]; conc.: concentration; cont.: continuous; CYP3A4: cytochrome
+Table1,Table1 Cont.,7,55,P4503A4;EHC:enterohepaticcirculation;FMO3:flavin-containingmonooxygenase3;GET:gastricemptying
+Table1,Table1 Cont.,7,56,time;GFR:glomerularfiltrationrate;intest.: intestinal;KTZ:ketoconazole;M1: N-deacetylketoconazole;M2:
+Table1,Table1 Cont.,7,57,N-deacetyl-N-hydroxylketoconazole;perm.: permeability;P-gp: P-glycoprotein;PK-Sim: PK-Sim®standard
+Table1,Table1 Cont.,7,58,calculationmethod[37];R&R:RodgersandRowlandcalculationmethod[42];UGT1A4:uridinediphosphate
+Table1,Table1 Cont.,7,59,glucuronosyltransferase1A4.
+Table1,Table1 Cont.,7,60,3.2. Drug–FoodInteractionModelEvaluation
+Table1,Table1 Cont.,7,61,"ThePKofketoconazolewasinvestigatedunderbothfastedandfedconditions,as"
+Table1,Table1 Cont.,7,62,clinicaldatashowedconsiderableinfluencesoffoodintakeontheplasmalevelsofketocona-
+Table1,Table1 Cont.,7,63,"zole,especiallyfordosesbelow400mg. Tosimulateoralsolutions,capsules,andtablets,"
+Table1,Table1 Cont.,7,64,particle dissolution was simulated either with negligible particle radii under 0.002 µm
+Table1,Table1 Cont.,7,65,forimmediatelydissolvedparticlesorwithaparticlesizedistributionextrapolatedfrom

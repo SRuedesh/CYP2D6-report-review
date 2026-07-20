@@ -1,0 +1,18 @@
+table_id,title,pdf_page,line_number,text
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,1,Enzyme / Mean reference GeoSD of the reference Relative expression Half-life Half-life
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,2,Processes concentration [µmol/L]a concentration in different organsb liver [hours] intestine [hours]
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,3,Enzymes
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,4,CYP2B6 1.56[10] 1.40c RT-PCR[11] 32 23
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,5,CYP2D6 0.40[10] 0d RT-PCR[11] 51 23
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,6,CYP3A4 4.32[10] 1.18(liver)[7] RT-PCR[11] 36[12] 23[13]
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,7,1.45(duodenum)[7]
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,8,Processes
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,9,Unspec. hep. CLof(E)-4-OH-Clom - 1.40c
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,10,Unspec. hep. CLof(E)-4-OH-DE-Clom - 1.40c
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,11,"CYP:cytochromeP450,(E)-4-OH-Clom: (E)-4-hydroxyclomiphene,(E)-4-OH-DE-Clom: (E)-4-hydroxy-N-desethylclomiphene,GeoSD:geometricstandarddeviation,"
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,12,"RT-PCR:reversetranscriptionpolymerasechainreaction,unspec. hep. CL:unspecifichepaticclearance"
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,13,a [µmolprotein/L]inthetissueofthehighestexpression
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,14,b PK-Sim® expressiondatabaseprofile
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,15,c geometricstandarddeviationwithcoefficientofvariation(CV)of35%assumed
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,16,d asdescribedinSection1.2
+Table S3,Table S3 System-dependent parameters and expression of relevant enzymes.,6,17,6

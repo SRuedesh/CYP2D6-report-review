@@ -1,0 +1,44 @@
+table_id,title,pdf_page,line_number,text
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,1,Quinidineadministration
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,2,Dosesalt[mg] Dosebase[mg] Route n Populationa Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Molecule Dataset Reference
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,3,260.3b 162.2 s.d.iv60mininf 7 European[21] - - - - QUI te Fremstad1979[22]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,4,300b 187.5 s.d.iv30mininf 9 American[23] 0 28.6(22-37) 68.4 - QUI te Darbar1997c[24]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,5,300b 187.5 s.d.iv30mininf 9 American[23] 0 28.6(22-37) 71.5 - QUI te Darbar1997d[24]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,6,6/kgb 3.74/kg s.d.iv25mininf 1 American[23] 0 32 82 - QUI te Guentert1979[25]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,7,6/kgb 3.74/kg s.d.iv25mininf 1 American[23] 0 23 70.4 - QUI te Guentert1979[25]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,8,6/kgb 3.74/kg s.d.iv25mininf 1 American[23] 0 23 72.2 - QUI te Guentert1979[25]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,9,6.42/kgb 4.00/kg s.d.iv20mininf 12 Asian[26] 0 22.1 66.5 - QUI te Shin2007[27]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,10,6.42/kgb 4.00/kg s.d.iv20mininf 7 American[23] 0 26.2 69.8 - QUI te Shin2007[27]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,11,6.42/kgb 4.00/kg s.d.iv20mininf 12 Asian[26] 100 22.7 53.4 - QUI te Shin2007[27]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,12,6.42/kgb 4.00/kg s.d.iv20mininf 6 American[23] 100 27.7 60.7 - QUI te Shin2007[27]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,13,"481.4b 300 s.d.iv15mininf 1 European[21] 0 27 60 - QUI,QUB tr Ochs1980[28]"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,14,"481.4b 300 s.d.iv15mininf 1 European[21] 0 23 80 - QUI,QUB tr Ochs1980[28]"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,15,520.6b 324.4 s.d.iv60mininf 6 European[21] - - - - QUI te Fremstad1979[22]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,16,"0.1e 0.08 s.d.posol 7 Japanese[29] 0 27 - 21.8 QUI,OHQ tr Maeda2011[30]"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,17,"1e 0.83 s.d.posol 7 Japanese[29] 0 27 - 21.8 QUI,OHQ tr Maeda2011[30]"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,18,"10e 8.29 s.d.posol 7 Japanese[29] 0 27 - 21.8 QUI,OHQ tr Maeda2011[30]"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,19,"100e 82.87 s.d.posol 7 Japanese[29] 0 27 - 21.8 QUI,OHQ tr Maeda2011[30]"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,20,100e 82.87 s.d.potab 9 European[21] 56 25(21-32) 64(41-80) - QUI te Kaukonen1997[31]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,21,"200e 165.7 s.d.pocap 10 European[21] 0 (21-26) (62-85) (19-26) QUI,OHQ tr Andreasen2007[32]"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,22,"200e 165.7 s.d.potab 6 European[21] 0 - - - QUI,OHQ te Damkier1999[33]"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,23,"200e 165.7 s.d.potab 6 European[21] 0 - - - QUI,OHQ te Damkier1999a[34]"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,24,200e 165.7 s.d.potab 12 European[21] 0 24(19-37) 75(65-101) - QUI te Laganière1996[35]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,25,200e 165.7 s.d.posol 13 American[23] 11 (22-40) - - QUI te Mason1976[36]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,26,200e 165.7 s.d.pocap 13 American[23] 11 (22-40) - - QUI te Mason1976[36]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,27,200e 165.7 s.d.potab 13 American[23] 11 (22-40) - - QUI te Mason1976[36]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,28,250e 207.2 s.d.pocap 8 European[21] 0 (18-26) (48-62) (162.5-180)f QUI te Rao1995[37]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,29,400e 331.5 s.d.potab 8 European[21] 0 (22-34) - - QUI te Bleske1990[38]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,30,"400e 331.5 s.d.potab 8 European[21] 0 (22-29) (60-94) - QUI,OHQ te Ching1991[39]"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,31,400e 331.5 s.d.potab 6 European[21] 0 (23-34) - - QUI te Edwards1987[40]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,32,400e 331.5 s.d.potab 6 American[23] 0 (25-38) - - QUI te Hardy1983[41]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,33,400e 331.5 s.d.potab 9 American[23] 0 (21-35) - - QUI te Kolb1984[42]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,34,400e 331.5 s.d.potab 7 European[21] 43 28.9(27-31) 68.4(57.7-79.5) - QUI te Ochs1978[43]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,35,400e 331.5 s.d.potab 11 American[23] 0 (20-37) - - - te Strum1977g[44]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,36,600e 497.2 s.d.potab 9 American[23] 0 28.6(22-27) 68.4 - QUI tr/te Darbar1997c[24]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,37,600e 497.2 s.d.potab 9 American[23] 0 28.6(22-37) 71.5 - QUI te Darbar1997d[24]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,38,600e 497.2 s.d.potab 8 European[21] 0 26.4(23-37)) 67.1(60-76) 1.74(1.60-1.83)f QUI te Frigo1977[45]
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,39,"BMI:bodymassindex,calc:calculated,cap:capsule,fem:females,inf:infusion,iv:intravenous,n:numberofstudyparticipants,OHQ:3-hydroxyquinidine,po:oral,q.i.d.:fourtimesdaily,QUB:quinidine"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,40,"unbound,QUI:quinidine,s.d.:singledose,sol:solution,tab:tablet,te:testdataset,t.i.d.:threetimesdaily,tr:trainingdataset,-:notavailable.Valuesaregivenasmean(range).Respectivedosesof"
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,41,quinidinebasewerecalculatedandincorporatedinsimulations.aPopulationusedinsimulations.bQuinidineglucunatedose.cLow-saltdiet.dHigh-saltdiet.eQuinidinesulfatedose.fHeightofsubjects
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,42,[cm].gAdministrationoffourimmediate-releaseformulations(TreatmentA-D).
+TableS4,TableS4 : Clinicalstudydatausedforquinidinemodeldevelopment,7,43,6

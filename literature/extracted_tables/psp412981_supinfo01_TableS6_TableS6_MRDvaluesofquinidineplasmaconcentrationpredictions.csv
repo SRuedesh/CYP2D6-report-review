@@ -1,0 +1,55 @@
+table_id,title,pdf_page,line_number,text
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,1,Quinidineadministration
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,2,Dosesalt[mg] Dosebase[mg] Route Molecule Dataset MRD Reference
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,3,Quinidine
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,4,260.3a 162.2 s.d.iv60mininf QUI te 1.48 Fremstad1979[22]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,5,300a 187.5 s.d.iv30mininf QUI te 2.05 Darbar1997b[24]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,6,300a 187.5 s.d.iv30mininf QUI te 1.83 Darbar1997c[24]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,7,6/kga 3.74/kg s.d.iv25mininf QUI te 1.37 Guentert1979[25]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,8,6/kga 3.74/kg s.d.iv25mininf QUI te 1.32 Guentert1979[25]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,9,6/kga 3.74/kg s.d.iv25mininf QUI te 1.81 Guentert1979[25]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,10,6.42/kga 4.00/kg s.d.iv20mininf QUI te 1.42 Shin2007[27]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,11,6.42/kga 4.00/kg s.d.iv20mininf QUI te 1.24 Shin2007[27]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,12,6.42/kga 4.00/kg s.d.iv20mininf QUI te 1.56 Shin2007[27]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,13,6.42/kga 4.00/kg s.d.iv20mininf QUI te 1.38 Shin2007[27]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,14,481.4a 300 s.d.iv15mininf QUI tr 1.40 Ochs1980[28]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,15,481.4a 300 s.d.iv15mininf QUI tr 1.59 Ochs1980[28]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,16,520.6a 324.4 s.d.iv60mininf QUI te 1.42 Fremstad1979[22]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,17,0.1d 0.08 s.d.posol QUI tr 2.33 Maeda2011[30]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,18,1d 0.83 s.d.posol QUI tr 1.79 Maeda2011[30]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,19,10d 8.29 s.d.posol QUI tr 1.56 Maeda2011[30]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,20,100d 82.87 s.d.posol QUI tr 1.49 Maeda2011[30]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,21,100d 82.87 s.d.potab QUI te 1.28 Kaukonen1997[31]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,22,200d 165.7 s.d.pocap QUI tr 1.21 Andreasen2007[32]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,23,200d 165.7 s.d.potab QUI te 1.27 Damkier1999[33]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,24,200d 165.7 s.d.potab QUI te 1.18 Damkier1999a[34]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,25,200d 165.7 s.d.potab QUI te 1.49 Laganière1996[35]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,26,200d 165.7 s.d.posol QUI te 1.30 Mason1976[36]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,27,200d 165.7 s.d.pocap QUI te 1.43 Mason1976[36]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,28,200d 165.7 s.d.potab QUI te 1.85 Mason1976[36]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,29,250d 207.2 s.d.pocap QUI te 2.29 Rao1995[37]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,30,400d 331.5 s.d.potab QUI te 1.44 Bleske1990[38]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,31,400d 331.5 s.d.potab QUI te 1.49 Ching1991[39]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,32,400d 331.5 s.d.potab QUI te 1.73 Edwards1987[40]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,33,400d 331.5 s.d.potab QUI te 1.86 Hardy1983[41]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,34,400d 331.5 s.d.potab QUI te 2.12 Kolb1984[42]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,35,400d 331.5 s.d.potab QUI te 1.47 Ochs1978[43]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,36,400d 331.5 s.d.potab QUI tr 1.33 Strum1977(A)[44]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,37,400d 331.5 s.d.potab QUI tr 1.28 Strum1977(B)[44]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,38,400d 331.5 s.d.potab QUI te 1.33 Strum1977(C)[44]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,39,400d 331.5 s.d.potab QUI te 1.29 Strum1977(D)[44]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,40,600d 497.2 s.d.potab QUI te 1.90 Darbar1997b[24]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,41,600d 497.2 s.d.potab QUI te 1.50 Darbar1997c[24]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,42,600d 497.2 s.d.potab QUI te 1.28 Frigo1977[45]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,43,200d 165.7 t.i.d.potab QUI te 1.07 Bolme1977[46]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,44,300d 248.6 t.i.d.potab QUI te 1.12 Bolme1977[46]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,45,400d 331.5 t.i.d.potab QUI te 1.09 Bolme1977[46]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,46,400+200d 331.5+165.7 s.d.+q.i.d.potab QUI tr 1.28 Ochs1978[43]
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,47,"MeanQUIMRDtrainingdataset(range): 1.53(1.21–2.33),9/10withMRD≤2"
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,48,"MeanQUIMRDtestdataset(range): 1.51(1.07–2.29),30/33withMRD≤2"
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,49,"OverallQUIMRD(range): 1.51(1.07–2.33),39/43withMRD≤2"
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,50,"cap:capsule,inf:infusion,iv:intravenous,MRD:meanrelativedeviation,OHQ:3-hydroxyquinidine,po:oral,q.i.d.:"
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,51,"fourtimesdaily,QUB:quinidineunbound,QUI:quinidine,s.d.:singledose,sol:solution,tab:tablet,te:testdataset,"
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,52,"t.i.d.:threetimesdaily,tr:trainingdataset.Respectivedosesofquinidinebasewerecalculatedandincorporatedin"
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,53,simulations.aQuinidinegluconatedose.bLow-saltdiet.cHigh-saltdiet.dQuinidinesulfatedose.
+TableS6,TableS6 : MRDvaluesofquinidineplasmaconcentrationpredictions,25,54,24

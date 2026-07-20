@@ -1,0 +1,32 @@
+table_id,title,pdf_page,line_number,text
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,1,Model(PK-Sim®Version) Mechanism Parameter Value Publication Modelrepository
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,2,Quinidine(V11) Feicketal.2023[66] Quinidine-Model
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,3,Quinidine Competitiveinhibition CYP2D6Ki[µmol/L] 0.017
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,4,Competitiveinhibition P-gpKi[µmol/L] 0.10
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,5,3-Hydroxyquinidine Competitiveinhibition CYP2D6Ki[µmol/L] 2.30
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,6,"Rifampicin(V11) Hankeetal.2018[50] Rifampicin-Model(OSP,v1.2)a"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,7,Rifampicin Induction CYP3A4Emax 9.00
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,8,Induction CYP3A4EC50[µmol/L] 0.34
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,9,Competitiveinhibition CYP3A4Ki[µmol/L] 18.50
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,10,Induction P-gpEmax 2.50
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,11,Induction P-gpEC50[µmol/L] 0.34
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,12,Competitiveinhibition P-gpKi[µmol/L] 169.00
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,13,Verapamil(V11) Hankeetal.2020a[67] Verapamil-Norverapamil-Model
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,14,R-Verapamil Mechanism-basedinactivation CYP3A4KI[µmol/L] 27.63
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,15,Mechanism-basedinactivation CYP3A4kinact[1/min] 0.038
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,16,Non-competitiveinhibition P-gpKi[µmol/L] 0.038
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,17,S-Verapamil Mechanism-basedinactivation CYP3A4KI[µmol/L] 3.85
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,18,Mechanism-basedinactivation CYP3A4kinact[1/min] 0.034
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,19,Non-competitiveinhibition P-gpKi[µmol/L] 0.038
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,20,R-Norverapamil Mechanism-basedinactivation CYP3A4KI[µmol/L] 6.10
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,21,Mechanism-basedinactivation CYP3A4kinact[1/min] 0.048
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,22,Non-competitiveinhibition P-gpKi[µmol/L] 0.038
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,23,S-Norverapamil Mechanism-basedinactivation CYP3A4KI[µmol/L] 2.90
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,24,Mechanism-basedinactivation CYP3A4kinact[1/min] 0.080
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,25,Non-competitiveinhibition P-gpKi[µmol/L] 0.038
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,26,"CYP:cytochromeP450,EC50:concentrationforhalfmaximalinduction,Emax:maximalinductioneffect,Ki:dissociationconstantoftheinhibitor-enzyme/transporter(competitive)"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,27,"andinhibitor-enzyme/transporter(-substrate)complex(non-competitive),KI:concentrationfor50%inactivation(mechanism-basedinactivation),kinact:maximuminactivationrate"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,28,"(mechanism-basedinactivation),OSP:OpenSystemsPharmacology,P-gp: P-glycoprotein. Ifnototherwiseindicated,interactionconstantswereadoptedfromtherespective"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,29,publishedmodels.Hyperlinksrefertotherespectivemodelrepositories.aOpenSystemsPharmacologymodelrepository(https://github.com/Open-Systems-Pharmacology).b
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,30,modificationbyFeicketal.[66].
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),32,31,31

@@ -1,0 +1,24 @@
+table_id,title,pdf_page,line_number,text
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,1,last max
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,2,Drugadministration DDIAUClastratio DDICmaxratio
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,3,Perpetrator Atomoxetine tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs Phenotype/AS Molecule Reference
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,4,Bupropion
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,5,150/300mgq.d.po 25mgs.d.po 48 1.00 1.29 0.78 1.00 1.03 0.98 PM ATO Todor2016[74]
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,6,150/300mgq.d.po 25mgs.d.po 48 3.75 4.80 0.78 1.35 1.93 0.70 NM ATO Todor2016[74]
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,7,"MeanGMFE(range): 1.32(1.28–1.36),2/2withGMFE≤2 1.19(1.02–1.6),2/2withGMFE≤2"
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,8,Fluvoxamine
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,9,50/100mgq.d.po 25mgs.d.po 24 1.35 1.30 1.04 1.16 1.36 0.85 NM ATO Todor2017[97]
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,10,"MeanGMFE(range): 1.04(-),1/1withGMFE≤2 1.17(-),1/1withGMFE≤2"
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,11,Paroxetine
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,12,20mgq.d.po 20mgs.d.po 24 1.80 2.80 0.64 1.15 1.28 0.90 AS=0 ATO Jung2020[71]
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,13,20mgq.d.po 20mgs.d.po 24 3.69 4.70 0.79 1.49 1.71 0.87 AS=1.25 ATO Jung2020[71]
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,14,20mgq.d.po 20mgs.d.po 24 5.98 10.57 0.57 1.78 2.21 0.87 AS=2 ATO Jung2020[71]
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,15,20mgb.i.d./q.d.po 25mgs.d.po 48 3.96 5.73 0.69 1.34 1.73 0.78 - ATO Todor2015[99]
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,16,20mgq.d.po 20mgb.i.d.po 96 9.04 13.87 0.65 2.58 3.70 0.70 NM ATO Belle2002[100]
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,17,"MeanGMFE(range): 1.52(1.27–1.77),5/5withGMFE≤2 1.25(1.12–1.43),5/5withGMFE≤2"
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,18,"OverallGMFE(range): 1.41(1.04–1.77),8/8withGMFE≤2 1.22(1.02–1.43),8/8withGMFE≤2"
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,19,"AS:CYP2D6activityscore,ATO:atomoxetine,AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,b.i.d.:twice"
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,20,"daily,Cmax: maximumplasmaconcentration,DDI:drug-druginteraction,GMFE:geometricmeanfolderror,NM:CYP2D6normalmetabolizer,obs: observed,PM:CYP2D6poor"
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,21,"metabolizer,po:oral,pred:predicted,q.d.:oncedaily,s.d.:singledose,tlast:timeofthelastconcentrationmeasurement.Ifperpetratororvictimdrugswereappliedinformofsalts,the"
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,22,respectivedoseofbasewascalculatedandincorporatedinsimulations.
+TableS17,TableS17 : PredictedandobservedDDIAUC andC ratiosinvolvingatomoxetineasvictimdrug,48,23,47

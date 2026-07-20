@@ -1,0 +1,19 @@
+table_id,title,pdf_page,line_number,text
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,1,Route Dose n Females Age Weight CYP2D6 Metabolite Dataset References
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,2,[mg] [%] [years] [kg] activity measured
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,3,PBPK base model building and evaluation
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,4,po(tabsd) 2 36 33 32 79 - no training Darwish2015[11]
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,5,"po(tab,sd) 1 10 0 (23-38) (65-80) AS=1.25* yes test Kim2008[22]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,6,"po(tab,sd) 1 11 21 28(22-42) - - no training Markowitz2002[28]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,7,"po(tab,sd) 2 10 0 33(23-44) 64(55-76) - yes training Mahatthanatrakul2012[27]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,8,"po(tab,sd) 4 10 0 31 (55-76) - no test Mahatthanatrakul2007[26]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,9,"po(tab,sd) 1 12 0 24(20-28) 65(53-86) AS=1* yes test Nakagami2005[32]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,10,DGI model building and evaluation
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,11,"po(tab,qd) 2 8 27 43(18-63) - g-EM no training Bondolfi2001[6]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,12,"po(tab,qd) 2 3 27 43(18-63) - g-PM no training Bondolfi2001[6]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,13,"po(tab,sd) 1 6 33 24(19-27) 67(51-86) AS=0* yes test Novalbos2010[36]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,14,"po(tab,sd) 1 26 58 23(19-27) 65(43-106) AS=1* yes test Novalbos2010[36]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,15,"po(tab,sd) 1 33 55 23(19-27) 66(46-89) AS=2* yes training Novalbos2010[36]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,16,"po(tab,sd) 1 6 17 23(19-34) 73(56-81) AS=3* yes test Novalbos2010[36]"
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,17,"-: notgiven,*: fullgenotypeprovidedinpublication."
+Table S4.1.2,Table S4.1.2 : Risperidone study table,27,18,27

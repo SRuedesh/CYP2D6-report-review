@@ -1,0 +1,22 @@
+table_id,title,pdf_page,line_number,text
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,1,last max
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,2,Drugadministration DDIAUClastratio DDICmaxratio
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,3,Perpetrator Risperidone tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs AS Molecule Reference
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,4,Ketoconazole
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,5,200mgq.d.po 2mgs.d.po 48 1.16 1.49 0.78 1.55 1.30 1.20 - RIS Mahatthanatrakul2012[124]
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,6,200mgq.d.po 2mgs.d.po 96 1.06 0.54 1.97 1.22 0.54 2.27 - OHR Mahatthanatrakul2012[124]
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,7,"MeanGMFE(range): 1.63(1.29–1.97),2/2withGMFE≤2 1.73(1.20–2.27),1/2withGMFE≤2"
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,8,Rifampicin
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,9,600mgq.d.po 1mgs.dpo 24 0.52 0.51 1.02 0.52 0.76 0.68 AS=1.25 RIS Kim2018[125]
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,10,600mgq.d.po 1mgs.dpo 30 0.79 0.60 1.33 0.81 0.67 1.21 AS=1.25 OHR Kim2018[125]
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,11,600mgq.d.po 4mgs.d.po 48 0.49 0.29 1.69 0.50 0.50 1.01 RIS Mahatthanatrakul2007[126]
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,12,"MeanGMFE(range): 1.35(1.02–1.69),3/3withGMFE≤2 1.23(1.01–1.47),3/3withGMFE≤2"
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,13,Verapamil
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,14,80mgt.i.d.po 1mgs.d.po 24 1.32 1.58 0.83 1.58 1.59 0.99 AS=1 RIS Nakagami2005[127]
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,15,80mgt.i.d.po 1mgs.d.po 24 1.23 1.28 0.96 1.27 1.19 1.07 AS=1 OHR Nakagami2005[127]
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,16,"MeanGMFE(range): 1.12(1.04–1.20),2/2withGMFE≤2 1.04(1.01–1.07),2/2withGMFE≤2"
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,17,"OverallGMFE(range): 1.36(1.02–1.97),7/7withGMFE≤2 1.32(1.01–2.27),6/7withGMFE≤2"
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,18,"AS:CYP2D6activityscore,AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,Cmax:maximumplasmaconcentration,DDI:"
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,19,"drug-druginteraction,GMFE:geometricmeanfolderror,obs:observed,OHR:9-hydroxyrisperidone,po:oral,pred:predicted,q.d.:oncedaily,RIS:risperidone,s.d.:singledose,t.i.d.:threetimesdaily,"
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,20,"tlast:timeofthelastconcentrationmeasurement.Ifperpetratororvictimdrugswereappliedinformofsalts,therespectivedoseofbasewascalculatedandincorporatedinsimulations."
+TableS37,TableS37 : PredictedandobservedDDIAUC andC ratiosinvolvingrisperidoneasvictimdrug,111,21,110

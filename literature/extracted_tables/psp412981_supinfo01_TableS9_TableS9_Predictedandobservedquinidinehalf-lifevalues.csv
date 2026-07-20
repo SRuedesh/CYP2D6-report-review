@@ -1,0 +1,43 @@
+table_id,title,pdf_page,line_number,text
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,1,Quinidineadministration Half-life
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,2,Dosesalt[mg] Dosebase[mg] Route Pred[h] Obs[h] Pred/Obs Molecule Dataset Reference
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,3,Quinidine
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,4,260.3a 162.2 s.d.iv60mininf 6.84 6.42 1.07 QUI te Fremstad1979[22]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,5,300a 187.5 s.d.iv30mininf 6.92 10.20 0.68 QUI te Darbar1997b[24]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,6,300a 187.5 s.d.iv30mininf 7.11 9.67 0.74 QUI te Darbar1997c[24]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,7,481.4a 300 s.d.iv15mininf 8.04 7.52 1.07 QUI tr Ochs1980[28]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,8,481.4a 300 s.d.iv15mininf 7.10 7.88 0.90 QUI tr Ochs1980[28]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,9,520.6a 324.4 s.d.iv60mininf 6.80 6.42 1.06 QUI te Fremstad1979[22]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,10,0.1d 0.08 s.d.posol 7.29 5.07 1.44 QUI tr Maeda2011[30]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,11,1d 0.83 s.d.posol 6.82 5.73 1.19 QUI tr Maeda2011[30]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,12,10d 8.29 s.d.posol 5.79 5.24 1.10 QUI tr Maeda2011[30]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,13,100d 82.87 s.d.posol 6.06 5.59 1.08 QUI tr Maeda2011[30]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,14,100d 82.87 s.d.potab 11.38 7.40 1.54 QUI te Kaukonen1997[31]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,15,200d 165.7 s.d.pocap 7.92 6.88 1.15 QUI tr Andreasen2007[32]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,16,200d 165.7 s.d.potab 8.03 7.90 1.02 QUI te Damkier1999[33]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,17,200d 165.7 s.d.potab 8.03 8.10 0.99 QUI te Damkier1999a[34]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,18,200d 165.7 s.d.potab 8.19 6.80 1.20 QUI te Laganière1996[35]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,19,200d 165.7 s.d.posol 8.23 5.68 1.45 QUI te Mason1976[36]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,20,200d 165.7 s.d.pocap 8.84 5.74 1.54 QUI te Mason1976[36]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,21,200d 165.7 s.d.potab 8.84 7.35 1.20 QUI te Mason1976[36]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,22,250d 207.2 s.d.pocap 6.67 7.00 0.95 QUI te Rao1995[37]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,23,400d 331.5 s.d.potab 7.51 7.90 0.95 QUI te Bleske1990[38]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,24,400d 331.5 s.d.potab 8.71 7.91 1.10 QUI te Ching1991[39]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,25,400d 331.5 s.d.potab 8.72 6.90 1.26 QUI te Edwards1987[40]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,26,400d 331.5 s.d.potab 10.14 5.80 1.75 QUI te Hardy1983[41]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,27,400d 331.5 s.d.potab 9.61 14.91 0.64 QUI te Kolb1984[42]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,28,400d 331.5 s.d.potab 6.38 6.10 1.05 QUI te Ochs1978[43]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,29,400d 331.5 s.d.potab 8.09 5.36 1.51 QUI tr Strum1977(A)[44]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,30,400d 331.5 s.d.potab 8.09 5.36 1.51 QUI tr Strum1977(B)[44]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,31,400d 331.5 s.d.potab 8.09 5.36 1.51 QUI te Strum1977(C)[44]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,32,400d 331.5 s.d.potab 8.09 5.36 1.51 QUI te Strum1977(D)[44]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,33,600d 497.2 s.d.potab 7.08 7.93 0.89 QUI te Darbar1997b[24]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,34,600d 497.2 s.d.potab 7.41 8.12 0.91 QUI te Darbar1997c[24]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,35,600d 497.2 s.d.potab 7.32 7.87 0.93 QUI te Frigo1977[45]
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,36,"MeanQUIGMFEtrainingdataset(range): 1.23(1.07–1.51),9/9withGMFE≤2"
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,37,"MeanQUIGMFEtestdataset(range): 1.24(1.01–1.75),23/23withGMFE≤2"
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,38,"OverallQUIGMFE(range): 1.24(1.01–1.75),32/32withGMFE≤2"
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,39,"cap:capsule,GMFE:geometricmeanfolderror,inf:infusion,iv:intravenous,obs:observed,po:oral,pred:predicted,q.i.d.:fourtimesdaily,QUI:quinidine,"
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,40,"s.d.:singledose,tab:tablet,te:testdataset,t.i.d.:threetimesdaily,tr:trainingdataset.Respectivedosesofquinidinebasewerecalculatedandincorporated"
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,41,insimulations.aQuinidinegluconatedose.bLow-saltdiet.cHigh-saltdiet.dQuinidinesulfatedose.
+TableS9,TableS9 : Predictedandobservedquinidinehalf-lifevalues,31,42,30

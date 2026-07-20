@@ -1,0 +1,37 @@
+table_id,title,pdf_page,line_number,text
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,1,AADAC CYP1A2 CYP2B6 CYP2C8 CYP2C19 CYP2D6 CYP3A4 EPHX1 UGT2B7 UGT2B15
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,2,Properties
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,3,Localization Intracellular Intracellular Intracellular Intracellular Intracellular Intracellular Intracellular Intracellular Intracellular Intracellular
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,4,"Half-lifeliver/intestine[h]a 36/23 39/23 32/23 23/23 26/23 51/23 36/23[18,19] 36/23 36/23 36/23"
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,5,Relativeexpressioninvariousorgansandtissues[%]
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,6,"Datasource RT-PCR[1] RT-PCR[3] RT-PCR[1] RT-PCR[3] RT-PCR[3,20] RT-PCR[3] RT-PCR[3] RT-PCR[1] EST[6] RT-PCR[1]"
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,7,BloodCells 0 0 0 0 0 0 0 1 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,8,Plasma 0 0 0 0 0 0 0 1 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,9,Bone 0 0 0 0 0 0 0 2 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,10,Brain 0 0 0 0 0 1 0 4 8 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,11,Fat 0 0 0 0 0 0 0 0 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,12,Gonads 0 0 1 1 0 77 0 18 13 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,13,Heart 0 0 0 0 0 0 0 12 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,14,Kidney 0 0 10 0 0 2 1 15 100 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,15,LiverPeriportal 100 100 100 100 100 100 100 100 23 100
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,16,LiverPericentral 100 100 100 100 100 100 100 100 23 100
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,17,Lung 3 0 60 0 0 2 0 14 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,18,Muscle 0 0 0 0 0 0 0 36 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,19,Pancreas 15 0 0 0 0 0 0 10 0 2
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,20,Skin 0 0 0 0 0 0 0 0 3 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,21,Spleen 0 0 0 0 0 0 0 6 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,22,Duodenummucosa 25 0 7 0 2 9 7 6 4 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,23,Upperjejunummusoca 25 0 7 0 1 9 7 6 4 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,24,Lowerjejunummucosa 25 0 7 0 1 9 7 6 4 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,25,Upperileummucosa 25 0 7 0 1 9 7 6 4 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,26,Lowerileummucosa 25 0 7 0 1 9 7 6 4 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,27,Colonascendensmucosa 0 0 0 0 0 0 0 4 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,28,Colontransversummucosa 0 0 0 0 0 0 0 4 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,29,Colondescendensmucosa 0 0 0 0 0 0 0 4 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,30,Colonsigmoidmucosa 0 0 0 0 0 0 0 4 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,31,Stomachnon-muc.tissue 8 0 0 0 0 0 0 5 13 3
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,32,Smallintestinenon-muc.tissue 25 0 7 0 1 9 7 6 4 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,33,Largeintestinenon-muc.tissue 0 0 0 0 0 0 0 4 0 0
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,34,"AADAC:arylacetamidedeacetylase,CYP:cytochromeP450,EPHX:epoxidehydrolase,EST:expressedsequencetag,non-muc.:non-mucosal,RT-PCR:reversetranscription-polymerasechain"
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,35,"reactionmeasuredexpressionprofile,UGT:uridine5’-diphospho-glucuronosyltransferase.aInformationfromPK-Sim®expressiondatabase."
+TableS2,TableS2 : Expressiondataofrelevantenzymes,4,36,3

@@ -1,0 +1,19 @@
+table_id,title,pdf_page,line_number,text
+TableS2.2,TableS2.2 ,5,1,"As depicted in Figure 1, ketoconazole is metabolized by CYP3A4, AADAC, and"
+TableS2.2,TableS2.2 ,5,2,"UGT1A4. Here,AADACcatalyzestheformationofM1,whichisfurthermetabolizedby"
+TableS2.2,TableS2.2 ,5,3,flavin-containingmonooxygenase3(FMO3)toM2. Theseprocesseswereimplemented
+TableS2.2,TableS2.2 ,5,4,viaMichaelis–MentenkineticsusingMichaelis–Mentenconstants(K )forAADACand
+TableS2.2,TableS2.2 ,5,5,M
+TableS2.2,TableS2.2 ,5,6,FMO3 transformations from the literature. As no K value for CYP3A4 metabolism
+TableS2.2,TableS2.2 ,5,7,M
+TableS2.2,TableS2.2 ,5,8,"of ketoconazole was found in the literature, the inhibition constant (K) of ketocona-"
+TableS2.2,TableS2.2 ,5,9,i
+TableS2.2,TableS2.2 ,5,10,zole’s CYP3A4 inhibition was used as a surrogate value for K [13]. M2 metabolism
+TableS2.2,TableS2.2 ,5,11,M
+TableS2.2,TableS2.2 ,5,12,"viaFMO3wasimplementedasFMO3-mediatedfirst-orderclearance,asnodataonthis"
+TableS2.2,TableS2.2 ,5,13,process were available. The developed parent–metabolites model included reversible
+TableS2.2,TableS2.2 ,5,14,"autoinhibition of CYP3A4 and P-gp. DDIs with the CYP3A4 victim drugs alfentanil,"
+TableS2.2,TableS2.2 ,5,15,"alprazolam,midazolam,andtriazolamaswellastheP-gpvictimdrugdigoxinweresimu-"
+TableS2.2,TableS2.2 ,5,16,lated. Anoverviewofthedrug-dependentparametersandtherespectiveimplemented
+TableS2.2,TableS2.2 ,5,17,metabolic processes is summarized in Table 1 and listed in more detail in Table S1.3 in
+TableS2.2,TableS2.2 ,5,18,theSupplementaryMaterials.

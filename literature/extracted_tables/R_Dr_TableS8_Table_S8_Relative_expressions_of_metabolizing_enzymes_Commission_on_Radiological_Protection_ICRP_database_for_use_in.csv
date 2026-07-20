@@ -1,0 +1,25 @@
+table_id,title,pdf_page,line_number,text
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,1,"transport proteins, and protein binding partners used for the creation of the simulations. CYP2D6 activity for the different virtual individuals"
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,2,"virtual populations are given in Tables S9, S10. CYP2D6 activity levels was adjusted based on the respective activity score.20 Administration"
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,3,were adjusted according to the respective study report. If no information protocols for the victim and perpetrator drugs were simulated accord-
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,4,on the CYP2D6 phenotype/genotype of a study population was avail- ing to the standard doses stated in the respective prescribing infor-
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,5,"able, a CYP2D6 normal metabolizer phenotype was assumed, as it is the mation, as listed in Section S8. Subsequently, dose adjustments were"
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,6,most commonly reported phenotype in the included clinical studies. performed for the simulated D(D)GI scenarios matching the expo-
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,7,"sure of victim monotherapy for activity score 2 (normal metabolizer,"
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,8,wild- type). Since simulated DD(G)I scenarios were expected to typi-
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,9,Effect model evaluation
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,10,"cally result in dose reductions, victim doses were adjusted more finely,"
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,11,"To evaluate the effects of DGIs, DDIs, and DDGIs, population pre-"
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,12,using 1% steps for doses <100% of the original. For doses exceeding
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,13,dictions of victim drug concentrations were plotted alongside their re-
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,14,"100%, adjustments were simulated in 10% steps to optimally align the spective observed plasma concentrations alone and during perpetrator"
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,15,steady- state AUC (AUC ) with the reference exposure following the
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,16,"co- administration. Furthermore, predicted compared with observed ss"
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,17,matching-e xposure principle.
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,18,DD(G)I ratios were calculated according to Eq. 1 and visually compared
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,19,in goodness-o f-f it plots.
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,20,PK RESULTS
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,21,EffectPKratio=
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,22,PK
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,23,Effect
+Table S8,"Table S8 Relative expressions of metabolizing enzymes, Commission on Radiological Protection (ICRP) database for use in",3,24,(1) DD(G)I network development

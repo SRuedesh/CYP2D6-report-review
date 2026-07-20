@@ -1,0 +1,36 @@
+table_id,title,pdf_page,line_number,text
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,1,last max
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,2,Drugadministration DDIAUClastratio DDICmaxratio
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,3,Perpetrator Quinidine tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs Molecule Dataset Reference
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,4,Carbamazepine
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,5,200/400mgb.i.d.po 200mgas.d.po 24 0.43 0.41 1.07 0.57 0.50 1.14 QUI tr Andreasen2007[32]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,6,200/400mgb.i.d.po 200mgas.d.po 24 0.77 0.90 0.86 1.24 1.48 0.83 OHQ tr Andreasen2007[32]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,7,"MeanGMFE(range): 1.11(1.07–1.16),2/2withGMFE≤2 1.17(1.14–1.20),2/2withGMFE≤2"
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,8,Cimetidine
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,9,300mgq.d.po 400mgas.d.po 9 1.00 1.13 0.88 1.00 0.90 1.11 QUI te Kolb1984[42]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,10,300mgq.i.d.po 400mgas.d.po 12 1.00 1.28 0.79 1.01 1.26 0.80 QUI te Hardy1983[41]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,11,"MeanGMFE(range): 1.20(1.14–1.27),2/2withGMFE≤2 1.18(1.11–1.25),2/2withGMFE≤2"
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,12,Fluvoxamine
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,13,100mgq.d.po 200mgas.d.po 48 1.21 1.66 0.73 1.01 1.32 0.77 QUI te Damkier1999a[34]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,14,100mgq.d.po 200mgas.d.po 48 1.16 1.23 0.94 0.92 0.96 0.95 OHQ te Damkier1999a[34]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,15,"MeanGMFE(range): 1.22(1.06–1.38),2/2withGMFE≤2 1.17(1.05–1.30),2/2withGMFE≤2"
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,16,Itraconazole
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,17,200mgq.d.po 100mgas.d.po 24 1.71 1.95 0.88 1.41 1.61 0.88 QUI te Kaukonen1997[31]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,18,"MeanGMFE: 1.14,1/1withGMFE≤2 1.14,1/1withGMFE≤2"
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,19,Omeprazole
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,20,40mgq.d.po 400mgas.d.po 48 1.04 1.15 0.90 0.99 1.12 0.89 QUI te Ching1991[39]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,21,40mgq.d.po 400mgas.d.po 48 0.98 0.90 1.09 1.00 0.85 1.17 OHQ te Ching1991[39]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,22,"MeanGMFE(range): 1.10(1.09–1.11),2/2withGMFE≤2 1.15(1.13–1.17),2/2withGMFE≤2"
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,23,Rifampicin
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,24,600mgq.d.po 200mgas.d.po 10 0.18 0.12 1.52 0.40 0.34 1.18 QUI te Damkier1999[33]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,25,600mgq.d.po 200mgas.d.po 10 0.36 0.78 0.47 0.92 2.90 0.32 OHQ te Damkier1999[33]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,26,"MeanGMFE(range): 1.83(1.52–2.13),1/2withGMFE≤2 2.17(1.18–3.15),1/2withGMFE≤2"
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,27,Verapamil
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,28,80mgt.i.d.po 400mgas.d.po 12 1.48 1.21 1.22 1.19 0.96 1.25 QUI te Edwards1987[40]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,29,120mgt.i.d.po 400mgas.d.po 12 1.72 1.25 1.38 1.27 0.96 1.33 QUI te Edwards1987[40]
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,30,"MeanGMFE(range): 1.34(1.30–1.38),2/2withGMFE≤2 1.31(1.29–1.33),2/2withGMFE≤2"
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,31,"OverallGMFE(range): 1.29(1.06–2.19),12/13withGMFE≤2 1.34(1.05–3.15),12/13withGMFE≤2"
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,32,"AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,b.i.d.:twicedaily,Cmax:maximumplasmaconcentration,DDI:drug-drug"
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,33,"interaction,GMFE:geometricmeanfolderror,obs:observed,OHQ:3-hydroxyquinidine,po:oral,pred:predicted,q.d.:oncedaily,QUI:quinidine,s.d.:singledose,te:testdataset,t.i.d.:threetimes"
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,34,"daily,tlast:timeofthelastconcentrationmeasurement,tr:trainingdataset.Respectivedosesofquinidinebasewerecalculatedandincorporatedinsimulations.aQuinidinesulfatedose."
+TableS15,TableS15 : PredictedandobservedDDIAUC andC ratiosinvolvingquinidineasvictimdrug,52,35,51

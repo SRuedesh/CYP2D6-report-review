@@ -1,0 +1,22 @@
+table_id,title,pdf_page,line_number,text
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,1,Dose[mg]a Route n Populationb Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Phenotype/AS Molecule Reference
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,2,Intravenous
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,3,50(44) s.d.iv60mininf 3 European[3] 33 29(24–35) - - PM DES Brøsen1988[4]
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,4,50(44) s.d.iv60mininf 4 European[3] 75 29.75(22–37) - - NM DES Brøsen1988[4]
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,5,50(44) s.d.iv60mininf 4 European[3] 50 23.75(22–27) - - fastNM DES Brøsen1988[4]
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,6,Oral
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,7,25(22) s.d.po 6 European[3] 21 (27–51) - - PM DES Spina1987[5]
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,8,25(22) s.d.po 8 European[3] 21 (27–51) - - NM DES Spina1987[5]
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,9,"100(88) s.d.po 6 European[3] 83 26.8(24–33) - - AS=2 DES,OHD Bergmann2001[20]"
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,10,"100(88) s.d.po 6 European[3] 33 36.7(22–54) - - AS=2.5 DES,OHD Bergmann2001[20]"
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,11,100(88) s.d.po 6 European[3] 50 28.8(23–34) - - PM DES Brøsen1986[21]
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,12,"100(88) s.d.po 6 European[3] 50 28.3(21–36) - - NM DES,OHD Brøsen1986[21]"
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,13,"100(88) s.d.po 6 European[3] 50 24.1(21–30) - - fastNM DES,OHD Brøsen1986[21]"
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,14,100(88) s.d.po 8 European[3] 0 (22–24) - - PM DES Brøsen1993[22]
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,15,"100(88) s.d.po 5 European[3] 0 (22–24) - - NM DES,OHD Brøsen1993[22]"
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,16,"100(88) s.d.po 4 European[3] 0 (22–24) - - fastNM DES,OHD Brøsen1993[22]"
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,17,"AS:CYP2D6activityscore,BMI:bodymassindex,calc:calculated,DES:desipramine,DGI:drug-geneinteraction,fem:females,inf:infusion,iv:intravenous,n:numberof"
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,18,"studyparticipants,NM:CYP2D6normalmetabolizer,OHD:2-hydroxydesipramine,PM:CYP2D6poormetabolizer,po:oral,-:notavailable.Valuesaregivenasmean(range)."
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,19,Respectivedosesofdesipraminebasewerecalculatedandincorporatedinsimulations.aDosegivenasdesipraminehydrochloride(desipraminebase).bPopulationusedin
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,20,simulations.
+TableS6,TableS6 : ClinicalstudydatausedfordesipramineDGImodeldevelopment,18,21,17

@@ -1,0 +1,36 @@
+table_id,title,pdf_page,line_number,text
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,1,Model(PK-Sim®Version) Mechanism Parameter Value Publication Modelrepository
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,2,"Erythromycin(V11) Erythromycin-Model(OSP,v1.3)a"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,3,Erythromycin Mechanism-basedinactivation CYP3A4KI 7.60
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,4,Mechanism-basedinactivation CYP3A4kinact[µmol/L] 0.03
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,5,"Fluvoxamine(V11) Britzetal.2019[61] Fluvoxamine-Model(OSP,v1.2)a"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,6,Fluvoxamine Competitiveinhibition CYP3A4Ki[µmol/L] 1.60
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,7,Competitiveinhibition CYP2D6Ki[µmol/L] 8.2 [62]
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,8,Competitiveinhibition CYP2C19Ki[nmol/L] 3.60 [63]
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,9,"Itraconazole(V11) Hankeetal.2018[50] Itraconazole-Model(OSP,v1.3)a"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,10,Itraconazole Competitiveinhibition CYP3A4Ki[nmol/L] 1.30
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,11,Competitiveinhibition P-gpKi[nmol/L] 8.00
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,12,Hydroxy-itraconazole Competitiveinhibition CYP3A4Ki[nmol/L] 14.40
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,13,Keto-itraconazole Competitiveinhibition CYP3A4Ki[nmol/L] 5.12
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,14,N-Desalkyl-itraconazole Competitiveinhibition CYP3A4Ki[nmol/L] 0.32
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,15,Ketoconazole(V11) Maroketal.2023[64] Ketoconazole-DDI-Model
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,16,Ketoconazole Competitiveinhibition CYP3A4Ki[µmol/L] 0.008
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,17,Competitiveinhibition P-gpKi[µmol/L] 0.035
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,18,N-Deacetylketoconazole Competitiveinhibition CYP3A4Ki[µmol/L] 0.022
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,19,Competitiveinhibition P-gpKi[µmol/L] 0.119
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,20,N-Deacetyl-N-Hydroxyketoconazole Competitiveinhibition CYP3A4Ki[µmol/L] 0.022
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,21,Competitiveinhibition P-gpKi[µmol/L] 0.119
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,22,"Omeprazole(V11) Kanacheretal.2020[54] Omeprazole-Model(OSP,v1.1)a"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,23,R-Omeprazole Competitiveinhibition CYP3A4Ki[µmol/L] 44.50b
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,24,S-Omeprazole Competitiveinhibition CYP3A4Ki[µmol/L] 46.60b
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,25,Paroxetine(V11) Rüdesheimetal.2022[1] Paroxetine-Model
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,26,Paroxetine Mechanism-basedinactivation CYP2D6KI[µmol/L] 0.17
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,27,Mechanism-basedinactivation CYP2D6kinact[1/min] 0.17
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,28,Mechanism-basedinactivation CYP3A4KI[µmol/L] 4.48
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,29,Mechanism-basedinactivation CYP3A4kinact[1/min] 0.01
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,30,"CYP:cytochromeP450,EC50:concentrationforhalfmaximalinduction,Emax:maximalinductioneffect,Ki:dissociationconstantoftheinhibitor-enzyme/transporter(competitive)"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,31,"andinhibitor-enzyme/transporter(-substrate)complex(non-competitive),KI:concentrationfor50%inactivation(mechanism-basedinactivation),kinact:maximuminactivationrate"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,32,"(mechanism-basedinactivation),OSP:OpenSystemsPharmacology,P-gp: P-glycoprotein. Ifnototherwiseindicated,interactionconstantswereadoptedfromtherespective"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,33,publishedmodels.Hyperlinksrefertotherespectivemodelrepositories.aOpenSystemsPharmacologymodelrepository(https://github.com/Open-Systems-Pharmacology).b
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,34,modificationbyFeicketal.[66].
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants(continued),31,35,30

@@ -1,0 +1,9 @@
+table_id,title,pdf_page,line_number,text
+TableS4.0.1,TableS4.0.1 :System-dependentparameters,45,1,Enyzme Referenceconcentration Localization Half-life
+TableS4.0.1,TableS4.0.1 :System-dependentparameters,45,2,Meana Relativeexpressionb Liver[h] Intestine[h]
+TableS4.0.1,TableS4.0.1 :System-dependentparameters,45,3,CYP2D6 0.40[45] RT-PCR[38] intracellular 51[38] 23[38]
+TableS4.0.1,TableS4.0.1 :System-dependentparameters,45,4,EHCfraction: Fractionofbiliarysecretedcompounddirectlyenteringtheduodenum=1
+TableS4.0.1,TableS4.0.1 :System-dependentparameters,45,5,a: µmolprotein/linthetissueofhighestexpression
+TableS4.0.1,TableS4.0.1 :System-dependentparameters,45,6,b: Inthedifferentorgans(PK-Simexpressiondatabaseprofile)
+TableS4.0.1,TableS4.0.1 :System-dependentparameters,45,7,"CYP2D6: cytochromeP4502D6,EHC:enterohepaticcirculation,RT-PCR:reversetranscription-"
+TableS4.0.1,TableS4.0.1 :System-dependentparameters,45,8,polymerasechainreactionprofile

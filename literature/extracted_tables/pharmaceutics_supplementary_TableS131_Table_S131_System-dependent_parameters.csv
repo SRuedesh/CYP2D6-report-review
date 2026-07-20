@@ -1,0 +1,13 @@
+table_id,title,pdf_page,line_number,text
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,1,Reference concentration Localization Half-life
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,2,Mean† GSD* Relative expressiona Liver [h] Intestine [h]
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,3,Enzymes
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,4,CYP2C19 0.76 [41] 1.79 [37] RT-PCR [37] Intracellular 26 [37] 23 [37]
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,5,CYP2D6 0.40 [41] 0b RT-PCR [37] Intracellular 51 [37] 23 [37]
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,6,CYP3A4 4.32 [41] 1.18 [37] RT-PCR [37] Intracellular 36 [42] 23 [13]
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,7,Transporters
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,8,P-gp 1.41[15] 1.60 [38] RT-PCR [35] Apical (Efflux) 36 [37] 23 [37]
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,9,"†: µmol protein/l in the tissue of highest expression, *: Geometric standard deviation of the"
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,10,"reference concentration, a: In the different organs (PK-Sim expression database profile),"
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,11,"b: Variability for Cytochrome P450 2D6 (CYP2D6) was set to 0, as study populations were"
+Table S1.3.1,Table S1.3.1 : System-dependent parameters,4,12,"stratified by CYP2D6 activity,"

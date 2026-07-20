@@ -1,0 +1,29 @@
+table_id,title,pdf_page,line_number,text
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,1,last max
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,2,Drugadministration DDIAUClastratio DDICmaxratio
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,3,Perpetrator Desipramine tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs Phenotype Molecule Reference
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,4,Atomoxetine
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,5,40/60mgb.i.d.po 50mgs.d.po 96 1.07 1.17 0.91 1.00 1.06 0.95 - DES Sauer2004[17]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,6,"MeanGMFE(range): 1.09(-),1/1withGMFE≤2 1.06(-),1/1withGMFE≤2"
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,7,Bupropion
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,8,150mgq.d./b.i.d.po 50mgs.d.po 168 5.52 4.35 1.27 1.51 1.74 0.87 - DES Reese2008[16]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,9,"MeanGMFE(range): 1.27(-),1/1withGMFE≤2 1.15(-),1/1withGMFE≤2"
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,10,Paroxetine
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,11,20mgq.d.po 50mgs.d.po 120 3.13 2.71 1.16 1.37 1.90 0.72 - DES Nichols2009[13]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,12,20mgq.d.po 50mgs.d.po 120 0.19 0.55 0.35 0.07 0.20 0.37 - OHD Nichols2009[13]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,13,20mgq.d.po 100mgs.d.po 239 1.00 0.87 1.15 0.99 0.85 1.16 PM DES Brøsen1993[22]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,14,20mgq.d.po 100mgs.d.po 234 4.76 4.60 1.04 1.33 1.90 0.79 NM DES Brøsen1993[22]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,15,20mgq.d.po 100mgs.d.po 233 6.96 7.76 0.90 1.61 2.45 0.65 fastNM DES Brøsen1993[22]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,16,20/30mgq.d.po 50mgq.d.po(D1) 24 1.60 1.84 0.87 1.06 1.27 0.84 - DES Alderman1997[19]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,17,20/30mgq.d.po 50mgq.d.po(D10) 16 3.93 4.96 0.79 3.48 4.58 0.76 - DES Alderman1997[19]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,18,20/30mgq.d.po 50mgq.d.po(D13) 16 6.37 7.40 0.86 3.83 4.58 0.84 - DES Alderman1997[19]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,19,"MeanGMFE(range): 1.37(1.04–2.86),7/8withGMFE≤2 1.47(1.16–2.68),7/8withGMFE≤2"
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,20,Quinidine
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,21,200mgq.d.po 100mgs.d.po 213 4.14 6.52 0.63 1.35 1.59 0.85 - DES Brøsen1989[23]
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,22,"MeanGMFE(range): 1.58(-),1/1withGMFE≤2 1.18(-),1/1withGMFE≤2"
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,23,"OverallGMFE(range): 1.35(1.04–2.86),10/11withGMFE≤2 1.38(1.06–2.68),10/11withGMFE≤2"
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,24,"AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,b.i.d.:twicedaily,Cmax:maximumplasmaconcentration,D:day,DDI:drug-drug"
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,25,"interaction,DES:desipramine,GMFE:geometricmeanfolderror,NM:CYP2D6normalmetabolizer,obs:observed,OHD:2-hydroxydesipramine,PM:CYP2D6poormetabolizer,po:oral,pred:predicted,q.d.:"
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,26,"oncedaily,s.d.:singledose,tlast:timeofthelastconcentrationmeasurement.Ifperpetratororvictimdrugswereappliedinformofsalts,therespectivedoseofbasewascalculatedandincorporatedin"
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,27,simulations.
+TableS21,TableS21 : PredictedandobservedDDIAUC andC ratiosinvolvingdesipramineasvictimdrug,73,28,72

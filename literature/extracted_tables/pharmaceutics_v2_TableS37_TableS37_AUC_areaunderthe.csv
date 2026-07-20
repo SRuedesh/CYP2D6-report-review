@@ -1,0 +1,6 @@
+table_id,title,pdf_page,line_number,text
+TableS3.7,TableS3.7 AUC :areaunderthe,16,1,last
+TableS3.7,TableS3.7 AUC :areaunderthe,16,2,plasmaconcentration-timecurvecalculatedfromthefirsttothelastconcentrationmeasurement;
+TableS3.7,TableS3.7 AUC :areaunderthe,16,3,Cmax: maximumplasmaconcentration;DDI:drug–druginteraction;GMFE:geometricmeanfold
+TableS3.7,TableS3.7 AUC :areaunderthe,16,4,error;KTZ:ketoconazole;M1:N-deacetylketoconazole;M2:N-hydroxy-N-deacetylketoconazole;P:
+TableS3.7,TableS3.7 AUC :areaunderthe,16,5,ketoconazolealone.

@@ -1,0 +1,10 @@
+table_id,title,pdf_page,line_number,text
+TableS11,TableS11 : (continued),36,1,Model(PK-Sim®Version) Mechanism Parameter Value Publication Modelrepository
+TableS11,TableS11 : (continued),36,2,S-Norverapamil Mechanism-basedinactivation CYP3A4KI 2.90
+TableS11,TableS11 : (continued),36,3,Mechanism-basedinactivation CYP3A4kinact[µmol/L] 0.080
+TableS11,TableS11 : (continued),36,4,Non-competitiveinhibition P-gpKi[µmol/L] 0.038
+TableS11,TableS11 : (continued),36,5,"CYP:cytochromeP450,EC50:concentrationforhalfmaximalinduction,Emax:maximalinductioneffect,Ki:dissociationconstantoftheinhibitor-enzyme/transporter(competitive)"
+TableS11,TableS11 : (continued),36,6,"andinhibitor-enzyme/transporter(-substrate)complex(non-competitive),KI:concentrationfor50%inactivation(mechanism-basedinactivation),kinact:maximuminactivationrate"
+TableS11,TableS11 : (continued),36,7,"(mechanism-basedinactivation),OSP:OpenSystemsPharmacology,P-gp:P-glycoprotein.Ifnototherwiseindicated,interactionconstantswereadoptedfromtherespective"
+TableS11,TableS11 : (continued),36,8,publishedmodels.Hyperlinksrefertotherespectivemodelrepositories.aOpenSystemsPharmacologymodelrepository(https://github.com/Open-Systems-Pharmacology).
+TableS11,TableS11 : (continued),36,9,35

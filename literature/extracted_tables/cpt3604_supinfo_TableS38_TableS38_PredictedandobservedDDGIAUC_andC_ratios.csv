@@ -1,0 +1,48 @@
+table_id,title,pdf_page,line_number,text
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,1,last max
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,2,Drugadministration DDGIAUClastratio DDGICmaxratio
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,3,Victim Perpetrator tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs Phenotype/AS Molecule Reference
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,4,Atomoxetine Bupropion
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,5,25mgs.d.po 150/300mgq.d.po 48/48 0.27 0.27 0.99 0.74 0.53 1.39 PM/NM ATO Todor2016[74]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,6,"MeanGMFE(range): 1.01(-),1/1withGMFE≤2 1.39(-),1/1withGMFE≤2"
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,7,Atomoxetine Paroxetine
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,8,20mgs.d.po 20mgq.d.po 24/24 0.30 0.26 1.13 0.64 0.58 1.11 AS0/AS2 ATO Jung2020[71]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,9,20mgs.d.po 20mgq.d.po 24/24 0.62 0.45 1.39 0.83 0.77 1.08 AS1.25/AS2 ATO Jung2020[71]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,10,"MeanGMFE(range): 1.26(1.13–1.39),2/2withGMFE≤2 1.10(1.08–1.11),2/2withGMFE≤2"
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,11,(E)-Clomiphene Clarithromycin
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,12,42mgs.d.po 500mgb.i.dpo 168/72 2.09 1.74 1.20 1.43 0.98 1.46 AS0/AS2 CLO Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,13,42mgs.d.po 500mgb.i.dpo 168/168 2.18 1.04 2.09 2.16 0.97 2.22 AS0/AS2 OHC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,14,42mgs.d.po 500mgb.i.dpo 168/72 2.65 3.11 0.85 2.39 2.84 0.84 AS0/AS2 NDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,15,42mgs.d.po 500mgb.i.dpo 168/72 5.95 2.71 2.20 6.86 2.30 2.98 AS0/AS2 HDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,16,42mgs.d.po 500mgb.i.dpo 168/72 1.26 1.48 0.86 1.11 1.00 1.11 AS0.5/AS2 CLO Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,17,42mgs.d.po 500mgb.i.dpo 168/168 1.36 1.41 0.96 1.24 1.35 0.92 AS0.5/AS2 OHC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,18,42mgs.d.po 500mgb.i.dpo 168/72 1.03 1.38 0.74 0.68 0.99 0.68 AS0.5/AS2 NDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,19,42mgs.d.po 500mgb.i.dpo 168/72 1.64 1.60 1.02 0.97 0.87 1.12 AS0.5/AS2 HDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,20,42mgs.d.po 500mgb.i.dpo 72/72 1.06 1.61 0.66 1.02 1.09 0.94 AS1/AS2 CLO Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,21,42mgs.d.po 500mgb.i.dpo 168/168 1.08 1.34 0.81 1.04 1.61 0.65 AS1/AS2 OHC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,22,42mgs.d.po 500mgb.i.dpo 72/72 0.67 1.61 0.41 0.75 2.50 0.30 AS1/AS2 NDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,23,42mgs.d.po 500mgb.i.dpo 168/72 1.40 1.96 0.71 0.84 1.33 0.63 AS1/AS2 HDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,24,42mgs.d.po 500mgb.i.dpo 72/72 0.97 1.09 0.89 0.99 1.13 0.87 AS3/AS2 CLO Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,25,42mgs.d.po 500mgb.i.dpo 168/168 0.94 1.50 0.63 0.97 1.16 0.84 AS3/AS2 OHC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,26,42mgs.d.po 500mgb.i.dpo 72/72 1.17 1.87 0.62 1.22 1.24 0.98 AS3/As2 NDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,27,42mgs.d.po 500mgb.i.dpo 72/72 1.08 1.89 0.57 1.15 1.30 0.88 AS3/AS2 HDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,28,"MeanGMFE(range): 1.49(1.02–2.42),13/16withGMFE≤2 1.54(1.02–3.31),13/16withGMFE≤2"
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,29,(E)-Clomiphene Paroxetine
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,30,42mgs.d.po 40mgq.d.po 168/168 0.16 0.11 1.48 0.50 0.24 2.12 AS0/AS2 CLO Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,31,42mgs.d.po 40mgq.d.po 168/168 1.36 0.66 2.06 5.92 4.40 1.34 AS0/AS2 OHC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,32,42mgs.d.po 40mgq.d.po 168/168 0.04 0.06 0.66 0.17 0.30 0.56 AS0/AS2 NDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,33,42mgs.d.po 40mgq.d.po 168/168 0.31 0.38 0.83 1.60 1.28 1.25 AS0/AS2 HDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,34,42mgs.d.po 40mgq.d.po 168/168 0.34 0.24 1.44 0.65 0.34 1.93 AS0.5/AS2 CLO Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,35,42mgs.d.po 40mgq.d.po 168/168 0.50 0.14 3.55 1.23 0.33 3.71 AS0.5/AS2 OHC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,36,42mgs.d.po 40mgq.d.po 168/168 0.16 0.23 0.68 0.33 0.28 1.16 AS0.5/AS2 NDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,37,42mgs.d.po 40mgq.d.po 168/168 0.11 0.11 0.98 0.34 0.30 1.14 AS0.5/AS2 HDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,38,42mgs.d.po 40mgq.d.po 168/168 0.71 0.92 0.77 0.82 1.04 0.79 AS1/AS2 CLO Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,39,42mgs.d.po 40mgq.d.po 168/168 0.60 0.56 1.06 0.88 1.04 0.84 AS1/AS2 OHC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,40,42mgs.d.po 40mgq.d.po 168/168 0.46 1.20 0.38 0.60 1.98 0.30 AS1/AS2 NDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,41,42mgs.d.po 40mgq.d.po 168/168 0.34 0.72 0.48 0.65 0.68 0.95 AS1/AS2 HDC Mürdter2016[76]
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,42,"AS:CYP2D6activityscore,ATO:atomoxetine,AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,b.i.d.:twicedaily,CLO:(E)-clomiphene,"
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,43,"Cmax: maximumplasmaconcentration, DES:desipramine, DEX:dextromethorphan, DDGI:drug-drug-geneinteraction, DXT:dextrorphan, GMFE:geometricmeanfolderror, HDC:(E)-4-hydroxy-N-"
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,44,"desethylclomiphene,IM:CYP2D6intermediatemetabolizer,iv:intravenous,MET:metoprolol,MEX:mexiletine,NDC:(E)-N-desethylclomiphene,NM:CYP2D6normalmetabolizer,obs:observed,OHC:"
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,45,"(E)-4-hydroxyclomiphene,PM:CYP2D6poormetabolizer,po:oral,pred:predicted,q.d.:oncedaily,s.d.:singledose,tlast:timeofthelastconcentrationmeasurement.Ifperpetratororvictimdrugswereapplied"
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,46,"informofsalts,therespectivedoseofbasewascalculatedandincorporatedinsimulations."
+TableS38,TableS38 : PredictedandobservedDDGIAUC andC ratios,114,47,113

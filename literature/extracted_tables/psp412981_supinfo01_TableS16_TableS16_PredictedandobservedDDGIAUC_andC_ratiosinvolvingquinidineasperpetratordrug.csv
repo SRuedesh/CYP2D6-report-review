@@ -1,0 +1,41 @@
+table_id,title,pdf_page,line_number,text
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,1,last max
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,2,Drugadministration DD(G)IAUClastratio DD(G)ICmaxratio
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,3,Quinidine Victim tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs Phenotype Molecule Dataset Reference
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,4,Dextromethorphan
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,5,50mgas.d.po 30mgs.d.pob 72 3.12 6.84 0.46 2.38 6.07 0.39 CYP2D6NM DEX te Capon1996[73]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,6,50mgas.d.po 30mgs.d.po 96 1.19 0.99 1.20 0.41 0.24 1.69 CYP2D6NM DTT te Capon1996[73]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,7,100mgas.d.po 30mgs.d.po 48 1.16 0.61 1.92 0.41 0.13 3.11 CYP2D6NM DXG te Schadel1995[74]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,8,30mgab.i.d.poc 30mgb.i.d.pod 12 2.92 1.45 2.01 2.71 1.42 1.92 CYP2D6NM DEX te Schoedel2012[75]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,9,"MeanGMFE(range): 1.83(1.20–2.19),2/4withGMFE≤2 2.32(1.69–3.11),2/4withGMFE≤2"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,10,Digoxin
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,11,200mgaq.i.d.po 10µg/kgs.d.ive 80 1.62 1.44 1.12 - - - - DIG te Steiness1980[76]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,12,200mgaq.i.d.po 1mgs.d.iv 72 1.74 2.05 0.85 - - - - DIG te Ochs1981[77]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,13,"MeanGMFE(range): 1.15(1.12–1.18),2/2withGMFE≤2 -"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,14,Metoprolol
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,15,50mgas.d.po 20mgs.d.iv 8 1.22 2.00 0.61 1.04 1.35 0.77 CYP2D6NM MET te Leemann1993[78]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,16,50mgas.d.po 20mgs.d.ivf 8 1.14 0.95 1.20 1.02 0.98 1.04 CYP2D6PM MET te Leemann1993[78]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,17,250mgab.i.d.po 20mgs.d.iv 8 1.92 2.38 0.81 1.09 1.35 0.81 CYP2D6NM MET te Leemann1993[78]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,18,250mgab.i.d.po 20mgs.d.ivf 8 1.40 0.97 1.44 1.03 1.09 0.95 CYP2D6PM MET te Leemann1993[78]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,19,100mgaq.d.po 200mgs.d.po 24 3.61 3.44 1.05 1.94 1.43 1.36 CYP2D6NM RME te Johnson1996[79]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,20,100mgaq.d.po 200mgs.d.po 24 3.31 2.87 1.16 1.73 1.28 1.35 CYP2D6NM SME te Johnson1996[79]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,21,100mgaq.d.po 200mgs.d.po 24 3.59 4.35 0.83 1.95 1.87 1.04 CYP2D6NM RME te Johnson1996[79]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,22,100mgaq.d.po 200mgs.d.po 24 3.30 2.99 1.10 1.74 1.40 1.24 CYP2D6NM SME te Johnson1996[79]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,23,"MeanGMFE(range): 1.24(1.05–1.44),8/8withGMFE≤2 1.20(1.04–1.36),8/8withGMFE≤2"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,24,Mexiletine
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,25,50mgaq.i.d.po 200mgs.d.po 48 1.43 1.30 1.10 1.29 1.27 1.01 CYP2D6NM MEX te Abolfathi1993[80]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,26,50mgaq.i.d.po 200mgs.d.po 48 1.04 0.85 1.23 1.13 0.79 1.42 CYP2D6PM MEX te Abolfathi1993[80]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,27,"MeanGMFE(range): 1.17(1.10–1.23),2/2withGMFE≤2 1.22(1.01–1.42),2/2withGMFE≤2"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,28,Paroxetine
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,29,30mgab.i.d.po 20mgq.d.pog 24 1.04 1.29 0.81 1.04 1.14 0.91 CYP2D6NM PAR te Schoedel2012[75]
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,30,"MeanGMFE: 1.24,1/1withGMFE≤2 1.10,1/1withGMFE≤2"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,31,"OverallGMFE(range): 1.36(1.05–2.19),15/17withGMFE≤2 1.49(1.01–3.11),13/15withGMFE≤2"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,32,"AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,b.i.d.:twicedaily,Cmax:maximumplasmaconcentration,DD(G)I:drug-drug(-gene)interaction,"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,33,"DEX:dextromethorphan,DIG:digoxin,DTT:totaldextrorphan,DXG:dextrorphan-O-glucuronide,GMFE:geometricmeanfolderror,iv:intravenous,MET:metoprolol(racemate),MEX:mexiletine,n:numberofindividuals"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,34,"studied,NM:normalmetabolizer,PM:poormetabolizer,PAR:paroxetine,po:oral,pred:predicted,q.d.:oncedaily,q.i.d:,fourtimesdaily,RME:R-metoprolol,s.d.:singledose,SME:S-metoprolol,te:testdataset,tlast:"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,35,"timeofthelastconcentrationmeasurement.Ifperpetratorandvictimdrugswereappliedinformofsalts,therespectivedosesofbaseswerecalculatedandincorporatedinsimulations.aQuinidinesulfatedose.b"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,36,CYP2D6catalyticrateconstantestimatedforcontroltoaccountforunexplainedinterindividualvariabilityinCYP2D6activity(57%oforiginalmodelvalue).cPlusparoxetine(20mgq.d.po).dCYP2D6catalyticrate
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,37,"constantestimatedforcontroltoaccountforunexplainedinterindividualvariabilityinCYP2D6activity(26%oforiginalmodelvalue).eDigoxindoseof15µg/kgbeforeDDI,normalizedto15µg/kgforevaluation.fCYP2D6"
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,38,catalyticrateconstantestimatedforcontroltoaccountforunexplainedinterindividualvariabilityinCYP2D6activity(300%forsinkmetabolismand200%forformationofα-hydroxymetoprololoforiginalmodelvalue).g
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,39,Plusdextromethorphan(30mgb.i.d.po).
+TableS16,TableS16 : PredictedandobservedDD(G)IAUC andC ratiosinvolvingquinidineasperpetratordrug,53,40,52

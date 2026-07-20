@@ -1,0 +1,55 @@
+table_id,title,pdf_page,line_number,text
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,1,last max
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,2,Quinidineadministration AUClast Cmax
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,3,Dosesalt[mg] Dosebase[mg] Route tlast[h] Pred[ng*h/mL] Obs[ng*h/mL] Pred/Obs Pred[ng/mL] Obs[ng/mL] Pred/Obs Molecule Dataset Reference
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,4,Quinidine
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,5,260.3a 162.2 s.d.iv60mininf 24 6554.71 9263.44 0.71 1626.43 1116.94 1.46 QUI te Fremstad1979[22]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,6,300a 187.5 s.d.iv30mininf 28 8445.88 13853.58 0.61 2892.69 1909.17 1.52 QUI te Darbar1997b[24]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,7,300a 187.5 s.d.iv30mininf 28 8265.50 11985.68 0.96 2794.84 1493.54 1.87 QUI te Darbar1997c[24]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,8,6/kga 3.74/kg s.d.iv25mininf 24 13513.46 18270.86 0.74 4613.41 3940.06 1.17 QUI te Guentert1979[25]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,9,6/kga 3.74/kg s.d.iv25mininf 24 13502.09 16073.67 0.84 4447.58 4601.00 0.97 QUI te Guentert1979[25]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,10,6/kga 3.74/kg s.d.iv25mininf 24 13715.93 23533.78 0.58 4470.83 4461.40 1.00 QUI te Guentert1979[25]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,11,6.42/kga 4.00/kg s.d.iv20mininf 12 11820.90 10039.30 1.18 5497.46 2512.40 2.19 QUI te Shin2007[27]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,12,6.42/kga 4.00/kg s.d.iv20mininf 12 11235.57 12146.47 0.93 5384.97 3399.50 1.58 QUI te Shin2007[27]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,13,6.42/kga 4.00/kg s.d.iv20mininf 12 10488.80 10356.78 1.01 5302.10 2315.80 2.29 QUI te Shin2007[27]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,14,6.42/kga 4.00/kg s.d.iv20mininf 12 10277.00 10002.75 1.03 5245.17 2564.50 2.05 QUI te Shin2007[27]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,15,481.4a 300 s.d.iv15mininf 38 14741.64 21152.33 0.70 - - - QUI tr Ochs1980[28]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,16,481.4a 300 s.d.iv15mininf 36 15818.56 21417.30 0.74 - - - QUI tr Ochs1980[28]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,17,520.6a 324.4 s.d.iv60mininf 24 15437.76 20807.88 0.74 3340.12 2108.70 1.58 QUI te Fremstad1979[22]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,18,0.1d 0.08 s.d.posol 12 0.48 0.60 0.81 0.07 0.08 0.89 QUI tr Maeda2011[30]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,19,1d 0.83 s.d.posol 12 6.14 7.01 0.88 1.07 0.91 1.18 QUI tr Maeda2011[30]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,20,10d 8.29 s.d.posol 12 131.72 118.68 1.11 30.29 16.75 1.81 QUI tr Maeda2011[30]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,21,100d 82.87 s.d.posol 12 2090.94 1488.69 1.40 433.41 235.06 1.84 QUI tr Maeda2011[30]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,22,100d 82.87 s.d.potab 24 2201.88 1994.05 1.10 152.36 161.66 0.94 QUI te Kaukonen1997[31]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,23,200d 165.7 s.d.pocap 24 5360.72 6367.26 0.84 625.51 891.66 0.70 QUI tr Andreasen2007[32]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,24,200d 165.7 s.d.potab 24 4991.73 5248.11 0.95 618.73 561.00 1.10 QUI te Damkier1999[33]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,25,200d 165.7 s.d.potab 24 4991.74 5814.42 0.86 618.73 616.40 1.00 QUI te Damkier1999a[34]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,26,200d 165.7 s.d.potab 26 5529.71 6884.07 0.80 615.87 736.73 0.84 QUI te Laganière1996[35]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,27,200d 165.7 s.d.posol 24 5057.62 5002.61 1.01 743.71 650.10 1.14 QUI te Mason1976[36]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,28,200d 165.7 s.d.pocap 24 4755.30 6002.45 0.79 566.99 616.57 0.92 QUI te Mason1976[36]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,29,200d 165.7 s.d.potab 24 4774.21 5002.61 0.95 566.99 650.10 0.87 QUI te Mason1976[36]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,30,250d 207.2 s.d.pocap 30 9063.63 20629.28 0.48 1076.40 2061.28 0.52 QUI te Rao1995[37]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,31,400d 331.5 s.d.potab 24 12181.74 14392.00 0.85 1372.09 1398.30 0.98 QUI te Bleske1990[38]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,32,400d 331.5 s.d.potab 48 13381.59 15453.90 0.87 1271.53 1486.31 0.86 QUI te Ching1991[39]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,33,400d 331.5 s.d.potab 12 8759.10 13634.29 0.64 1359.68 2046.99 0.66 QUI te Edwards1987[40]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,34,400d 331.5 s.d.potab 12 7831.41 10096.53 0.78 1214.62 1343.16 0.90 QUI te Hardy1983[41]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,35,400d 331.5 s.d.potab 9 6486.18 9100.55 0.71 1214.56 1629.89 0.75 QUI te Kolb1984[42]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,36,400d 331.5 s.d.potab 30 13958.36 16286.56 0.86 1676.78 1679.06 1.00 QUI te Ochs1978[43]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,37,400d 331.5 s.d.potab 32 12395.93 13954.84 0.89 1234.30 1317.65 0.94 QUI tr Strum1977(A)[44]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,38,400d 331.5 s.d.potab 32 12395.93 15040.31 0.82 1234.30 1383.33 0.89 QUI tr Strum1977(B)[44]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,39,400d 331.5 s.d.potab 32 12395.93 14253.64 0.87 1234.30 1386.25 0.89 QUI te Strum1977(C)[44]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,40,400d 331.5 s.d.potab 32 12395.93 13617.59 0.91 1234.30 1322.02 0.93 QUI te Strum1977(D)[44]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,41,600d 497.2 s.d.potab 28 21298.05 27000.85 0.79 2190.62 2297.91 0.95 QUI te Darbar1997b[24]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,42,600d 497.2 s.d.potab 28 20762.60 23458.79 0.89 2099.90 1802.24 1.17 QUI te Darbar1997c[24]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,43,600d 497.2 s.d.potab 24 21174.82 26466.89 0.80 2243.14 2193.19 1.02 QUI te Frigo1977[45]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,44,200d 165.7 t.i.d.potab 8 7608.27 7615.63 1.00 1292.21 1345.63 0.96 QUI te Bolme1977[46]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,45,300d 248.6 t.i.d.potab 8 12648.11 14391.95 0.88 2103.04 2354.96 0.89 QUI te Bolme1977[46]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,46,400d 331.5 t.i.d.potab 8 18276.65 19912.52 0.92 3033.61 3301.62 0.92 QUI te Bolme1977[46]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,47,400+200d 331.5+165.7 s.d.+q.i.d.potab 72 20002.91 19396.58 1.03 1650.11 1714.69 0.96 QUI tr Ochs1978[43]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,48,"MeanQUIGMFEtrainingdataset(range): 1.22(1.03–1.43),10/10withGMFE≤2 1.33(1.04–1.84),8/8withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,49,"MeanQUIGMFEtestdataset(range): 1.26(1.00–2.28),32/33withGMFE≤2 1.31(1.00–2.29),30/33withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,50,"OverallQUIGMFE(range): 1.25(1.00–2.28),42/43withGMFE≤2 1.31(1.00–2.29),38/41withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,51,"AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,cap:capsule,Cmax:maximumplasmaconcentration,GMFE:geometricmeanfolderror,inf:infusion,iv:"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,52,"intravenous,obs:observed,OHQ:3-hydroxyquinidine,po:oral,q.i.d.:fourtimesdaily,QUB:quinidineunbound,QUI:quinidine,s.d.:singledose,tab:tablet,te:testdataset,t.i.d.:threetimesdaily,tlast:timeofthelastconcentration"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,53,"measurement,tr:trainingdataset,-:notavailable.Respectivedosesofquinidinebasewerecalculatedandincorporatedinsimulations.aQuinidinegluconatedose.bLow-saltdiet.cHigh-saltdiet.dQuinidinesulfatedose."
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values,28,54,27

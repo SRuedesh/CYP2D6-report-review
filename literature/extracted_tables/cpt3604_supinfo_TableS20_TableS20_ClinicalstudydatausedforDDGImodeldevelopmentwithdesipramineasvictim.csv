@@ -1,0 +1,20 @@
+table_id,title,pdf_page,line_number,text
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,1,Drugadministration
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,2,Perpetrator Desipramine n Populationa Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Phenotype Molecule Reference
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,3,Atomoxetine
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,4,40/60mgb.i.d.po 50mgs.d.po 22 American[7] 50 (26–55) - (18.8–30.4) - DES Sauer2004[17]
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,5,Bupropion
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,6,150mgq.d./b.i.d.po 50mgs.d.po 15 American[7] 0 - - - - DES Reese2008[16]
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,7,Paroxetine
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,8,"20mgq.d.po 50mgs.d.po 20 American[7] 15 35.0±7.7 79.9±9.8 - - DES,OHD Nichols2009[13]"
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,9,20mgq.d.po 100mgs.d.po 8 European[3] 0 (22–24) - - PM DES Brøsen1993[22]
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,10,20mgq.d.po 100mgs.d.po 5 European[3] 0 (22–24) - - NM DES Brøsen1993[22]
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,11,20mgq.d.po 100mgs.d.po 4 European[3] 0 (22–24) - - fastNM DES Brøsen1993[22]
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,12,20/30mgq.d.po 50mgq.d.po 6 American[7] 0 30.4±5.2 73.3±8.5 - - DES Alderman1997[19]
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,13,Quinidine
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,14,"200mgq.d.po 100mgs.d.po 6 European[3] 50 27.7(23–38) - - - DES,OHD, Brøsen1989[23]"
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,15,"QUI,OHQ"
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,16,"b.i.d.:twicedaily,BMI:bodymassindex,DD(G)I:drug-drug(-gene)interaction,DES:desipramine,fem:females,n:numberofstudyparticipants,NM:CYP2D6normalmetabolizer,"
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,17,"OHD:2-hydroxydesipramine,OHQ:3-hydroxyquinidine,PM:CYP2D6poormetabolizer,po:oral,q.d.:oncedaily,QUI:quinidine,s.d:singledose,-:notavailable.Valuesaregivenas"
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,18,"mean(range).Ifperpetratororvictimdrugswereappliedinformofsalts,therespectivedoseofbasewascalculatedandincorporatedinsimulations.aPopulationusedinsimulations."
+TableS20,TableS20 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdesipramineasvictim,69,19,68

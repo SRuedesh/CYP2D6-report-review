@@ -1,0 +1,30 @@
+table_id,title,pdf_page,line_number,text
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,1,Drugadministration Quinidine
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,2,"Quinidine Victim Cmax,u[µmol/L]a n Populationb Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Phenotype Molecule Dataset Reference"
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,3,Dextromethorphan
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,4,"50mgcs.d.po 30mgs.d.pod 0.09 6 European[21] 33.3 22.4(20-26) 70(49-86) - CYP2D6NM DEX,DTT te Capon1996[73]"
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,5,"100mgcs.d.po 30mgs.d.po 0.20 5 American[23] 80 26.4(22-31) - - CYP2D6NM DEX,DXT,DXG te Schadel1995[74]"
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,6,30mgcb.i.d.poe 30mgb.i.d.pof 0.07 13 American[23] 14.3 33.5(23-50) 73.3 25.1 CYP2D6NM DEX te Schoedel2012[75]
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,7,Digoxin
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,8,200mgcb.i.d.po 10µg/kgs.d.ivg 0.52 6 European[21] 33 (21-28) - - - DIG te Steiness1980[76]
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,9,200mgcq.i.d.po 1mgs.d.iv 1.01 7 European[21] - - - - - DIG te Ochs1981[77]
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,10,Metoprolol
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,11,50mgcs.d.po 20mgs.d.iv 0.08 4 European[21] 0 (22-34) (58-80) - CYP2D6NM MET te Leemann1993[78]
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,12,50mgcs.d.po 20mgs.d.ivh 0.08 3 European[21] 0 (25-38) (65-86) - CYP2D6PM MET te Leemann1993[78]
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,13,250mgcb.i.d.po 20mgs.d.iv 0.81 4 European[21] 0 (22-34) (58-80) - CYP2D6NM MET te Leemann1993[78]
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,14,250mgcb.i.d.po 20mgs.d.ivh 0.81 3 European[21] 0 (25-38) (65-86) - CYP2D6PM MET te Leemann1993[78]
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,15,"100mgcq.d.po 200mgs.d.po 0.20 10 American[23] 0 28.9(24-40) 85.2 - CYP2D6NM RME,SME te Johnson1996[79]"
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,16,"100mgcq.d.po 200mgs.d.po 0.20 10 American[23] 0 28.5(24-36) 82.2 - CYP2D6NM RME,SME te Johnson1996[79]"
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,17,Mexiletine
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,18,50mgcq.i.d.po 200mgs.d.po 0.21 6 American[23] 33.3 22.4(20-26) 71(49-86) - CYP2D6NM MEX te Abolfathi1993[80]
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,19,50mgcq.i.d.po 200mgs.d.po 0.21 10 American[23] 7 26 74 - CYP2D6PM MEX te Abolfathi1993[80]
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,20,Paroxetine
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,21,30mgcb.i.d.po 20mgq.d.poi 0.07 14 American[23] 14.3 33.6(19-55) 75.3 25.3 CYP2D6NM PAR te Schoedel2012[75]
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,22,"b.i.d.:twicedaily,BMI:bodymassindex,Cmax,u:unboundmaximumplasmaconcentration,DD(G)I:drug-drug(-gene)interaction,DEX:dextromethorphan,DIG:digoxin,DTT:totaldextrorphan,DXG:dextrorphan-O-glucuronide,fem:"
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,23,"females,iv:intravenous,MET:metoprolol(racemate),MEX:mexiletine,n:numberofstudyparticipants,NM:normalmetabolizer,PAR:paroxetine,PM:poormetabolizer,po:oral,q.d.:oncedaily,q.i.d:,fourtimesdaily,RME:R-metoprolol,"
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,24,"s.d.:singledose,SME:S-metoprolol,te:testdataset,-:notavailable.Valuesaregivenasmean(range).Ifperpetratorandvictimdrugswereappliedinformofsalts,therespectivedosesofbaseswerecalculatedandincorporatedin"
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,25,simulations.aCalculatedfrommodel-predictedquinidineconcentrationsintherespectiveDDIsimulations.bPopulationusedinsimulations.cQuinidinesulfatedose.dCYP2D6catalyticrateconstantestimatedforcontroltoaccountfor
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,26,unexplainedinterindividualvariabilityinCYP2D6activity(57%oforiginalmodelvalue).ePlusparoxetine(20mgq.d.po).fCYP2D6catalyticrateconstantestimatedforcontroltoaccountforunexplainedinterindividualvariabilityin
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,27,"CYP2D6activity(26%oforiginalmodelvalue).gDigoxindoseof15µg/kgbeforeDDI,normalizedto15µg/kgforevaluation.hCYP2D6catalyticrateconstantestimatedforcontroltoaccountforunexplainedinterindividualvariabilityin"
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,28,CYP2D6activity(300%forsinkmetabolismand200%forformationofα-hydroxymetoprololoforiginalmodelvalue).iPlusdextromethorphan(30mgb.i.d.po).
+TableS14,TableS14 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithquinidineasperpetrator,39,29,38

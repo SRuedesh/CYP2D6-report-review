@@ -1,0 +1,22 @@
+table_id,title,pdf_page,line_number,text
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,1,last max
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,2,Drugadministration DDIAUClastratio DDICmaxratio
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,3,Perpetrator Dextromethorphan tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs Phenotype Molecule Reference
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,4,Paroxetine
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,5,20mgb.i.d.po 5mgs.d.po 24 13.43 8.45 1.59 6.14 5.11 1.20 IM DEX Storelli2018[77]
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,6,20mgb.i.d.po 5mgs.d.po 24 0.77 0.65 1.18 0.17 0.25 0.67 IM DXT Storelli2018[77]
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,7,20mgb.i.d.po 5mgs.d.po 24 15.63 23.61 0.66 8.21 12.29 0.67 NM DEX Storelli2018[77]
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,8,20mgb.i.d.po 5mgs.d.po 24 2.14 1.92 1.11 0.48 0.77 0.62 NM DXT Storelli2018[77]
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,9,20mgq.d.po 30mgb.i.d.poa 12 2.66 1.45 1.83 2.51 1.42 1.77 NM DEX Schoedel2012[101]
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,10,"MeanGMFE(range): 1.52(1.11–1.88),5/5withGMFE≤2 1.61(1.20–1.98),5/5withGMFE≤2"
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,11,Quinidine
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,12,50mgs.d.po 30mgs.d.po 72 2.93 6.84 0.43 2.32 6.07 0.38 NM DEX Capon1996[80]
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,13,50mgs.d.po 30mgs.d.po 96 1.15 0.99 1.16 0.44 0.24 1.83 NM DTT Capon1996[80]
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,14,100mgs.d.po 30mgs.d.po 48 1.12 0.61 1.85 0.39 0.13 3.03 NM DXG Schadel1995[102]
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,15,"MeanGMFE(range): 1.78(1.16–2.33),2/3withGMFE≤2 2.49(1.83–3.03),1/3withGMFE≤2"
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,16,"OverallGMFE(range): 1.62(1.11–2.33),7/8withGMFE≤2 1.94(1.20–3.03),6/8withGMFE≤2"
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,17,"AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,b.i.d.:twicedaily,Cmax:maximumplasmaconcentration,DDI:drug-drug"
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,18,"interaction,DEX:dextromethorphan,DTT:totaldextrorphan,DXG:dextrorphan-O-glucuronide,DXT:dextrorphan,GMFE:geometricmeanfolderror,obs:observed,PAR:paroxetine,po:oral,pred:"
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,19,"predicted,q.d.:oncedaily,s.d.:singledose,tlast:timeofthelastconcentrationmeasurement.Ifperpetratororvictimdrugswereappliedinformofsalts,therespectivedoseofbasewascalculated"
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,20,andincorporatedinsimulations.a:plusquinidine(30mgb.i.d.po)
+TableS23,TableS23 : PredictedandobservedDDIAUC andC ratiosinvolvingdextromethorphanasvictimdrug,78,21,77

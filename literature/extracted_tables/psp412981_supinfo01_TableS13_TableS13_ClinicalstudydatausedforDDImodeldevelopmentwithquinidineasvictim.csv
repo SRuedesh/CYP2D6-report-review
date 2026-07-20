@@ -1,0 +1,27 @@
+table_id,title,pdf_page,line_number,text
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,1,Drugadministration Perpetrator
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,2,"Perpetrator Quinidine Cmax,u[µmol/L]a n Populationb Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Molecule Dataset Reference"
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,3,Carbamazepine
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,4,"200/400mgb.i.d.po 200mgcs.d.po 13.88 10 European[21] 0 (21-26) (62-85) (19-26) QUI,OHQ tr Andreasen2007[32]"
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,5,Cimetidine
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,6,300mgq.d.po 400mgcs.d.po 3.58 9 American[23] 0 (21-35) - - QUI te Kolb1984[42]
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,7,300mgq.i.d.po 400mgcs.d.po 4.52 9 American[23] 0 (21-35) - - QUI te Hardy1983[41]
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,8,Fluvoxamine
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,9,"100mgq.d.po 200mgcs.d.po 0.06 6 American[23] 0 - - - QUI,OHQ te Damkier1999a[34]"
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,10,Itraconazole
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,11,200mgq.d.po 100mgcs.d.po 3.20·10-3 9 European[21] 56 25(21-32) 64(41-80) - QUI te Kaukonen1997[31]
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,12,Omeprazole
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,13,"40mgq.d.po 400mgcs.d.po 0.02(R-omep) 8 European[21] 0 (22-29) (60-94) - QUI,OHQ te Ching1991[39]"
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,14,0.03(S-omep) -
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,15,Rifampicin
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,16,"600mgq.d.po 200mgcs.d.po 2.13 6 European[21] 0 - - - QUI,OHQ te Damkier1999[33]"
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,17,Verapamil
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,18,80mgt.i.d.po 400mgcs.d.po 0.01(R-vera) 6 European[21] 0 (23-34) - - QUI te Edwards1987[40]
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,19,8.69·10-3(S-vera)
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,20,120mgt.i.d.po 400mgcs.d.po 0.03(R-vera) 6 European[21] 0 (23-34) - - QUI te Edwards1987[40]
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,21,0.02(S-vera)
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,22,"b.i.d.: twicedaily,BMI:bodymassindex,cap: capsule,Cmax,u: unboundmaximumplasmaconcentration,DDI:drug-druginteraction,fem: females,inf: infusion,n: numberofstudyparticipants,OHQ:"
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,23,"3-hydroxyquinidine,omep:omeprazole,po:oral,q.d.:oncedaily,q.i.d.:fourtimesdaily,QUI:quinidine,s.d:singledose,te:testdataset,t.i.d.:threetimesdaily,tr:trainingdataset,vera:verapamil,-:notavailable."
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,24,"Valuesaregivenasmean(range).Ifperpetratorandvictimdrugswereappliedinformofsalts,therespectivedoseofbaseswerecalculatedandincorporatedinsimulations.aCalculatedfrommodel-predicted"
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,25,perpetratorconcentrationsintherespectiveDDIsimulations.bPopulationusedinsimulations.cQuinidinesulfatedose.
+TableS13,TableS13 : ClinicalstudydatausedforDDImodeldevelopmentwithquinidineasvictim,38,26,37

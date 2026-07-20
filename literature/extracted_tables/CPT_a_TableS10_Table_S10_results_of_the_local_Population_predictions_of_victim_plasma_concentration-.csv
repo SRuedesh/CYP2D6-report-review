@@ -1,0 +1,76 @@
+table_id,title,pdf_page,line_number,text
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,1,sensitivity analyses are visualized in Figures S17 and S18. time profiles alone or with perpetrator co-a dministration
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,2,compared to observed data demonstrated a good DD(G)I
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,3,model performance (Figures 3 and 4). Semilogarithmic and
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,4,DD(G)I modeling network linear plots of all studies are shown in Figures S19– S28.
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,5,Graphical comparisons of predicted and observed
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,6,The quinidine model was evaluated within a comprehen- DD(G)I AUC and C ratios of all investigated DD(G)
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,7,last max
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,8,"sive CYP2D6- CYP3A4- P- gp DD(G)I network (Figure 2). Is are shown in Figures 5, S29, and S30, revealing adequate"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,9,Information about published perpetrator and victim mod- model performance of quinidine either as a victim or per-
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,10,"els’ relevant interaction constants and model parameters petrator drug. For quinidine as CYP3A4 and P- gp victim,"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,11,are provided in Tables S11 and S12. A total of nine quini- 12 of 13 and 12 of 13 of DDI AUC and C ratios were
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,12,last max
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,13,dine and four 3-h ydroxyquinidine profiles obtained from within two- fold of observed values and 12 of 13 and 11
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,14,eight DDI studies were utilized to assess the quinidine- of 13 within the prediction success limits proposed by
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,15,"3- hydroxyquinidine model performance in DDI scenarios Guest et al.24 with mean GMFEs of 1.29 and 1.34, respec-"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,16,"affected by CYP3A4 and P- gp perpetrator drugs. Here, one tively. Overall, DD(G)Is with quinidine as a perpetrator"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,17,"study described the carbamazepine-q uinidine DDI, two of CYP2D6 and P- gp and the victim drugs dextrometho-"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,18,"studies the cimetidine- quinidine DDI, and one study each rphan, digoxin, metoprolol, mexiletine, and paroxetine"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,19,"the fluvoxamine-q uinidine, itraconazole- quinidine, and were accurately predicted with 15 of 17 DD(G)I AUC"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,20,last
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,21,"omeprazole-q uinidine DDIs, one study the rifampicin- ratios and 13 of 15 DD(G)I C ratios within two- fold of"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,22,max
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,23,"quinidine DDI, and one study the verapamil-q uinidine the corresponding observed ratios. All AUC and C"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,24,last max
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,25,DDI. Interaction parameters for the various modes of in- ratios grouped by the respective victim drugs and their
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,26,teraction (see Figure 2) were gathered from literature re- metabolites are listed in Tables S15 and S16.
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,27,"ports, if not already defined in the respective model files."
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,28,To inform the relative contributions of CYP3A4 and P- gp
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,29,to quinidine metabolism and transport during quinidine DISCUSSION
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,30,"model building, data from the carbamazepine- quinidine"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,31,"DDI (i.e., the extent of 3-h ydroxyquinidine formed) was In this study, we present a newly developed whole- body"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,32,included in the training dataset. Data from the remain- parent- metabolite PBPK model of quinidine and its major
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,33,ing DDIs were used for the evaluation of model predictive metabolite 3-h ydroxyquinidine. The good predictive per-
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,34,performance. formance simulating quinidine and 3- hydroxyquinidine
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,35,"Moreover, eight studies were utilized to model DD(G) plasma concentration- time profiles was evaluated by es-"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,36,I scenarios where quinidine and 3- hydroxyquinidine tablished graphical and quantitative measures. The model
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,37,act as inhibitors of CYP2D6 and P- gp. One study was was further evaluated by simulating various modes of
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,38,"available to assess the effect of CYP2D6 inhibition via interactions in a comprehensive DD(G)I network. Here,"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,39,quinidine and 3-h ydroxyquinidine for the quinidine- the final model could be successfully linked with a diverse
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,40,metoprolol interaction and one study on the effect of the set of previously published CYP3A4 and P-g p perpetrator
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,41,"21638306,"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,42,"2023,"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,43,"8,"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,44,Downloaded
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,45,from
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,46,"https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.12981,"
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,47,Wiley
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,48,Online
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,49,Library
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,50,on
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,51,[19/05/2026].
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,52,See
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,53,the
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,54,Terms
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,55,and
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,56,Conditions
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,57,(https://onlinelibrary.wiley.com/terms-and-conditions)
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,58,on
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,59,Wiley
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,60,Online
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,61,Library
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,62,for
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,63,rules
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,64,of
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,65,use;
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,66,OA
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,67,articles
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,68,are
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,69,governed
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,70,by
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,71,the
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,72,applicable
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,73,Creative
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,74,Commons
+Table S10,"Table S10 , results of the local Population predictions of victim plasma concentration-",6,75,License

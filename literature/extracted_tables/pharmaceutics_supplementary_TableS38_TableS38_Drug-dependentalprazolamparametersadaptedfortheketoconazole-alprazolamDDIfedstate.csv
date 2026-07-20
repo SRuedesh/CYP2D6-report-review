@@ -1,0 +1,5 @@
+table_id,title,pdf_page,line_number,text
+TableS3.8,TableS3.8 : Drug-dependentalprazolamparametersadaptedfortheketoconazole-alprazolamDDI(fedstate),37,1,Parameter Unit Value Source Originalmodel Reference
+TableS3.8,TableS3.8 : Drug-dependentalprazolamparametersadaptedfortheketoconazole-alprazolamDDI(fedstate),37,2,WeibullDissolutionshape - 2.09 opt. 1.12 [65]
+TableS3.8,TableS3.8 : Drug-dependentalprazolamparametersadaptedfortheketoconazole-alprazolamDDI(fedstate),37,3,WeibullDissolutiontime(50%) min 110.10 opt. 2.20 [65]
+TableS3.8,TableS3.8 : Drug-dependentalprazolamparametersadaptedfortheketoconazole-alprazolamDDI(fedstate),37,4,opt.: optimized

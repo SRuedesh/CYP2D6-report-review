@@ -1,0 +1,21 @@
+table_id,title,pdf_page,line_number,text
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,1,CYP2D6-mediatedmetabolicpathways AS=0 AS=0.5 AS=0.75 AS=1 AS=2 AS=3
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,2,(E)-Clom→(E)-4-OH-Clom 0 0.19 0.27 0.57 1 1.52
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,3,(E)-Clom→(E)-DE-Clom 0 0.17 0.23 0.51 1 1.41
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,4,(E)-Clom→undef. 0 0.17 0.23 0.51 1 1.41
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,5,(E)-4-OH-Clom→undef. 0 0.17 0.23 0.51 1 1.41
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,6,(E)-4-OH-DE-Clom→undef. 0 0.17 0.23 0.51 1 1.41
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,7,(E)-DE-Clom→(E)-4-OH-DE-Clom 0 0.16 0.19 0.44 1 1.30
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,8,(E)-DE-Clom→undef. 0 0.17 0.23 0.51 1 1.41
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,9,"AS:CYP2D6activityscore,CYP:cytochromeP450,(E)-4-OH-Clom: (E)-4-hydroxyclomiphene,"
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,10,"(E)-4-OH-DE-Clom: (E)-4-hydroxy-N-desethylclomiphene,(E)-Clom: (E)-clomiphene,"
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,11,"(E)-DE-Clom: (E)-N-desethylclomiphene,undef.: undefinedmetabolite"
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,12,S3. Drug-Drug-(Gene)-Interaction (DD(G)I) Modeling
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,13,S3.1. Clarithromycin and Paroxetine
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,14,"Clarithromycin acts as a mechanism-based inhibitor of CYP3A4, while paroxetine inhibits CYP2D6"
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,15,and to a minor extent CYP3A4 [42]. Inhibition mechanisms of CYP3A4 and CYP2D6 were imple-
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,16,mented according to the PK-Sim® manual [37]. Two previously published PBPK models of clar-
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,17,ithromycin [43] and paroxetine [44] were applied and coupled with the developed parent-metabolite
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,18,PBPK model of (E)-Clom to assess the model prediction performance in the DD(G)I setting. Inter-
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,19,action parameters were used as published in the respective perpetrator PBPK models.
+Table S8,Table S8 Employed in vitro scaling factors (IVSFs) for individual CYP2D6 activity scores.,13,20,13

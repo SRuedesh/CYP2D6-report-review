@@ -1,0 +1,15 @@
+table_id,title,pdf_page,line_number,text
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,1,Drugadministration
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,2,Perpetrator Dextromethorphan n Populationa Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Phenotype Molecule Reference
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,3,Paroxetine
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,4,"20mgb.i.d.po 5mgs.d.po 16 European[3] 75 24(21–27) - 22(19–26) IM DEX,DXT,PAR Storelli2018[77]"
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,5,"20mgb.i.d.po 5mgs.d.po 17 European[3] 53 27(18–42) - 23(19–26) NM DEX,DXT,PAR Storelli2018[77]"
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,6,30mgq.d.po 30mgb.i.d.pob 13 American[7] 14.3 33.5(23–50) 73.3 25.1 NM DEX Schoedel2012[101]
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,7,Quinidine
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,8,"50mgs.d.po 30mgs.d.po 6 European[3] 33.3 22.4(20–26) 70(49–86) - NM DEX,DTT Capon1996[80]"
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,9,"100mgs.d.po 30mgs.d.po 5 American[7] 80 26.4(20–31) - - NM DEX,DXT,DXG Schadel1995[102]"
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,10,"b.i.d.:twicedaily,BMI:bodymassindex,DD(G)I:drug-drug(-gene)interaction,DEX:dextromethorphan,DTT:totaldextrorphan,DXG:dextrorphan-O-glucuronide,DXT:dextrorphan,"
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,11,"fem:females,IM:CYP2D6intermediatemetabolizer,n:numberofstudyparticipants,NM:CYP2D6normalmetabolizer,PAR:paroxetine,po:oral,s.d:singledose,-:notavailable."
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,12,"Valuesaregivenasmean(range).Ifperpetratororvictimdrugswereappliedinformofsalts,therespectivedoseofbasewascalculatedandincorporatedinsimulations.aPopulation"
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,13,usedinsimulations.b:plusquinidine(30mgb.i.d.po)
+TableS22,TableS22 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithdextromethorphanasvictim,74,14,73

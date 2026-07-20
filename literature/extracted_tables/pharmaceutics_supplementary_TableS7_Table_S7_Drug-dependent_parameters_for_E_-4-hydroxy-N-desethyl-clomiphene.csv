@@ -1,0 +1,25 @@
+table_id,title,pdf_page,line_number,text
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,1,Parameter Value Unit Source Literature Reference Description
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,2,MW 393.91 g/mol Literature 393.91 [38] Molecularweight
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,3,pKa(acid) 8.69 - Literature 8.69 [38] Aciddissociationconstant
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,4,pKa(base) 9.65 - Literature 9.65 [38] Aciddissociationconstant
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,5,Solubility(pH6.5) 0.17 mg/ml Literature 0.17 [38] Solubility
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,6,logP 3.71 - Optimized 4.47 [38] Lipophilicity
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,7,fu 1.32 % Calculated 1.32a [21] Fractionunbound
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,8,"CYP2D6Km→undef. 8.86 µmol/l Assumed 8.86b,c - Michaelis-Mentenconstant"
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,9,CYP2D6kcat→undef. 211.7d 1/min Optimized - - Catalyticrateconstant
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,10,Unsp. hep. CL→undef. 8.50 1/min Optimized - - Eliminationfromplasma
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,11,(first-orderprocessintheliver)
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,12,GFRfraction 0.13 - Optimized - - Fractionoffiltereddrugintheurine
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,13,EHCcontinuousfraction 1.00 - Assumed - - Fractionofbilecontinuallyreleased
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,14,Partitioncoefficients Diversee - Calculated Schmitt [28] Celltoplasmapartitioncoefficients
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,15,Cellularpermeability Diversee cm/min Calculated Ch. dep. Schmitt [29] Permeabilityintothecellularspace
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,16,"Ch. dep. Schmitt: ChargedependentSchmittcalculationmethod,CYP:cytochromeP450,(E)-4-OH-Clom: (E)-4-hydroxyclomiphene,"
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,17,"(E)-4-OH-DE-Clom: (E)-4-hydroxy-N-desethylclomiphene,EHC:enterohepaticcirculation,GFR:glomerularfiltrationrate,"
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,18,"IM:intermediatemetabolizers,IVSF:invitroscalingfactor,NM:normalmetabolizers,UM:ultrarapidmetabolizers,"
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,19,"undef.: undefinedmetabolite,unsp. hep. CL:unspecifichepaticclearance"
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,20,afuwasestimatedwiththeclassificationmodelbyWatanabeetal. [21]
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,21,"bKmvaluesfromliteraturewereadaptedwiththecalculatedfu,inc=0.243,consideringnonspecificbindingininvitroassaysaccordingto[15,16]"
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,22,cKmvalueforCYP2D6-mediatedhydroxylationof(E)-4-OH-DE-ClomwasassumedtobeequaltoKmvalueoftheCYP2D6-mediatedhydroxylation
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,23,of(E)-4-OH-Clom
+Table S7,Table S7 Drug-dependent parameters for (E )-4-hydroxy-N-desethyl-clomiphene.,11,24,dOnlyCYP2D6kcatvaluesofNMareshownwhileIM-andUM-kcatvalueswereextrapolatedaccordingtoEquation1inthemainmanuscript

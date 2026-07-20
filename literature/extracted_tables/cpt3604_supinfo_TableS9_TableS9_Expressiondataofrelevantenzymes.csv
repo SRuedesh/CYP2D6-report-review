@@ -1,0 +1,38 @@
+table_id,title,pdf_page,line_number,text
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,1,AADAC CYP1A2 CYP2B6 CYP2C8 CYP2C19 CYP2D6 CYP3A4
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,2,Properties
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,3,Localization Intracellular Intracellular Intracellular Intracellular Intracellular Intracellular Intracellular
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,4,"Half-lifeliver/intestine[h]a 36/23 39/23 32/23 23/23 26/23 51/23 36/23[52,53]"
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,5,Relativeexpressioninvariousorgansandtissues[%]
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,6,"Datasource RT-PCR[34] RT-PCR[36] RT-PCR[34] RT-PCR[36] RT-PCR[36,54] RT-PCR[36] RT-PCR[36]"
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,7,BloodCells 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,8,Plasma 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,9,Bone 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,10,Brain 0 0 0 0 0 1 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,11,Fat 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,12,Gonads 0 0 1 1 0 77 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,13,Heart 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,14,Kidney 0 0 10 0 0 2 1
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,15,LiverPeriportal 100 100 100 100 100 100 100
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,16,LiverPericentral 100 100 100 100 100 100 100
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,17,Lung 3 0 60 0 0 2 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,18,Muscle 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,19,Pancreas 15 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,20,Skin 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,21,Spleen 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,22,Duodenummucosa 25 0 7 0 2 9 7
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,23,Upperjejunummusoca 25 0 7 0 1 9 7
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,24,Lowerjejunummucosa 25 0 7 0 1 9 7
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,25,Upperileummucosa 25 0 7 0 1 9 7
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,26,Lowerileummucosa 25 0 7 0 1 9 7
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,27,Colonascendensmucosa 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,28,Colontransversummucosa 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,29,Colondescendensmucosa 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,30,Colonsigmoidmucosa 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,31,Stomachnon-mucosaltissue 8 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,32,Smallintestinenon-mucosaltissue 25 0 7 0 1 9 7
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,33,Largeintestinenon-mucosaltissue 0 0 0 0 0 0 0
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,34,"AADAC:arylacetamidedeacetylase,Array: microarrayexpressionprofile,CYP:cyrochromeP450,EPHX:epoxidehydrolase,EST:expressedsequence"
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,35,"tag,FMO:flavin-containingmonooxygenase,HSD:hydroxysteroiddehydrogenase,RT-PCR:reversetranscription-polymerasechainreactionmeasured"
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,36,"expressionprofile,UGT:uridine5’-diphospho-glucuronosyltransferase. aInformationfromPK-Sim®expressiondatabase."
+TableS9,TableS9 : Expressiondataofrelevantenzymes,26,37,25

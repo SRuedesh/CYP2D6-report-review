@@ -1,0 +1,18 @@
+table_id,title,pdf_page,line_number,text
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,1,Parameter Unit Value Source Literature Reference Description
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,2,MW g/mol 283.36 Lit. 283.36 [24] Molecularweight
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,3,pKa(strongestbasic) - 9.67 Lit. 9.67 [55] Aciddissociationconstant
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,4,pKa(strongestacidic) - 13.55 Lit. 13.55 [55] Aciddissociationconstant
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,5,Solubility g/ml 1.43 Lit. 1.43 [55] Solubility
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,6,logP - 0.87 Optim. 0.84 [55] Lipophilicity
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,7,fu % 63 Calc. 63 [53] Fractionunbound
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,8,CL 1/min 0.34 Optim. - - Unspecifichepaticclearance
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,9,"hep,unsp."
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,10,GFRfraction - 1.00 Asm. - - Filtereddrugintheurine
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,11,EHCcontinuousfraction - 1.00 Asm. - - Bilefractioncont.released
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,12,"Partitioncoefficients - Diverse Calc. R&R [43,44] Celltoplasmapartitioning"
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,13,Cellularpermeability cm/min 4.08E-04 Calc. PK-Sim [37] Perm.intothecellularspace
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,14,Intestinalpermeability cm/min 1.08E-06 Calc. 1.08E-06 Calc.[50] Transcellularintestinalperm.
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,15,"-:notavailable,calc.:calculated,cont.:continuously,EHC:enterohepaticcirculation,intest.:intestinal,"
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,16,"GFR:glomerularfiltrationrate,perm.:permeability,PK-Sim:PK-Simcalculationmethod,"
+TableS2.4.3,TableS2.4.3 :α-hydroxymetoprololdrug-dependentparameters,14,17,"R&R:RodgersandRowlandcalculationmethod,unsp.:unspecific"

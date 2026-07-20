@@ -1,0 +1,35 @@
+table_id,title,pdf_page,line_number,text
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,1,Model(PK-Sim®Version) Mechanism Parameter Value Publication Modelrepository
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,2,Paroxetine(V11) Rüdesheimetal.2022[1] Paroxetine-Model
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,3,Paroxetine Metabolism CYP2D6KM[µmol/L] 0.03
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,4,Metabolism CYP2D6kcat[1/min](NM) 1.37
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,5,Metabolism CYP3A4KM[µmol/L] 4.70
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,6,Metabolism CYP3A4kcat[1/min] 1.01
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,7,Quinidine(V11) Feicketal.2023[66] Quinidine-Model
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,8,Quinidine MetabolismtoOHQ CYP3A4KM[µmol/L] 51.80
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,9,MetabolismtoOHQ CYP3A4kcat[1/min] 2.21
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,10,Metabolism CYP3A4KM[µmol/L] 65.03
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,11,Metabolism CYP3A4kcat[1/min] 3.84
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,12,Transport P-gpKM[µmol/L] 0.23
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,13,Transport P-gpkcat[1/min] 0.77
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,14,3-Hydroxyquinidine Metabolism CYP3A4CL[1/min] 0.08
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,15,Risperidone(V11) Rüdesheimetal.2022[1] Risperidone-Model
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,16,Risperidone MetabolismtoOHR CYP2D6KM[µmol/L] 1.10
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,17,MetabolismtoOHR CYP2D6kcat[1/min](NM) 1.04
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,18,Metabolism CYP2D6KM[µmol/L] 1.10
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,19,Metabolism CYP2D6kcat[1/min](NM) 0.63
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,20,MetabolismtoOHR CYP3A4KM[µmol/L] 61.00
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,21,MetabolismtoOHR CYP3A4kcat[1/min] 0.70
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,22,Metabolism CYP3A4KM[µmol/L] 61.00
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,23,Metabolism CYP3A4kcat[1/min] 0.15
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,24,Transport P-gpKM[µmol/L] 26.30
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,25,Transport P-gpkcat[1/min] 12.72
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,26,9-Hydroxyrisperidone Transport P-gpKM[µmol/L] 149.60
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,27,Transport P-gpkcat[1/min] 5.70·10-3
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,28,"α-OHA:α-hydroxyalprazolam,CL:clearance,CYP:cytochromeP450,DXT:dextrorphan,HDC/(E)-4-OH-DE-clomiphene:(E)-4-hydroxy-N-desethylclomiphene,kcat:catalytic"
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,29,"ortransportrateconstant,KM: Michaelis-Mentenconstant,NDC:(E)-N-desethylclomiphene,NM:CYP2D6normalmetabolizer,4-OHA:4-hydroxyalprazolam,OHC:(E)-"
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,30,"4-hydroxyclomiphene,OHM:α-hydroxymetoprolol,OHQ:3-hydroxyquinidine,OHR:9-hydroxyrisperidone,OSP:OpenSystemsPharmacology,P-gp: P-glycoprotein. If"
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,31,"nototherwiseindicated,processparameterswereadoptedfromtherespectivepublishedmodels. CYP2D6NMkcatvalueswereadjustedaccordingtotherespective"
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,32,publications to account for varying CYP2D6 activity levels. Hyperlinks refer to the respective model repositories. a Open Systems Pharmacology model repository
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,33,(https://github.com/Open-Systems-Pharmacology).bReplacementoforiginalunspecifichepaticmetabolicclearanceprocess.
+TableS12,TableS12 : Publishedvictimmodelsandaffectedmetabolismandtransportpathways(continued),35,34,34

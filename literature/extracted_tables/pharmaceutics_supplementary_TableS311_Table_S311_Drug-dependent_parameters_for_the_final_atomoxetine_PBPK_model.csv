@@ -1,0 +1,25 @@
+table_id,title,pdf_page,line_number,text
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,1,Parameter Unit Value Source Literature Reference
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,2,MW g/mol 255.35 Literature 255.35 [57]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,3,pKa (base) - 9.80 Literature 9.80 [47]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,4,Solubility (pH 7.4) mg/mL 10.29 Literature 10.29 [47]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,5,logP - 3.49 Optimized 3.81 [47]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,6,f % 1.30 Literature 1.30 [56]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,7,u
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,8,CYP2C19 K µmol/L 83.00 Literature 83.00 [39]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,9,M
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,10,CYP2C19 k 1/min 165.23 Optimized 5.11 [39]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,11,cat
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,12,CYP2D6 K µmol/L 2.30 Literature 2.30 [39]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,13,M
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,14,CYP2D6 k EM 1/min 37.44 Optimized 11.50 [39]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,15,cat
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,16,CYP2D6 k PM 1/min 0.00 Assumed - [39]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,17,cat
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,18,GFR fraction - 1.00 Assumed - -
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,19,EHC continuous fraction - 1.00 Assumed - -
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,20,Partition coefficients - Diverse Calculated Be [4]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,21,Cellular permeabilities - 0.32 Calculated PK-Sim [18]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,22,Specific intestinal perm. cm/min 5.23E-5 Optimized 7.23E-04 [18]
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,23,"-: not given, perm.: permeability."
+Table S3.1.1,Table S3.1.1 : Drug-dependent parameters for the final atomoxetine PBPK model,16,24,16

@@ -1,0 +1,17 @@
+table_id,title,pdf_page,line_number,text
+TableS1.1,TableS1.1 ,3,1,Model parameters that either could not be adequately informed by the literature
+TableS1.1,TableS1.1 ,3,2,orwereinvolvedinimportantQSARmodelestimatesofpermeabilityanddistribution
+TableS1.1,TableS1.1 ,3,3,processeswereoptimizedbyfittingthemodelsimultaneouslytoallplasmaconcentration-
+TableS1.1,TableS1.1 ,3,4,timeprofilesofthetrainingdataset.
+TableS1.1,TableS1.1 ,3,5,2.4. Drug–FoodInteractionModeling
+TableS1.1,TableS1.1 ,3,6,Thecompiledclinicalstudiesincludeddataonketoconazoleadministrationunder
+TableS1.1,TableS1.1 ,3,7,fastedorfedconditions.Dataonparticlesizedistributionsweregatheredfromtheliterature
+TableS1.1,TableS1.1 ,3,8,toinformtheparametrizationofformulationmodelsfororalketoconazolesolutionsand
+TableS1.1,TableS1.1 ,3,9,tabletsforsimulationswithandwithouttheintakeoffood. TosimulatetheeffectofDFIs
+TableS1.1,TableS1.1 ,3,10,"on oral ketoconazole absorption, intestinal permeabilities were estimated based on the"
+TableS1.1,TableS1.1 ,3,11,"fastedandfeddatasets, andgastricemptyingtimewasadaptedforthefedstate. Ifno"
+TableS1.1,TableS1.1 ,3,12,"informationaboutfastedorfedstudyconditionswasprovided,thefedstatewasassumed"
+TableS1.1,TableS1.1 ,3,13,if(i)adelayinthetimeofmaximumplasmaconcentration(T )ofmorethantwohours
+TableS1.1,TableS1.1 ,3,14,max
+TableS1.1,TableS1.1 ,3,15,"couldbeobserved,(ii)multipledoseswereadministeredwithinaday(asacontinuous"
+TableS1.1,TableS1.1 ,3,16,"fastedstatewasconsideredunlikely), orif(iii)singledosesasoraltabletsof800mgor"

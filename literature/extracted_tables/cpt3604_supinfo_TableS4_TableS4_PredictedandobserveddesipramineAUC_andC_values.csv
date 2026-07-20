@@ -1,0 +1,40 @@
+table_id,title,pdf_page,line_number,text
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,1,last max
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,2,AUClast Cmax
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,3,Dose[mg]a Route tlast[h] Pred[ng*h/mL] Obs[ng*h/mL] Pred/Obs Pred[ng/mL] Obs[ng/mL] Pred/Obs Phenotype/AS Molecule Dataset Reference
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,4,Desipramine
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,5,50(44) s.d.iv60mininf 432 3836.62 3918.10 0.98 38.77 47.40 0.82 PM DES training Brøsen1988[4]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,6,50(44) s.d.iv60mininf 72 844.06 880.83 0.96 48.00 36.80 1.30 NM DES training Brøsen1988[4]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,7,50(44) s.d.iv60mininf 72 484.37 779.40 0.62 37.17 47.10 0.79 fastNM DES training Brøsen1988[4]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,8,25(22) s.d.po 96 952.76 976.94 0.98 13.23 15.46 0.86 PM DES training Spina1987[5]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,9,25(22) s.d.po 48 233.63 210.49 1.11 9.00 8.61 1.05 NM DES training Spina1987[5]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,10,50(44) s.d.po 72 593.82 428.44 1.39 18.57 14.28 1.30 - DES training Aarnoutse2005[6]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,11,50(44) s.d.po 48 304.54 227.47 1.34 14.14 9.17 1.54 - DES test Bergstrom1992[8]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,12,50(44) s.d.po 48 479.07 511.64 0.94 17.65 18.80 0.94 - DES training Boni2009[9]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,13,50(44) s.d.po 72 715.30 572.38 1.25 24.78 20.78 1.19 - DES training Harris2007[10]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,14,50(44) s.d.po 120 788.64 726.71 1.09 21.59 21.20 1.02 - DES test Hynes2015[11]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,15,50(44) s.d.po 48 486.19 397.47 1.22 18.46 17.50 1.05 - DES training Madani2002[12]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,16,50(44) s.d.po 120 608.65 879.27 0.69 17.75 19.60 0.91 - DES test Nichols2009[13]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,17,50(44) s.d.po 96 589.25 555.75 1.06 18.46 16.98 1.09 - DES test Nichols2013[14]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,18,50(44) s.d.po 120 617.53 526.28 1.17 18.43 16.10 1.14 - DES test Patroneva2008[15]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,19,50(44) s.d.po 72 540.00 585.45 0.92 18.48 19.01 0.97 - DES test Reese2008[16]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,20,50(44) s.d.po 72 581.05 563.27 1.03 18.69 16.53 1.13 - DES test Sauer2004[17]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,21,50(44) s.d.po 72 691.11 505.75 1.37 22.54 16.48 1.37 - DES test Skinner2003[18]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,22,50(44) q.d.po 24 463.40 467.65 0.99 34.09 36.90 0.92 - DES test Alderman1997[19]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,23,100(88) s.d.po 14 238.61 243.94 0.98 25.37 29.92 0.85 AS=2 DES test Bergmann2001[20]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,24,100(88) s.d.po 14 131.70 127.07 1.04 17.71 17.96 0.99 AS=2.5 DES test Bergmann2001[20]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,25,100(88) s.d.po 408 7352.29 8926.66 0.82 46.79 63.10 0.74 PM DES training Brøsen1986[21]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,26,100(88) s.d.po 72 1142.66 1267.39 0.90 33.58 46.90 0.72 NM DES training Brøsen1986[21]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,27,100(88) s.d.po 72 719.20 813.04 0.88 28.96 35.20 0.82 fastNM DES training Brøsen1986[21]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,28,100(88) s.d.po 240 7052.91 5765.12 1.22 52.33 62.60 0.84 PM DES test Brøsen1993[22]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,29,100(88) s.d.po 72 1305.38 1265.24 1.03 38.11 37.80 1.01 NM DES test Brøsen1993[22]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,30,100(88) s.d.po 48 667.02 434.27 1.54 30.42 20.10 1.51 fastNM DES test Brøsen1993[22]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,31,100(88) s.d.po 72 1165.41 1164.85 1.00 33.79 42.35 0.80 - DES test Brøsen1989[23]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,32,100(88) s.d.po 72 1096.07 965.43 1.14 32.29 35.70 0.90 - DES test Spina1995[24]
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,33,"MeanDESGMFEtrainingdataset(range): 1.18(1.02–1.61),12/12withGMFE≤2 1.22(1.05–1.40),12/12withGMFE≤2"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,34,"MeanDESGMFEtestdataset(range): 1.16(1.00–1.54),16/16withGMFE≤2 1.17(1.01–1.54),16/16withGMFE≤2"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,35,"OverallDESGMFE(range): 1.17(1.00–1.61),28/28withGMFE≤2 1.19(1.01–1.54),28/28withGMFE≤2"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,36,"AS:CYP2D6activityscore,AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,Cmax:maximumplasmaconcentration,DES:desipramine,GMFE:"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,37,"geometricmeanfolderror,inf:infusion,iv:intravenous,obs:observed,NM:CYP2D6normalmetabolizer,OHD:2-hydroxydesipramine,PM:CYP2D6poormetabolizer,po:oral,q.d.:oncedaily,s.d.:singledose,tlast:time"
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,38,"ofthelastconcentrationmeasurement,-:notavailable.Respectivedosesofdesipraminebasewerecalculatedandincorporatedinsimulations.aDosegivenasdesipraminehydrochloride(desipraminebase)."
+TableS4,TableS4 : PredictedandobserveddesipramineAUC andC values,14,39,13

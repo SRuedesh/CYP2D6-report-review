@@ -1,0 +1,23 @@
+table_id,title,pdf_page,line_number,text
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,1,"cat,rel"
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,2,(R)-Metoprolol (S)-Metoprolol
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,3,ActivityScore k
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,4,"cat,rel"
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,5,kcat →αHM kcat →ODM kcat →αHM kcat →ODM
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,6,0 0.001/min 0.001/min 0.001/min 0.001/min 0%
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,7,0.5 1.651/min 2.701/min 1.821/min 2.271/min 19%
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,8,1.25 5.731/min 9.401/min 6.301/min 7.891/min 64%
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,9,1.5 6.381/min 10.481/min 7.031/min 8.811/min 72%
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,10,2 10.171/min 16.691/min 11.191/min 14.021/min 100%
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,11,3 19.031/min 31.221/min 20.931/min 26.231/min 213%
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,12,"αHM:α-hydroxymetoprolol,kcat:catalyticrateconstant,kcat,rel:catalyticrateconstantrelativetoactivityscore=2,"
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,13,ODM:O-demethylmetoprolol.
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,14,"Ofall48analyzedclinicalprofiles,15metoprololplasmaconcentration–timeprofilesbelongto"
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,15,studiesthatstratifiedtheirsubjectsbyCYP2D6activityscoreorphenotype. Thesestudieseitherprovided
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,16,"theactivityscorefortheinvestigatedpopulation(threestudies),theCYP2D6phenotype(twostudies),"
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,17,orcomprehensiveinformationontheCYP2D6genotypeofallindividuals(10studies). Tosimulate
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,18,"the latter studies, mean activity scores were calculated according to current recommendations [33]."
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,19,"ThegoodperformanceofthefinalmetoprololDGImodelisdemonstratedinFigure4,showingpredicted"
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,20,"metoprololplasmaconcentration-timeprofilesofpopulationswithdifferentCYP2D6activityscores,"
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,21,comparedwiththeircorrespondingobserveddata. Plotsdocumentingthemodelperformanceforall
+Table3,Table3 Optimizedk valuesforthedifferentmodeledCYP2D6activityscores.,10,22,15metoprololDGIprofilesfoundintheliteratureareprovidedinSupplementarySectionS3.2.

@@ -1,0 +1,35 @@
+table_id,title,pdf_page,line_number,text
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,1,Quinidine 3-Hydoxyquinidine
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,2,Parameter Value Source Value Source
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,3,Solubility(pH7.0)[g/L] 11.11 Literature 12.57 Literature
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,4,Lipophilicity 2.51 Literature 1.66 Literature
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,5,f [%] 21 Literature 31 Literature
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,6,"u,p"
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,7,P-gpK [µmol/L] 0.23 Literature - -
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,8,M
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,9,P-gpk [1/min] 0.77 Optimized - -
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,10,cat
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,11,CYP3A4(QUI→OHQ)K [µmol/L] 51.8 Literature - -
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,12,M
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,13,CYP3A4(QUI→OHQ)k [1/min] 2.21 Optimized - -
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,14,cat
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,15,CYP3A4(QUI→sink)K [µmol/L] 65.03 Literature - -
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,16,M
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,17,CYP3A4(QUI→sink)k [1/min] 3.84 Optimized - -
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,18,cat
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,19,CYP3A4CL[1/min] - - 0.08 Optimized
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,20,CL [1/min] - - 0.45 Optimized
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,21,hep
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,22,P-gpK [µmol/L] 0.10 Literature - -
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,23,i
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,24,Intestinalpermeability[cm/min] 6.47·10-6 Optimized - -
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,25,Weibulldissolutiontime(50%dissolved)[min] 8.76 Literature - -
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,26,Weibulldissolutionshape 0.42 Literature - -
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,27,"CL:clearance,CL :hepaticmetabolicclearance,CYP:cytochromeP450,f :fractionunbound"
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,28,"hep u,p"
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,29,"plasma,k :catalyticortransportrateconstant,K:concentrationfor50%inhibition(competitive),"
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,30,cat i
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,31,"K : Michaelis-Mentenconstant,OHQ:3-hydroxyquinidine,P-gp: P-glycoprotein,QUI:quinidine,"
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,32,M
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,33,-: notavailable.
+TableS10,TableS10 : Parametersevaluatedduringquinidineand3-hydroxyquinidinesensitivityanalyses,32,34,31

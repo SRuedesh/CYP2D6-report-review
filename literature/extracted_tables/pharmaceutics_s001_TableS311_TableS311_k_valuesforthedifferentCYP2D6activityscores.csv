@@ -1,0 +1,14 @@
+table_id,title,pdf_page,line_number,text
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,1,"cat,rel"
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,2,(R)-metoprolol (S)-metoprolol
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,3,Activityscore k →αHM k →ODM k → αHM k →ODM k
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,4,"cat cat cat cat cat,rel"
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,5,0 0.001/min 0.001/min 0.001/min 0.001/min 0%
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,6,0.5 1.651/min 2.701/min 1.821/min 2.271/min 19%
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,7,1.25 5.731/min 9.401/min 6.301/min 7.891/min 64%
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,8,1.5 6.381/min 10.481/min 7.031/min 8.811/min 72%
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,9,2 10.171/min 16.691/min 11.191/min 14.021/min 100%
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,10,3 19.031/min 31.221/min 20.931/min 26.231/min 213%
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,11,"αHM:α-hydroxylation,k : catalyticrateconstant,k : k relativetoAS=2,"
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,12,"cat cat,rel cat"
+TableS3.1.1,TableS3.1.1 :k valuesforthedifferentCYP2D6activityscores,36,13,ODM:O-demethylation

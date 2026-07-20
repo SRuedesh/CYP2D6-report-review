@@ -1,0 +1,28 @@
+table_id,title,pdf_page,line_number,text
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,1,last max
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,2,Drugadministration DDIAUClastratio DDICmaxratio
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,3,Perpetrator (E)-Clomiphene tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs AS Molecule Reference
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,4,Paroxetine
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,5,40mgq.d.po 42mgs.d.po 168 1.13 1.09 1.03 1.06 0.91 1.17 AS=0 CLO Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,6,40mgq.d.po 42mgs.d.po 168 1.15 1.02 1.13 1.13 1.19 0.95 AS=0 OHC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,7,40mgq.d.po 42mgs.d.po 168 1.00 1.21 0.83 0.94 1.36 0.70 AS=0 NDC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,8,40mgq.d.po 42mgs.d.po 168 1.13 1.01 1.12 1.13 0.94 1.21 AS=0 HDC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,9,40mgq.d.po 42mgs.d.po 168 2.47 2.47 1.00 1.39 1.30 1.07 AS=0.5 CLO Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,10,40mgq.d.po 42mgs.d.po 168 0.42 0.22 1.95 0.24 0.09 2.62 AS=0.5 OHC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,11,40mgq.d.po 42mgs.d.po 168 4.17 4.86 0.86 1.86 1.29 1.44 AS=0.5 NDC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,12,40mgq.d.po 42mgs.d.po 168 0.38 0.29 1.32 0.24 0.22 1.10 AS=0.5 HDC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,13,40mgq.d.po 42mgs.d.po 168 5.08 9.53 0.53 1.76 4.02 0.44 AS=1 CLO Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,14,40mgq.d.po 42mgs.d.po 168 0.50 0.86 0.58 0.17 0.28 0.60 AS=1 OHC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,15,40mgq.d.po 42mgs.d.po 168 12.21 25.32 0.48 3.40 9.07 0.37 AS=1 NDC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,16,40mgq.d.po 42mgs.d.po 168 1.23 1.91 0.64 0.46 0.50 0.92 AS=1 HDC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,17,40mgq.d.po 42mgs.d.po 168 7.19 10.35 0.69 2.13 3.85 0.55 AS=2 CLO Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,18,40mgq.d.po 42mgs.d.po 168 0.84 1.54 0.55 0.19 0.27 0.71 AS=2 OHC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,19,40mgq.d.po 42mgs.d.po 168 26.72 21.14 1.26 5.70 4.59 1.24 AS=2 NDC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,20,40mgq.d.po 42mgs.d.po 168 3.58 2.65 1.35 0.71 0.74 0.96 AS=2 HDC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,21,40mgq.d.po 42mgs.d.po 168 7.29 12.47 0.59 2.08 7.08 0.29 AS=3 CLO Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,22,40mgq.d.po 42mgs.d.po 168 1.03 3.76 0.27 0.24 0.70 0.34 AS=3 OHC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,23,40mgq.d.po 42mgs.d.po 168 21.91 33.72 0.65 5.28 12.14 0.43 AS=3 NDC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,24,40mgq.d.po 42mgs.d.po 168 4.53 5.87 0.77 1.08 1.54 0.70 AS=3 HDC Mürdter2016[76]
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,25,"MeanGMFE(range): 1.56(1.00–3.64),18/20withGMFE≤2 1.72(1.04–3.41),15/20withGMFE≤2"
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,26,"OverallGMFE(range): 1.49(1.00–3.64),37/40withGMFE≤2 1.63(1.04–3.41),33/40withGMFE≤2"
+TableS19,TableS19 : PredictedandobservedDDIAUC andC ratiosinvolving(E)-clomipheneasvictimdrug(continued),68,27,"AUClast: area under the plasma concentration-time curve calculated between the first and last concentration measurement, AS: CYP2D6 activity score, b.i.d.: twice daily, CLO:"

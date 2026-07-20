@@ -1,0 +1,24 @@
+table_id,title,pdf_page,line_number,text
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,1,Parameter Value Unit Source Literature Reference Description
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,2,MW 377.91 g/mol Literature 377.91 [30] Molecularweight
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,3,pKa(base) 8.14 - Optimized 9.59 [30] Aciddissociationconstant
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,4,Solubility(pH6.5) 0.46 mg/ml Literature 0.46 [30] Solubility
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,5,"logP 4.17 - Optimized 5.74,6.4 [30,31] Lipophilicity"
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,6,fu 0.86 % Optimized 1.37a [21] Fractionunbound
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,7,"CYP2D6Km→(E)-4-OH-DE-Clom 0.49 µmol/l Literature 0.49b [17,18] Michaelis-Mentenconstant"
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,8,CYP2D6kcat→(E)-4-OH-DE-Clom 64.5c 1/min Optimized - - Catalyticrateconbstant
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,9,"CYP2D6Km→undef. 0.97 µmol/l Literature 0.97b [17,18] Michaelis-Mentenconstant"
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,10,CYP2D6kcat→undef. 5.8c 1/min Optimized - - Catalyticrateconstant
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,11,"CYP3A4Km→undef. 0.97 µmol/l Literature 0.97b [17,18] Michaelis-Mentenconstant"
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,12,CYP3A4kcat→undef. 0.8 1/min Optimized - - Catalyticrateconstant
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,13,GFRfraction 0.10 - Optimized - - Fractionoffiltereddrugintheurine
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,14,EHCcontinuousfraction 1.00 - Assumed - - Fractionofbilecontinuallyreleased
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,15,"Partitioncoefficients Diversed - Calculated R&R [32,33] Celltoplasmapartitioncoefficients"
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,16,Cellularpermeability Diversed cm/min Calculated Ch. dep. Schmitt [29] Permeabilityintothecellularspace
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,17,"Ch. dep. Schmitt: ChargedependentSchmittcaclulationmethod,CYP:cytochromeP450,"
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,18,"(E)-4-OH-DE-Clom: (E)-4-hydroxy-N-desethylclomiphene,EHC:enterohepaticcirculation,GFR:glomerularfiltrationrate,"
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,19,"IM:intermediatemetabolizers,IVSF:invitroscalingfactor,NM:normalmetabolizers,R&R:RodgersandRowlandcalculationmethod,"
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,20,"UM:ultrarapidmetabolizers,undef.: undefinedmetabolite"
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,21,afuwasestimatedwiththeclassificationmodelbyWatanabeetal. [21]
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,22,"bKmvaluesfromliteraturewereadaptedwiththecalculatedfu,inc=0.059,consideringnonspecificbindingininvitroassaysaccordingto[15,16]"
+Table S5,Table S5 Drug-dependent parameters for (E )-N-desethylclomiphene.,9,23,cOnlyCYP2D6kcatvaluesofNMareshownwhileIM-andUM-kcatvalueswereextrapolatedaccordingtoEquation1inthemainmanuscript

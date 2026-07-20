@@ -1,0 +1,27 @@
+table_id,title,pdf_page,line_number,text
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,1,Desipramine 2-Hydroxydesipramine
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,2,Parameter Value Source Literature Value Source Literature Description
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,3,MW[g/mol] 266.4 Lit. 266.4[25] 282.4 Lit. 282.4[25] Molecularweightofdesipraminebase
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,4,pKa(base1) 2.84 Lit. 2.84[26] 4.51 Lit. 4.51[26] Aciddissociationconstant
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,5,pKa(base2) 10.02 Lit. 10.02[27] 9.90 Lit. 9.90[26] Aciddissociationconstant
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,6,pKa(acid) - - - 10.63 Lit. 10.63[26] Aciddissociationconstant
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,7,Solubility(pH6.5)[mg/L] 214.29 Lit. 214.29[26] 282.39 Lit. 282.39[26] Solubility
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,8,"Lipophilicity 3.52 Opt. 3.90,4.90[26,27] 2.33 Opt. 3.17[26] Lipophilicity"
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,9,"fu,p[%] 14 Lit. 14a[28] 12 Lit. 12a[28] Fractionunboundplasma"
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,10,"CYP2D6(DES→OHD)KM[µmol/L] 0.73 Lit. 6.1×0.12b[29,30] Michaelis-Mentenconstant"
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,11,CYP2D6(DES→OHD)kcat[1/min] 5.03d Opt. - - - - Catalyticrateconstant(NM)
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,12,CYP2D6(DES→OHD)kcat[1/min] 9.86 Opt. - - - - Catalyticrateconstant(AS=2)
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,13,CYP2D6(DES→OHD)kcat[1/min] 28.88 Opt. - - - - Catalyticrateconstant(AS=2.5)
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,14,CYP2D6(DES→OHD)kcat[1/min] 0 Opt. - Catalyticrateconstant(PM)
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,15,CLhep[1/min] 0.54 Opt. - 9.93 Opt. - Hepaticmetabolicclearance
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,16,GFRfraction 1 Asm. - 1 Asm. - Fractionoffiltereddrugintheurine
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,17,EHCcontinuousfraction 1 Asm. - 1 Asm. - Fractionofbilecontinuallyreleased
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,18,"Partitioncoefficients Diverse Calc. R&R[31,32] Diverse Calc. R&R[31,32] Celltoplasmapartitioncoefficients"
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,19,Cellularperm.[cm/min] 0.27 Calc. PK-Sim[33] 0.01 Calc. PK-Sim[33] Permeabilityintothecellularspace
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,20,Intestinalperm.[cm/min] 1.14·10-5 Opt. 6.44·10-4 3.19·10-5 Calc 3.19·10-5(calc.) Transcellularintestinalpermeability
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,21,Formulation Solution Asm. - - - - Formulationusedinpredictions
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,22,"AS:CYP2D6activityscore,asm.:assumed,calc.:calculated,CYP:cytochromeP450,DES:desipramine,EHC:enterohepaticcirculation,GFR:glomerularfiltrationrate,"
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,23,"lit.:literature,NM:CYP2D6normalmetabolizer,OHD:2-hydroxydesipramine,opt.:optimized,PK-Sim:PK-Simcalculationmethod,PM:CYP2D6poormetabolizer,R&R:"
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,24,"Rodgers&Rowlandcalculationmethod,-:notimplemented/notavailable. aCalculatedwithfu,ppredictor[28]. bReportedKMvaluesadjustedforfractionunboundinthe"
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,25,incubation(fuinc)=12%(calculated)[30].dAlsoassumedforstudieswherenoinformationaboutCYP2D6polymorphismwasprovided.
+TableS2,TableS2 : Drug-dependentparametersofthedesipraminemodel,6,26,5

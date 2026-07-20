@@ -1,0 +1,65 @@
+table_id,title,pdf_page,line_number,text
+TableS11,TableS11 ,8,1,Goodness-of-fitplotsforallmodeledcompoundsshowingpredictedcomparedwith
+TableS11,TableS11 ,8,2,"observedplasmaconcentrations, AUC andC valuesintheDGIstudysettingare"
+TableS11,TableS11 ,8,3,last max
+TableS11,TableS11 ,8,4,"depictedinFigure4. Here,90%ofC ,80%ofAUC and78%ofthepredictedconcen-"
+TableS11,TableS11 ,8,5,max last
+TableS11,TableS11 ,8,6,trationswerewithinthetwo-foldacceptancecriterion. GMFEsforthepredictedC and
+TableS11,TableS11 ,8,7,max
+TableS11,TableS11 ,8,8,"AUC valueswere1.41and1.43,respectively,andtheoverallMRDvalueforpredicted"
+TableS11,TableS11 ,8,9,last
+TableS11,TableS11 ,8,10,plasmaconcentrationswas1.95.
+TableS11,TableS11 ,8,11,(a)
+TableS11,TableS11 ,8,12,Observed AUC
+TableS11,TableS11 ,8,13,[
+TableS11,TableS11 ,8,14,h ng ml
+TableS11,TableS11 ,8,15,]
+TableS11,TableS11 ,8,16,] lm gn
+TableS11,TableS11 ,8,17,h [ CUA detciderP
+TableS11,TableS11 ,8,18,(b)
+TableS11,TableS11 ,8,19,104 lNM (AS = 2)
+TableS11,TableS11 ,8,20,NM (AS = 2)
+TableS11,TableS11 ,8,21,NM (AS = 2)
+TableS11,TableS11 ,8,22,NM (AS = 2) lPM (AS = 0) PM (AS = 0) PM (AS = 0) 103 l P U M M ( ( A A S S = = 0 3 ) ) l
+TableS11,TableS11 ,8,23,UM (AS = 3) U U M M ( ( A A S S = = 3 3 ) ) l l lIM (AS = 0.5) IM (AS = 0.5) l IM (AS = 0.5) 102 l l l I I M M ( ( A A S S = = 0 1 . ) 5) IM (AS = 1)
+TableS11,TableS11 ,8,24,IM (AS = 1)
+TableS11,TableS11 ,8,25,IM (AS = 1) lIM (AS = 0.75)
+TableS11,TableS11 ,8,26,IM (AS = 0.75)
+TableS11,TableS11 ,8,27,IM (AS = 0.75)
+TableS11,TableS11 ,8,28,101 IM (AS = 0.75)
+TableS11,TableS11 ,8,29,101 102 103 104
+TableS11,TableS11 ,8,30,Observed Cmax
+TableS11,TableS11 ,8,31,[
+TableS11,TableS11 ,8,32,ng ml
+TableS11,TableS11 ,8,33,]
+TableS11,TableS11 ,8,34,] lm gn
+TableS11,TableS11 ,8,35,[ xamC detciderP
+TableS11,TableS11 ,8,36,(c)
+TableS11,TableS11 ,8,37,102 lNM (AS = 2)
+TableS11,TableS11 ,8,38,NM (AS = 2)
+TableS11,TableS11 ,8,39,NM (AS = 2)
+TableS11,TableS11 ,8,40,NM (AS = 2) lPM (AS = 0) l PM (AS = 0) l l PM (AS = 0) l 101 l P U M M ( ( A A S S = = 0 3 ) ) ll
+TableS11,TableS11 ,8,41,UM (AS = 3) UM (AS = 3) UM (AS = 3) lIM (AS = 0.5) IM (AS = 0.5) IM (AS = 0.5) 100 l I I M M ( ( A A S S = = 0 1 . ) 5) IM (AS = 1)
+TableS11,TableS11 ,8,42,IM (AS = 1)
+TableS11,TableS11 ,8,43,IM (AS = 1) lIM (AS = 0.75)
+TableS11,TableS11 ,8,44,IM (AS = 0.75)
+TableS11,TableS11 ,8,45,IM (AS = 0.75)
+TableS11,TableS11 ,8,46,10−1 IM (AS = 0.75)
+TableS11,TableS11 ,8,47,10−1 100 101 102
+TableS11,TableS11 ,8,48,Observed Concentration
+TableS11,TableS11 ,8,49,[
+TableS11,TableS11 ,8,50,ng ml
+TableS11,TableS11 ,8,51,]
+TableS11,TableS11 ,8,52,] lm gn [ noitartnecnoC
+TableS11,TableS11 ,8,53,detciderP
+TableS11,TableS11 ,8,54,102 lNM (AS = 2)
+TableS11,TableS11 ,8,55,NM (AS = 2)
+TableS11,TableS11 ,8,56,NM (AS = 2)
+TableS11,TableS11 ,8,57,101 l l N P P P P U M M M M M M ( ( ( ( ( ( A A A A A A S S S S S S = = = = = = 0 0 0 0 2 3 ) ) ) ) ) ) l l l ll l l l l l l lll l l ll ll l ll l l lllll l l ll
+TableS11,TableS11 ,8,58,U U M M ( ( A A S S = = 3 3 ) ) l l lllll 100 UM (AS = 3) l l l l l llll l l l lI I I I M M M M ( ( ( ( A A A A S S S S = = = = 0 0 0 0 . . . . 5 5 5 5 ) ) ) ) ll l lI I M M ( ( A A S S = = 1 1 ) )
+TableS11,TableS11 ,8,59,l IM (AS = 1)
+TableS11,TableS11 ,8,60,10−1 l I I M M ( ( A A S S = = 1 0 ) .75)
+TableS11,TableS11 ,8,61,IM (AS = 0.75)
+TableS11,TableS11 ,8,62,IM (AS = 0.75)
+TableS11,TableS11 ,8,63,IM (AS = 0.75)
+TableS11,TableS11 ,8,64,10−1 100 101 102

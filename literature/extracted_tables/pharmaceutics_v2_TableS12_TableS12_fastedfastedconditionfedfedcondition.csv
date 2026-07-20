@@ -1,0 +1,6 @@
+table_id,title,pdf_page,line_number,text
+TableS1.2,TableS1.2 fasted:fastedcondition;fed:fedcondition;,9,1,n:numberofparticipants.
+TableS1.2,TableS1.2 fasted:fastedcondition;fed:fedcondition;,9,2,ThegeneralmodelperformanceisshowninFigure4asthecomparisonofthepredicted
+TableS1.2,TableS1.2 fasted:fastedcondition;fed:fedcondition;,9,3,"andobservedAUC andC valuesforthetraining(a,b)andtestdataset(c,d). ThePK"
+TableS1.2,TableS1.2 fasted:fastedcondition;fed:fedcondition;,9,4,last max
+TableS1.2,TableS1.2 fasted:fastedcondition;fed:fedcondition;,9,5,"ofketoconazoleanditsmetaboliteM1waswellpredictedforfasted,fed,andunknown"

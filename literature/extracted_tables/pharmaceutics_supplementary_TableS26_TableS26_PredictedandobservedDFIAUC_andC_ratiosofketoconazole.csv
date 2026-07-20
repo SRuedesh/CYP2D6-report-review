@@ -1,0 +1,17 @@
+table_id,title,pdf_page,line_number,text
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,1,last max
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,2,Dose[mg] Route N DFIAUClastratio DFICmaxratio Reference
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,3,Pred Obs Pred/Obs Pred Obs Pred/Obs
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,4,200 tabs.d 8 1.11 1.08 1.03 0.76 0.97 0.78 Daneshmend1984[16]
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,5,200 tabs.d 39 1.00 0.84 1.19 0.70 0.79 0.89 FDA1998a[17]
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,6,200 tabs.d 23 1.03 0.89 1.16 0.70 0.84 0.83 FDA1998b[17]
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,7,200 tabs.d 10 0.95 0.65 1.47 0.72 0.67 1.08 Mannistoe1982[19]
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,8,400 tabs.d 8 1.29 1.56 0.83 0.94 1.23 0.76 Daneshmend1984[16]
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,9,600 tabs.d 8 1.72 1.52 1.13 1.07 1.12 0.96 Daneshmend1984[16]
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,10,800 tabs.d 8 1.00 0.89 1.13 1.00 1.02 0.98 Daneshmend1984[16]
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,11,OverallmeanGMFE(range) 1.19(1.02–1.47) 1.15(1.02–1.32)
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,12,100.00%(7/7)≤ 2 100.00%(7/7)≤ 2
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,13,"AUClast:areaundertheplasmaconcentration-timecurvecalculatedfromthefirsttolasttimepointofmeasurement,cap:capsule,Cmax:maximumplasmaconcentration,DFI:"
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,14,"drug-food-interaction,GMFE:geometricmeanfolderror,n:numberofindividualsstudied,obs:observed,pred:predicted,Route:routeofadministration,tab:tablet,s.d:"
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,15,singledose
+TableS2.6,TableS2.6 : PredictedandobservedDFIAUC andC ratiosofketoconazole,32,16,31

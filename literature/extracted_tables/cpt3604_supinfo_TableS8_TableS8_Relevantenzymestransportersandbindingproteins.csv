@@ -1,0 +1,35 @@
+table_id,title,pdf_page,line_number,text
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,1,Referenceconcentration[µmol/L]
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,2,Protein Relevantmodel(s) Highestexpression Meana GSD
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,3,Enzymes
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,4,"AADAC KET,RIF Liver[34] 1.00b[35] 1.40c"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,5,"CYP1A2 FLV,MEX Liver[36] 1.80[37] 1.63[38]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,6,"CYP2B6 BUP,CBZ,CLO Liver[34] 1.56[37] 1.56[38]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,7,CYP2C8 CBZ Liver[36] 2.56[37] 2.05[38]
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,8,"CYP2C19 ATO,BUP,OME Liver[36] 0.76[37] 1.80[38]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,9,"CYP2D6 ATO,DES,DEX,CLO,FLV,MET, Liver[36] 0.40[37] 2.49[38]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,10,"MEX,PAR,RIS"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,11,"CYP3A4 ALP,CBZ,CLA,CLO,DEX,ERY, Liver[36] 4.32[37] 1.18liver,1.46int. [38]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,12,"ITR,KET,MET,MID,OME,PAR,"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,13,"QUI,RIS,VER"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,14,EPHX1 CBZ Liver[34] 1.00b[35] 1.40c
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,15,FMO3 KET Liver[39] 1.00b[35] 1.40c
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,16,HSD11B1 BUP Liver[39] 1.00b[35] 1.40c
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,17,"UGT1A4 KET,MID Liver[34] 2.32d[40,41] 1.51[40]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,18,"UGT2B7 CBZ,BUP Kidney[42] 2.78[43] 1.60[38]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,19,"UGT2B15 DEX Liver[34] 2.48d[40,41] 1.26[40]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,20,Transporters
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,21,"MATE1 CIM Kidney[44,45] 0.13e[41,46] 1.53[46]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,22,"OAT3 CIM Kidney[47] 0.09e[41,46] 1.53[46]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,23,"OATP1B1 ERY,RIF Liver[47] 0.07f[48] 1.54[48]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,24,"OCT1 CIM Liver[39] 0.16f[48,49] 1.50[49]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,25,"P-gp DIG,KET,QUI,RIF,RIS,VER Duodenummucusa, 1.41g[50] 1.60[48]"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,26,"Upperjejunummucosa,"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,27,"Lowerjejunummucosa,"
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,28,Upperileummucosa
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,29,Lowerileummucosa[47]
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,30,Bindingproteins
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,31,ATP1A2 DIG Brain[39] 0.48g[50] 1.40c
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,32,BPh BUP Brain[42] 1.00b[35] 1.40c
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,33,GABRG2 MID Brain[39] 1.04[51] 1.40c
+TableS8,"TableS8 : Relevantenzymes,transportersandbindingproteins",25,34,"AADAC:arylacetamidedeacetylase,ALP:alprazolam,ATO:atomoxetine,ATP1A2: ATPaseNa+/K+ transportingsubunit"

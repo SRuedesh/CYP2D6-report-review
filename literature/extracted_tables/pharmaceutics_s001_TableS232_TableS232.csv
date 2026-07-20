@@ -1,0 +1,25 @@
+table_id,title,pdf_page,line_number,text
+TableS2.3.2,TableS2.3.2 ,5,1,S1.1.3 Virtualindividuals
+TableS2.3.2,TableS2.3.2 ,5,2,"ThePBPKmodelwasbuiltbasedondatafromhealthyindividuals,usingthereported"
+TableS2.3.2,TableS2.3.2 ,5,3,"sex, ethnicity and mean values for age, weight and height from each study protocol."
+TableS2.3.2,TableS2.3.2 ,5,4,"If no demographic information was provided, the following default values were sub-"
+TableS2.3.2,TableS2.3.2 ,5,5,"stituted: male, European, 30 years of age, 73 kg body weight and 176 cm body height"
+TableS2.3.2,TableS2.3.2 ,5,6,"(characteristics from the PK-Sim® population database ([35, 49, 52]). CYP2D6 was im-"
+TableS2.3.2,TableS2.3.2 ,5,7,"plemented in accordance with literature, using the PK-Sim® expression database to"
+TableS2.3.2,TableS2.3.2 ,5,8,define their relative expression in the different organs of the body [38]. Details on the
+TableS2.3.2,TableS2.3.2 ,5,9,implementationofCYP2D6aresummarizedinSectionS4.
+TableS2.3.2,TableS2.3.2 ,5,10,S1.1.4 Virtualpopulations
+TableS2.3.2,TableS2.3.2 ,5,11,"Forpopulationsimulations, virtualpopulationsof100individualswerecreatedbased"
+TableS2.3.2,TableS2.3.2 ,5,12,on the population characteristics stated in the respective publication. If no informa-
+TableS2.3.2,TableS2.3.2 ,5,13,"tion was provided in the publication, populations based on european male individu-"
+TableS2.3.2,TableS2.3.2 ,5,14,als aged 20–50 years were assumed. Metrics were generated (depending on ethnicity)
+TableS2.3.2,TableS2.3.2 ,5,15,from one of the following databases; American: Third National Health and Nutrition
+TableS2.3.2,TableS2.3.2 ,5,16,"Examination Survey (NHANES) [35] database, Asian: Tanaka model [49], European:"
+TableS2.3.2,TableS2.3.2 ,5,17,InternationalCommissiononRadiologicalProtection(ICRP)database[52]. Inthegen-
+TableS2.3.2,TableS2.3.2 ,5,18,"eratedvirtualpopulations,system-dependentparameterssuchasweight,height,organ"
+TableS2.3.2,TableS2.3.2 ,5,19,"volumes, blood flow rates, tissue compositions, etc. were varied by the implemented"
+TableS2.3.2,TableS2.3.2 ,5,20,"algorithminPK-Sim® withinthelimitsofthedatabaseslistedabove[35,49,52]. Since"
+TableS2.3.2,TableS2.3.2 ,5,21,"studypopulationsweregroupedbytheirCYP2D6activityscoreorphenotype,novari-"
+TableS2.3.2,TableS2.3.2 ,5,22,ability in CYP2D6 reference concentrations was assumed for population simulations.
+TableS2.3.2,TableS2.3.2 ,5,23,Reference concentrations of implemented proteins as well as their relative expression
+TableS2.3.2,TableS2.3.2 ,5,24,areprovidedinSectionS4.

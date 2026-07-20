@@ -1,0 +1,12 @@
+table_id,title,pdf_page,line_number,text
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,1,last max
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,2,Drugadministration DDIAUClastratio DDICmaxratio
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,3,Perpetrator Midazolam tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs Phenotype Molecule Reference
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,4,Atomoxetine
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,5,60mgb.i.d.po 5mgs.d.po(D6) 5 1.13 1.32 0.86 1.02 1.01 1.00 PM MID Sauer2004[17]
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,6,60mgb.i.d.po 5mgs.d.po(D12) 5 1.02 1.51 0.68 1.02 1.52 0.67 PM MID Sauer2004[17]
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,7,"OverallGMFE(range): 1.39(1.31–1.48),2/2withGMFE≤2 1.36(1.22–1.49),2/2withGMFE≤2"
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,8,"AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,b.i.d.:twicedaily,Cmax:maximumplasmaconcentration,D:"
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,9,"day,DDI:drug-druginteraction,GMFE:geometricmeanfolderror,MID:midazolam,obs:observed,PM:CYP2D6poormetabolizer,po:oral,pred:predicted,s.d.:singledose,tlast:time"
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,10,"ofthelastconcentrationmeasurement.Ifperpetratororvictimdrugswereappliedinformofsalts,therespectivedoseofbasewascalculatedandincorporatedinsimulations."
+TableS31,TableS31 : PredictedandobservedDDIAUC andC ratiosinvolvingmidazolamasvictimdrug,97,11,96

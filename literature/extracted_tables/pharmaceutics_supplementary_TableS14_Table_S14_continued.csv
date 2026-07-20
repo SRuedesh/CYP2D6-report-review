@@ -1,0 +1,16 @@
+table_id,title,pdf_page,line_number,text
+Table S14,Table S14 continued,47,1,Study Compound Perpetrator Pred[1] Obs[1] Pred/Obs Pred[1] Obs[1] Pred/Obs Reference
+Table S14,Table S14 continued,47,2,"PKPanelStudy,NM(AS=2) (E)-4-OH-Clom Paroxetine 0.84 1.59 0.53 0.19 0.27 0.71 [19]"
+Table S14,Table S14 continued,47,3,"PKPanelStudy,NM(AS=2) (E)-DE-Clom Paroxetine 26.73 20.02 1.34 5.70 4.59 1.24 [19]"
+Table S14,Table S14 continued,47,4,"PKPanelStudy,NM(AS=2) (E)-4-OH-DE-Clom Paroxetine 3.58 2.64 1.36 0.71 0.74 0.96 [19]"
+Table S14,Table S14 continued,47,5,"PKPanelStudy,UM(AS=3) (E)-Clom Paroxetine 7.29 12.19 0.60 2.08 7.08 0.29 [19]"
+Table S14,Table S14 continued,47,6,"PKPanelStudy,UM(AS=3) (E)-4-OH-Clom Paroxetine 1.03 3.66 0.28 0.24 0.70 0.34 [19]"
+Table S14,Table S14 continued,47,7,"PKPanelStudy,UM(AS=3) (E)-DE-Clom Paroxetine 21.90 30.93 0.71 5.27 12.14 0.43 [19]"
+Table S14,Table S14 continued,47,8,"PKPanelStudy,UM(AS=3) (E)-4-OH-DE-Clom Paroxetine 5.08 6.07 0.84 1.08 1.54 0.70 [19]"
+Table S14,Table S14 continued,47,9,GMFE: 1.40 (1.00–3.55) GMFE: 1.50 (1.00–3.40)
+Table S14,Table S14 continued,47,10,GMFE ≤ 2: 36/40 GMFE ≤ 2: 31/40
+Table S14,Table S14 continued,47,11,Guest limits: 29/40 Guest limits: 23/40
+Table S14,Table S14 continued,47,12,"AS:CYP2D6acitivityscore,DD(G)I:drug-druganddrug-drug-geneinteractions,(E)-4-OH-Clom: (E)-4-hydroxyclomiphene,(E)-4-OH-DE-Clom:"
+Table S14,Table S14 continued,47,13,"(E)-4-hydroxy-N-desethylclomiphene,(E)-Clom: (E)-clomiphene,(E)-DE-Clom: (E)-N-desethylclomiphene,IM:intermediatemetabolizers,"
+Table S14,Table S14 continued,47,14,"NM:normalmetabolizers,Obs: observed,PK:pharmacokinetic,PM:poormetabolizers,Pred: predicted,UM:ultrarapidmetabolizers"
+Table S14,Table S14 continued,47,15,47

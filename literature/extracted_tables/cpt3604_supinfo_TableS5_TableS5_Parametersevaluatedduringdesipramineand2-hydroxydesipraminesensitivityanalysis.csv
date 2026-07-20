@@ -1,0 +1,29 @@
+table_id,title,pdf_page,line_number,text
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,1,Desipramine 2-Hydroxydesipramine
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,2,Parameter Value Source Value Source
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,3,pK (base1) 2.84 Literature 4.51 Literature
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,4,a
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,5,pK (base2) 10.02 Literature 9.90 Literature
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,6,a
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,7,pK (acid) - - 10.63 Literature
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,8,a
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,9,Solubility(pH6.5)[mg/L] 214.29 Literature 282.39 Literature
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,10,Lipophilicity 3.52 Optimized 2.33 Optimized
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,11,f [%] 14 Literature 12 Literature
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,12,"u,p"
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,13,CYP2D6(DES→OHD)K [µmol/L] 0.73 Literature - -
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,14,M
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,15,CYP2D6(DES→OHD)k [1/min] 5.03 Optimized - -
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,16,cat
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,17,CL [1/min] 0.54 Optimized 9.93 Optimized
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,18,hep
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,19,GFRfraction 1 Assumed 1 Assumed
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,20,Intestinalpermeability[cm/min] 1.14·10-5 Optimized - -
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,21,"CL : hepaticmetabolicclearance,CYP:cytochromeP450,DES:desipramine,f : fraction"
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,22,"hep u,p"
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,23,"unboundplasma,k : catalyticortransportrateconstant,K: concentrationfor50%inhibition"
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,24,cat i
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,25,"(competitive),K : Michaelis-Mentenconstant,OHD:2-hydroxydesipramine,pK : aciddissocia-"
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,26,M a
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,27,"tionconstant,-: parameternotincluded."
+TableS5,TableS5 : Parametersevaluatedduringdesipramineand2-hydroxydesipraminesensitivityanalysis,16,28,15

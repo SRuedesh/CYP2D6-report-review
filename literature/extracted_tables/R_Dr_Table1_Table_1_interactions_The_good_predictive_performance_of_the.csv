@@ -1,0 +1,80 @@
+table_id,title,pdf_page,line_number,text
+Table 1,Table 1 interactions. The good predictive performance of the,7,1,lists the mean GMFE values and range stratified by mechanism of network was evaluated using established graphical and quantita-
+Table 1,Table 1 interactions. The good predictive performance of the,7,2,"interaction. A selection of simulated DDGIs involving the CYP2D6 tive measures. Subsequently, model- based dose adjustments for"
+Table 1,Table 1 interactions. The good predictive performance of the,7,3,victim drugs atomoxetine and desipramine as well as perpetrator simulated clinically untested D(D)GI scenarios were performed
+Table 1,Table 1 interactions. The good predictive performance of the,7,4,drugs bupropion and paroxetine for different CYP2D6 phenotypes for the CYP2D6 substrates atomoxetine and metoprolol.
+Table 1,Table 1 interactions. The good predictive performance of the,7,5,is presented as plasma concentration–time profiles in Figure 3c–f. Previous studies have outlined the potential of PBPK DDGI net-
+Table 1,Table 1 interactions. The good predictive performance of the,7,6,Plasma concentration–time profiles in semilogarithmic and linear works in clinical applications and how these models may be used
+Table 1,Table 1 interactions. The good predictive performance of the,7,7,representation as well as predicted vs. observed DDGI AUC and to generate model- guided dose adaptations even in highly complex
+Table 1,Table 1 interactions. The good predictive performance of the,7,8,last
+Table 1,Table 1 interactions. The good predictive performance of the,7,9,"C ratios of all DDGI scenarios can be found in Sections S6 and S7. situations. For instance, Türk et al. provided dose adaptations cover- max"
+Table 1,Table 1 interactions. The good predictive performance of the,7,10,ing the combined effect of genetic variants in two pharmacogenes
+Table 1,Table 1 interactions. The good predictive performance of the,7,11,Model- informed dose adaptations (CYP2C8 and SLCO1B1) and co- administration of perpetrator
+Table 1,Table 1 interactions. The good predictive performance of the,7,12,"The final network was applied to simulate D(D)GI scenarios drugs, such as gemfibrozil and itraconazole.37 Similarly, Wojtyniak"
+Table 1,Table 1 interactions. The good predictive performance of the,7,13,involving the CYP2D6 victim drugs atomoxetine and metop- and colleagues presented a DD(G)I network centered around sim-
+Table 1,Table 1 interactions. The good predictive performance of the,7,14,rolol with various combinations of strong and weak inhibitors vastatin highlighting the combinatorial complexities occurring from
+Table 1,Table 1 interactions. The good predictive performance of the,7,15,of CYP2D6 and CYP3A4 across different CYP2D6 activity DDGIs.10 The presented network was established based on a large
+Table 1,Table 1 interactions. The good predictive performance of the,7,16,scores. Paroxetine and quinidine were selected as CYP2D6 per- number of CYP2D6 victim and perpetrator drugs as well as ob-
+Table 1,Table 1 interactions. The good predictive performance of the,7,17,petrators and itraconazole as CYP3A4 inhibitor. Cimetidine served clinical data to provide a comprehensive foundation for the
+Table 1,Table 1 interactions. The good predictive performance of the,7,18,was selected as a weak inhibitor of both CYP2D6 and CYP3A4. prediction of clinically untested CYP2D6 DD(G)I and even mul-
+Table 1,Table 1 interactions. The good predictive performance of the,7,19,"Moreover, activity scores of 0, 0.25, 0.5, 1, 1.25, 1.5, 2 (wild- type) tiple DD(G)I scenarios with more than one perpetrator. To demon-"
+Table 1,Table 1 interactions. The good predictive performance of the,7,20,"and 3 were assumed for simulated D(D)GI scenarios. Model ex- strate the multitude of combinatorial possibilities of interactions,"
+Table 1,Table 1 interactions. The good predictive performance of the,7,21,posure simulations revealed that co- administration of the perpe- the effect of several CYP2D6 and CYP3A4 perpetrators on the
+Table 1,Table 1 interactions. The good predictive performance of the,7,22,trator drugs may result in AUC increases of up to 14.8- fold and exposure of the sensitive CYP2D6 substrate atomoxetine and the
+Table 1,Table 1 interactions. The good predictive performance of the,7,23,ss
+Table 1,Table 1 interactions. The good predictive performance of the,7,24,8.5- fold as well as reductions of up to 0.5- fold and 0.6- fold of the moderately sensitive CYP2D6 substrate metoprolol was predicted
+Table 1,Table 1 interactions. The good predictive performance of the,7,25,"reference AUC for atomoxetine and metoprolol, respectively. for different CYP2D6 activity scores. In a next step, model- based"
+Table 1,Table 1 interactions. The good predictive performance of the,7,26,ss
+Table 1,Table 1 interactions. The good predictive performance of the,7,27,Fold changes in AUC for the different scenarios compared with dose adjustments were performed to demonstrate the translation
+Table 1,Table 1 interactions. The good predictive performance of the,7,28,ss
+Table 1,Table 1 interactions. The good predictive performance of the,7,29,the reference AUC are presented in Figure 4. All simulated of the model predictions into patient- relevant information for clin-
+Table 1,Table 1 interactions. The good predictive performance of the,7,30,ss
+Table 1,Table 1 interactions. The good predictive performance of the,7,31,"D(D)GI scenarios including administration protocols of the ical application. However, the applicability of this approach for"
+Table 1,Table 1 interactions. The good predictive performance of the,7,32,respective victim and perpetrator drugs are listed in Figure 5. patient- individual dose adaptations is constrained by the extensive
+Table 1,Table 1 interactions. The good predictive performance of the,7,33,"Simulations to match the respective model- simulated monother- interindividual variability in the CYP2D6 enzyme activity, even"
+Table 1,Table 1 interactions. The good predictive performance of the,7,34,apy AUC for the CYP2D6 activity score 2 yielded a dose range when accounting for CYP2D6 activity scores.21 Like the population ss
+Table 1,Table 1 interactions. The good predictive performance of the,7,35,"of 2.4–72 mg (6%–180% of the original dose) for atomoxetine approach, individual predictions using PBPK models could be sub-"
+Table 1,Table 1 interactions. The good predictive performance of the,7,36,and 12–160 mg (12%–160% of the original dose) for metoprolol stantially improved with the integration of patient-s pecific PK mea-
+Table 1,Table 1 interactions. The good predictive performance of the,7,37,"(Figure 5). As shown in Figures S68 and S69, dose adjustments surements and individual PK data.38 Here, hybrid population PBPK"
+Table 1,Table 1 interactions. The good predictive performance of the,7,38,resulted in simulated exposures well within the bioequivalence approaches may increase the confidence in individual PBPK model
+Table 1,Table 1 interactions. The good predictive performance of the,7,39,"criteria (80%–125%) compared with the reference exposure. predictions, especially when used for clinical decision making.38 Our"
+Table 1,Table 1 interactions. The good predictive performance of the,7,40,presented network can serve as a basis for such hybrid approaches.
+Table 1,Table 1 interactions. The good predictive performance of the,7,41,DISCUSSION The dose adjustments performed for atomoxetine and metopr-
+Table 1,Table 1 interactions. The good predictive performance of the,7,42,"In this study, we present a newly established DD(G)I network cen- olol resulted in substantial increases or decreases in the respective"
+Table 1,Table 1 interactions. The good predictive performance of the,7,43,"tered around the highly polymorphic CYP2D6 enzyme, prone to dose, highlighting the need for individual dose adaptations. Model"
+Table 1,Table 1 interactions. The good predictive performance of the,7,44,1724 VOLUME 117 NUMBER 6 | June 2025 | www.cpt-journal.com
+Table 1,Table 1 interactions. The good predictive performance of the,7,45,"15326535,"
+Table 1,Table 1 interactions. The good predictive performance of the,7,46,"2025,"
+Table 1,Table 1 interactions. The good predictive performance of the,7,47,"6,"
+Table 1,Table 1 interactions. The good predictive performance of the,7,48,Downloaded
+Table 1,Table 1 interactions. The good predictive performance of the,7,49,from
+Table 1,Table 1 interactions. The good predictive performance of the,7,50,"https://ascpt.onlinelibrary.wiley.com/doi/10.1002/cpt.3604,"
+Table 1,Table 1 interactions. The good predictive performance of the,7,51,Wiley
+Table 1,Table 1 interactions. The good predictive performance of the,7,52,Online
+Table 1,Table 1 interactions. The good predictive performance of the,7,53,Library
+Table 1,Table 1 interactions. The good predictive performance of the,7,54,on
+Table 1,Table 1 interactions. The good predictive performance of the,7,55,[10/11/2025].
+Table 1,Table 1 interactions. The good predictive performance of the,7,56,See
+Table 1,Table 1 interactions. The good predictive performance of the,7,57,the
+Table 1,Table 1 interactions. The good predictive performance of the,7,58,Terms
+Table 1,Table 1 interactions. The good predictive performance of the,7,59,and
+Table 1,Table 1 interactions. The good predictive performance of the,7,60,Conditions
+Table 1,Table 1 interactions. The good predictive performance of the,7,61,(https://onlinelibrary.wiley.com/terms-and-conditions)
+Table 1,Table 1 interactions. The good predictive performance of the,7,62,on
+Table 1,Table 1 interactions. The good predictive performance of the,7,63,Wiley
+Table 1,Table 1 interactions. The good predictive performance of the,7,64,Online
+Table 1,Table 1 interactions. The good predictive performance of the,7,65,Library
+Table 1,Table 1 interactions. The good predictive performance of the,7,66,for
+Table 1,Table 1 interactions. The good predictive performance of the,7,67,rules
+Table 1,Table 1 interactions. The good predictive performance of the,7,68,of
+Table 1,Table 1 interactions. The good predictive performance of the,7,69,use;
+Table 1,Table 1 interactions. The good predictive performance of the,7,70,OA
+Table 1,Table 1 interactions. The good predictive performance of the,7,71,articles
+Table 1,Table 1 interactions. The good predictive performance of the,7,72,are
+Table 1,Table 1 interactions. The good predictive performance of the,7,73,governed
+Table 1,Table 1 interactions. The good predictive performance of the,7,74,by
+Table 1,Table 1 interactions. The good predictive performance of the,7,75,the
+Table 1,Table 1 interactions. The good predictive performance of the,7,76,applicable
+Table 1,Table 1 interactions. The good predictive performance of the,7,77,Creative
+Table 1,Table 1 interactions. The good predictive performance of the,7,78,Commons
+Table 1,Table 1 interactions. The good predictive performance of the,7,79,License

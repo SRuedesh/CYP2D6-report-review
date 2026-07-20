@@ -1,0 +1,36 @@
+table_id,title,pdf_page,line_number,text
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,1,Dose[mg]a Route n Populationb Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Phenotype/AS Molecule Dataset Reference
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,2,Intravenous
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,3,50(44) s.d.iv60mininf 3 European[3] 33 29(24–35) - - PM DES training Brøsen1988[4]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,4,50(44) s.d.iv60mininf 4 European[3] 75 29.75(22–37) - - NM DES training Brøsen1988[4]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,5,50(44) s.d.iv60mininf 4 European[3] 50 23.75(22–27) - - fastNM DES training Brøsen1988[4]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,6,Oral
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,7,25(22) s.d.po 6 European[3] 21 (27–51) - - PM DES training Spina1987[5]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,8,25(22) s.d.po 8 European[3] 21 (27–51) - - NM DES training Spina1987[5]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,9,50(44) s.d.po 13 European[3] 0 26(20–56) 84(69–93) - - DES training Aarnoutse2005[6]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,10,50(44) s.d.po 6 American[7] 0 44(35–53) 78.2(60.3–92.8) - - DES test Bergstrom1992[8]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,11,"50(44) s.d.po 26 American[7] 4 33.6±7.2 80.9±11.2 26.4±2.8 - DES,OHD training Boni2009[9]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,12,50(44) s.d.po 17 American[7] 53 31.5±10.8 - 24.6±3.19 - DES training Harris2007[10]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,13,"50(44) s.d.po 20 European[3] 55 58.3±9.9 84.3±28.5 29.3±10.1 - DES,OHD test Hynes2015[11]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,14,50(44) s.d.po 24 European[3] - (18–45) - - - DES training Madani2002[12]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,15,"50(44) s.d.po 20 American[7] 15 35.0±7.7 79.9±9.8 - - DES,OHD test Nichols2009[13]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,16,50(44) s.d.po 38 American[7] - (18–45) above60 (18–30) - DES test Nichols2013[14]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,17,"50(44) s.d.po 20 American[7] - (18–55) above50 (18–30) - DES,OHD test Patroneva2008[15]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,18,50(44) s.d.po 15 American[7] 0 - - - - DES test Reese2008[16]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,19,50(44) s.d.po 22 American[7] 50 (26–55) - (18.8–30.4) - DES test Sauer2004[17]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,20,50(44) s.d.po 16 American[7] 56 42(21–63) 71.4 - - DES test Skinner2003[18]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,21,50(44) q.d.po 6 American[7] 0 30.4±5.2 73.3±8.5 - - DES test Alderman1997[19]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,22,"100(88) s.d.po 6 European[3] 83 26.8(24–33) - - AS=2 DES,OHD test Bergmann2001[20]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,23,"100(88) s.d.po 6 European[3] 33 36.7(22–54) - - AS=2.5 DES,OHD test Bergmann2001[20]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,24,100(88) s.d.po 6 European[3] 50 28.8(23–34) - - PM DES training Brøsen1986[21]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,25,"100(88) s.d.po 6 European[3] 50 28.3(21–36) - - NM DES,OHD training Brøsen1986[21]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,26,"100(88) s.d.po 6 European[3] 50 24.1(21–30) - - fastNM DES,OHD training Brøsen1986[21]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,27,100(88) s.d.po 8 European[3] 0 (22–24) - - PM DES test Brøsen1993[22]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,28,"100(88) s.d.po 5 European[3] 0 (22–24) - - NM DES,OHD test Brøsen1993[22]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,29,"100(88) s.d.po 4 European[3] 0 (22–24) - - fastNM DES,OHD test Brøsen1993[22]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,30,"100(88) s.d.po 6 European[3] 50 27.7(23–38) - - - DES,OHD test Brøsen1989[23]"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,31,100(88) s.d.po 6 European[3] 0 (24–38) (67–81) - - DES test Spina1995[24]
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,32,"AS:CYP2D6activityscore,BMI:bodymassindex,DES:desipramine,fem: females,inf: infusion,iv: intravenous,n: numberofstudyparticipants,NM:CYP2D6normalmetabolizer,OHD:"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,33,"2-hydroxydesipramine,PM:CYP2D6poormetabolizer,po:oral,q.d.:oncedaily,-:notavailable.Valuesaregivenasmean(range).Respectivedosesofdesipraminebasewerecalculatedand"
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,34,incorporatedinsimulations.aDosegivenasdesipraminehydrochloride(desipraminebase).bPopulationusedinsimulations.
+TableS1,TableS1 : Clinicalstudydatausedfordesipraminemodeldevelopment,5,35,4

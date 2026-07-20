@@ -1,0 +1,7 @@
+table_id,title,pdf_page,line_number,text
+TableS1.2,TableS1.2,8,1,"Materials.fasted:fastedcondition,fed:fedconditions,M1:N-deacetylketoconazole,n:numberof"
+TableS1.2,TableS1.2,8,2,studyparticipants.
+TableS1.2,TableS1.2,8,3,"To model the effect of food intake, the gastric emptying time was optimized to"
+TableS1.2,TableS1.2,8,4,"45min,whichwasthreetimeshigherthanforfastedsimulations. Additionally,theintesti-"
+TableS1.2,TableS1.2,8,5,nalpermeabilitywasadaptedforfedsimulationsseparatelybyoptimizingtheparameter
+TableS1.2,TableS1.2,8,6,"toobserveddata. Here,theadaptedpermeabilityforfedsimulationswas1.6-foldlower"

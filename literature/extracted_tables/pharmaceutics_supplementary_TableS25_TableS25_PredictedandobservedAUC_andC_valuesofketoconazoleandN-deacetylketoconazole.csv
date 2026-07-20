@@ -1,0 +1,40 @@
+table_id,title,pdf_page,line_number,text
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,1,last max
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,2,Dose[mg] Route N DFI AUClast[µg*h/ml] Cmax[µg/ml] Dataset Reference
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,3,Pred Obs Pred/Obs Pred Obs Pred/Obs
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,4,Ketoconazole
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,5,200 sols.d 12 fasted 28.07 14.89 1.88 6.74 3.59 1.88 training Heel1982[12]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,6,200 sols.d 23 fasted 24.91 16.58 1.50 6.40 5.16 1.24 test Huang1986a[13]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,7,200 sols.d 12 fasted 24.91 14.60 1.71 6.40 5.04 1.27 test Huang1986b[13]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,8,400 sols.d 12 fasted 87.95 52.96 1.66 15.09 11.46 1.32 test Huang1986b[13]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,9,800 sols.d 12 fasted 303.31 156.86 1.93 33.11 20.88 1.59 training Huang1986b[13]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,10,100 tabs.d 12 fasted 4.27 3.29 1.30 1.54 1.20 1.29 training Heel1982[12]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,11,200 tabs.d 9 fasted 10.59 16.92 0.63 3.59 4.00 0.90 test Chin1995[14]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,12,200 tabs.d 8 unknown 11.99 9.73 1.23 4.04 3.56 1.13 test Daneshmend1983[15]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,13,200 tabs.d 8 fasted 13.45 11.63 1.16 4.07 3.18 1.28 test Daneshmend1984a[16]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,14,200 tabs.d 39 fasted 11.12 18.68 0.60 3.59 4.02 0.89 training FDA1998a[17]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,15,200 tabs.d 39 fasted 11.12 17.16 0.65 3.58 3.66 0.98 test FDA1998a[17]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,16,200 tabs.d 23 fasted 11.12 15.94 0.70 3.58 3.44 1.04 test FDA1998b[17]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,17,200 tabs.d 12 fasted 13.87 11.25 1.23 4.02 3.10 1.30 test Heel1982[12]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,18,200 tabs.d 23 fasted 13.79 13.76 1.00 4.02 3.26 1.23 test Huang1986a[13]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,19,200 tabs.d 12 unknown 10.66 22.84 0.47 3.49 4.56 0.76 test Knupp1993[18]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,20,200 tabs.d 10 fasted 13.63 16.14 0.84 4.38 3.95 1.11 training Mannistoe1982[19]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,21,200 tabs.d 10 fasted 13.61 12.46 1.09 4.38 2.94 1.49 test Mannistoe1982[19]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,22,200 tabs.d 10 fasted 12.84 13.65 0.94 4.38 3.98 1.10 test Mannistoe1982[19]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,23,200 tabs.d 10 fasted 12.89 13.24 0.97 4.38 3.41 1.28 test Mannistoe1982[19]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,24,200 tabs.d 12 unknown 32.84 36.04 0.91 8.50 6.82 1.25 test Sadeghina2005[20]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,25,200 tabs.d 12 unknown 32.84 35.31 0.93 8.50 6.73 1.26 test Sadeghina2005[20]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,26,200 tabs.d 3 fasted 8.82 13.69 0.64 3.61 4.51 0.80 test VanderMeer1980[22]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,27,200 tabs.d 18 fasted 11.08 18.89 0.59 3.58 4.91 0.73 test Yuen1999a[23]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,28,200 tabs.d 18 fasted 11.08 17.76 0.62 3.58 4.46 0.80 test Yuen1999b[23]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,29,200 tabs.d 6 fed 11.11 15.96 0.70 2.52 3.55 0.71 test Daneshmend1981[49]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,30,200 tabs.d 8 fed 14.88 12.50 1.19 3.09 3.09 1.00 test Daneshmend1984b[16]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,31,200 tabs.d 23 fed 11.13 14.40 0.77 2.52 2.90 0.87 training FDA1998b[17]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,32,200 tabs.d 23 fed 11.41 14.14 0.81 2.52 2.90 0.87 test FDA1998b[17]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,33,200 tabs.d 10 fed 12.99 8.10 1.60 3.17 1.96 1.61 test Mannistoe1982[19]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,34,400 tabs.d 8 fasted 38.44 33.67 1.14 8.46 7.71 1.10 test Daneshmend1984a[16]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,35,400 tabs.d 12 fasted 34.20 27.62 1.24 8.46 5.83 1.45 test Heel1982[12]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,36,400 tabs.d 12 fasted 32.79 35.69 0.92 8.04 6.52 1.23 test Polk1999[24]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,37,200 tabs.d 24 fasted 34.90 24.30 1.44 9.01 9.61 0.94 test Solomon2007a[21]
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,38,(Continuedonnextpage...)
+TableS2.5,TableS2.5 : PredictedandobservedAUC andC valuesofketoconazoleandN-deacetylketoconazole,27,39,26

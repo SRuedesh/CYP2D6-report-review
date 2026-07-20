@@ -1,0 +1,27 @@
+table_id,title,pdf_page,line_number,text
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,1,last max
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,2,Quinidineadministration AUClast Cmax
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,3,Dosesalt[mg] Dosebase[mg] Route tlast[h] Pred[ng*h/mL] Obs[ng*h/mL] Pred/Obs Pred[ng/mL] Obs[ng/mL] Pred/Obs Molecule Dataset Reference
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,4,Quinidine(unbound)
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,5,481.4a 300 s.d.iv15mininf 24 2853.55 3956.09 0.72 - - - QUB tr Ochs1980[28]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,6,481.4a 300 s.d.iv15mininf 12 2577.23 2748.57 0.94 - - - QUB tr Ochs1980[28]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,7,"MeanQUBGMFE(range): 1.23(1.07–1.39),2/2withGMFE≤2 -"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,8,3-Hydroxyquinidine
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,9,0.1d 0.08 s.d.posol 12 0.09 0.11 0.83 0.01 0.01 1.00 OHQ tr Maeda2011[30]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,10,1d 0.83 s.d.posol 12 1.25 1.38 0.90 0.19 0.14 1.35 OHQ tr Maeda2011[30]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,11,10d 8.29 s.d.posol 12 27.66 21.42 1.29 5.19 2.58 2.01 OHQ tr Maeda2011[30]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,12,100d 82.87 s.d.posol 12 379.09 393.81 0.96 59.94 56.77 1.06 OHQ tr Maeda2011[30]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,13,200d 165.7 s.d.pocap 24 948.78 1074.81 0.88 82.29 98.72 0.83 OHQ tr Andreasen2007[32]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,14,200d 165.7 s.d.potab 24 898.21 862.40 1.04 85.22 87.51 0.97 OHQ te Damkier1999[33]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,15,200d 165.7 s.d.potab 24 898.21 878.23 1.02 85.22 91.91 0.93 OHQ te Damkier1999a[34]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,16,400d 331.5 s.d.potab 48 2385.10 3397.45 0.70 157.86 225.59 0.70 OHQ te Ching1991[39]
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,17,"MeanOHQGMFEtrainingdataset(range): 1.15(1.04–1.29),5/5withGMFE≤2 1.32(1.00–2.01),4/5withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,18,"MeanOHQGMFEtestdataset(range): 1.16(1.02–1.42),3/3withGMFE≤2 1.18(1.03–1.43),3/3withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,19,"OverallOHQGMFE(range): 1.16(1.02–1.42),8/8withGMFE≤2 1.27(1.00–2.07),7/8withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,20,"MeanGMFEtrainingdataset(range): 1.20(1.03–1.43),17/17withGMFE≤2 1.32(1.00–2.01),12/13withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,21,"MeanGMFEtestdataset(range): 1.25(1.00–2.28),35/36withGMFE≤2 1.30(1.00–2.29),33/36withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,22,"OverallGMFE(range): 1.23(1.00–2.28),52/53withGMFE≤2 1.31(1.00–2.29),45/49withGMFE≤2"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,23,"AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,cap:capsule,Cmax:maximumplasmaconcentration,GMFE:geometricmeanfolderror,inf:infusion,iv:"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,24,"intravenous,obs:observed,OHQ:3-hydroxyquinidine,po:oral,q.i.d.:fourtimesdaily,QUB:quinidineunbound,QUI:quinidine,s.d.:singledose,tab:tablet,te:testdataset,t.i.d.:threetimesdaily,tlast:timeofthelastconcentration"
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,25,"measurement,tr:trainingdataset,-:notavailable.Respectivedosesofquinidinebasewerecalculatedandincorporatedinsimulations.aQuinidinegluconatedose.bLow-saltdiet.cHigh-saltdiet.dQuinidinesulfatedose."
+TableS7,TableS7 : PredictedandobservedquinidineAUC andC values(continued),29,26,28

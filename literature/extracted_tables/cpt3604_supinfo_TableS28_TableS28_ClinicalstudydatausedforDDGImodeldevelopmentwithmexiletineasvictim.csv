@@ -1,0 +1,10 @@
+table_id,title,pdf_page,line_number,text
+TableS28,TableS28 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmexiletineasvictim,90,1,Drugadministration
+TableS28,TableS28 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmexiletineasvictim,90,2,Perpetrator Mexiletine n Populationa Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Phenotype Molecule Reference
+TableS28,TableS28 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmexiletineasvictim,90,3,Quinidine
+TableS28,TableS28 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmexiletineasvictim,90,4,50mgq.i.d.po 200mgs.d.po 4 American[7] 7 26 74 - PM MEX Abolfathi1993[90]
+TableS28,TableS28 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmexiletineasvictim,90,5,50mgq.i.d.po 200mgs.d.po 10 American[7] 7 26 74 - NM MEX Abolfathi1993[90]
+TableS28,TableS28 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmexiletineasvictim,90,6,"BMI:bodymassindex,DD(G)I:drug-drug(-gene)interaction,fem:females,n:numberofstudyparticipants,MEX:mexiletine,NM:CYP2D6normalmetabolizer,PM:CYP2D6"
+TableS28,TableS28 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmexiletineasvictim,90,7,"poormetabolizer,po:oral,q.i.d.:fourtimesdaily,s.d:singledose,-:notavailable.Valuesaregivenasmean(range).Ifperpetratororvictimdrugswereappliedinformofsalts,"
+TableS28,TableS28 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmexiletineasvictim,90,8,therespectivedoseofbasewascalculatedandincorporatedinsimulations.aPopulationusedinsimulations.
+TableS28,TableS28 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithmexiletineasvictim,90,9,89

@@ -1,0 +1,39 @@
+table_id,title,pdf_page,line_number,text
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,1,last max
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,2,DGIAUClastratio DGICmaxratio
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,3,Drugadministration tlast[h] Pred Obs Pred/Obs Pred Obs Pred/Obs Phenotype/AS Molecule Reference
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,4,Mexiletine
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,5,100mgb.i.d.po 12/12 2.05 1.54 1.32 1.33 1.40 0.96 PM/NM MEX Labbé2000[89]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,6,200mgs.d.po 48/48 1.45 1.39 1.05 1.15 1.33 0.86 PM/NM MEX Abolfathi1993[90]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,7,"MeanGMFE(range): 1.19(1.05–1.33),2/2withGMFE≤2 1.11(1.05–1.16),2/2withGMFE≤2"
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,8,Paroxetine
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,9,25mgs.d.po 96/48 4.42 7.40 0.60 2.49 5.05 0.49 AS0.5/AS2 PAR Chen2015[91]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,10,25mgs.d.po 72/48 3.08 3.68 0.84 1.98 2.96 0.67 AS1/AS2 PAR Chen2015[91]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,11,25mgs.d.po 72/48 1.92 1.61 1.19 1.51 1.10 1.37 AS1.5/AS2 PAR Chen2015[91]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,12,30mgq.d.po 96/96 2.14 2.35 0.91 1.431 1.55 0.92 PM/NM PAR Sindrup1992[92]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,13,40mgs.d.po 144/144 2.90 3.80 0.76 1.74 1.57 1.11 AS0/AS2 PAR Mürdter2016[76]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,14,40mgs.d.po 144/144 1.82 2.38 0.76 1.60 1.41 1.13 AS0.5/AS2 PAR Mürdter2016[76]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,15,40mgs.d.po 144/144 2.32 4.53 0.51 1.52 1.57 0.97 AS0.75/AS2 PAR Mürdter2016[76]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,16,40mgs.d.po 144/144 2.18 2.05 1.06 1.45 0.99 1.46 AS1/AS2 PAR Mürdter2016[76]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,17,40mgs.d.po 144/144 0.45 0.51 0.88 0.61 0.68 0.90 AS3/AS2 PAR Mürdter2016[76]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,18,40mgs.d.po 240/48 2.94 5.89 0.50 2.87 4.88 0.59 AS0/AS2 PAR Yoon2000[93]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,19,40mgs.d.po 192/48 1.70 1.49 1.14 1.96 1.43 1.37 AS0.5/AS2 PAR Yoon2000[93]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,20,40mgs.d.po 96/24 0.97 1.38 0.70 1.32 1.38 0.96 AS1.25/AS2 PAR Yoon2000[93]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,21,"MeanGMFE(range): 1.33(1.03–2.00),12/12withGMFE≤2 1.35(1.05–2.03),11/12withGMFE≤2"
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,22,Risperidone
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,23,1mgq.d.po 48/24 8.47 7.24 1.17 1.98 1.81 1.09 AS0/AS2 RIS Novalbos2010[94]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,24,1mgq.d.po 48/48 0.88 0.85 1.04 0.19 0.18 1.06 AS0/AS2 OHR Novalbos2010[94]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,25,1mgq.d.po 24/24 3.68 3.16 1.16 1.59 1.44 1.10 AS1/AS2 RIS Novalbos2010[94]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,26,1mgq.d.po 48/48 4.21 4.64 0.91 0.81 0.92 0.88 AS1/AS2 OHR Novalbos2010[94]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,27,1mgq.d.po 12/24 0.62 0.64 0.97 0.64 0.68 0.94 AS3/AS2 RIS Novalbos2010[94]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,28,1mgq.d.po 48/48 5.23 5.74 0.91 1.16 1.28 0.91 AS3/AS2 OHR Novalbos2010[94]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,29,2mgq.d.po 24/24 6.49 6.18 1.05 2.77 3.29 0.84 PM/NM RIS Bondolfi2002[95]
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,30,"MeanGMFE(range): 1.09(1.03–1.17),7/7withGMFE≤2 1.11(1.06–1.19),7/7withGMFE≤2"
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,31,"OverallGMFE(range): 1.40(1.00–6.19),78/85withGMFE≤2 1.29(1.00–2.95),81/85withGMFE≤2"
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,32,"AS:CYP2D6activityscore,ATO:atomoxetine,AUClast:areaundertheplasmaconcentration-timecurvecalculatedbetweenthefirstandlastconcentrationmeasurement,b.i.d.:twicedaily,"
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,33,"CLO:(E)-clomiphene,Cmax:maximumplasmaconcentration,DES:desipramine,DEX:dextromethorphan,DGI:drug-geneinteraction,DXT:dextrorphan,GMFE:geometricmeanfolderror,"
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,34,"HDC:(E)-4-hydroxy-N-desethylclomiphene,IM:CYP2D6intermediatemetabolizer,iv:intravenous,MET:metoprolol,MEX:mexiletine,NDC:(E)-N-desethylclomiphene,NM:CYP2D6normal"
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,35,"metabolizer,obs:observed,OHC:(E)-4-hydroxyclomiphene,OHD:2-hydroxydesipramine,OHM:α-hydroxymetoprolol,OHR:9-hydroxyrisperidone,PAR:paroxetine,PM:CYP2D6poor"
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,36,"metabolizer,RIS:risperidone,RME:R-metoprolol,SME:S-metoprolol,po:oral,pred:predicted,q.d.:oncedaily,s.d.:singledose,tlast:timeofthelastconcentrationmeasurement. If"
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,37,"perpetratororvictimdrugswereappliedinformofsalts,therespectivedoseofbasewascalculatedandincorporatedinsimulations."
+TableS13,TableS13 : PredictedandobservedDGIAUC andC ratios(continued),39,38,38

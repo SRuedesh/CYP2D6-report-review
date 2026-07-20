@@ -1,0 +1,19 @@
+table_id,title,pdf_page,line_number,text
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,1,Drugadministration
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,2,Perpetrator (E)-Clomiphene n Populationa Fem.[%] Age[years] Weight[kg] BMI[kg/m²] AS Molecule Reference
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,3,Clarithromycin
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,4,"500mgb.i.dpo 42mgs.d.po 5 European[3] 100 25.0(22–29) 61.1(50.0–70.0) 21.4(20.6–22.9) AS=0 CLO,OHC,NDC,HDC Mürdter2016[76]"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,5,"500mgb.i.dpo 42mgs.d.po 4 European[3] 100 24.3(21–30) 59.3(55.5–64.0) 21.1(20.3–22.0) AS=0.5 CLO,OHC,NDC,HDC Mürdter2016[76]"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,6,"500mgb.i.dpo 42mgs.d.po 2 European[3] 100 25.5(23–28) 68.8(63.5–74.0) 23.6(22.5–24.7) AS=1 CLO,OHC,NDC,HDC Mürdter2016[76]"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,7,"500mgb.i.dpo 42mgs.d.po 3 European[3] 100 32.3(26–43) 56.5(48.0–63.5) 21.3(18.8–24.2) AS=2 CLO,OHC,NDC,HDC Mürdter2016[76]"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,8,"500mgb.i.dpo 42mgs.d.po 3 European[3] 100 25.7(22–28) 61.7(54.0–73.0) 22.6(20.3–23.8) AS=3 CLO,OHC,NDC,HDC Mürdter2016[76]"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,9,Paroxetine
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,10,"40mgq.d.po 42mgs.d.po 4 European[3] 100 24.8(22–29) 60.5(50.0–70.0) 21.5(20.6–22.9) AS=0 CLO,OHC,NDC,HDC Mürdter2016[76]"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,11,"40mgq.d.po 42mgs.d.po 4 European[3] 100 24.3(21–30) 59.3(55.5–64.0) 21.1(20.3–22.0) AS=0.5 CLO,OHC,NDC,HDC Mürdter2016[76]"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,12,"40mgq.d.po 42mgs.d.po 2 European[3] 100 25.5(23–28) 68.8(63.5–74.0) 23.6(22.5–24.7) AS=1 CLO,OHC,NDC,HDC Mürdter2016[76]"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,13,"40mgq.d.po 42mgs.d.po 3 European[3] 100 32.3(26–43) 56.5(48.0–63.5) 21.3(18.8–24.2) AS=2 CLO,OHC,NDC,HDC Mürdter2016[76]"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,14,"40mgq.d.po 42mgs.d.po 3 European[3] 100 25.7(22–28) 61.7(54.0–73.0) 22.6(20.3–23.8) AS=3 CLO,OHC,NDC,HDC Mürdter2016[76]"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,15,"AS:CYP2D6activityscore,b.i.d.:twicedaily,BMI:bodymassindex,CLO:(E)-clomiphene,DD(G)I:drug-drug(-gene)interaction,fem:females,HDC:(E)-4-hydroxy-N-desethylclomiphene,n:number"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,16,"ofstudyparticipants,NDC:(E)-N-desethylclomiphene,OHC:(E)-4-hydroxyclomiphene,po:oral,q.d.:oncedaily,s.d:singledose.Valuesaregivenasmean(range).Ifperpetratororvictimdrugs"
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,17,"wereappliedinformofsalts,therespectivedoseofbasewascalculatedandincorporatedinsimulations.aPopulationusedinsimulations."
+TableS18,TableS18 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwith(E)-clomipheneasvictim,49,18,48

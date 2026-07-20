@@ -1,0 +1,32 @@
+table_id,title,pdf_page,line_number,text
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,1,(R)-Metoprolol (S)-Metoprolol
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,2,Parameter Unit Value Source Literature Reference Value Source Literature Reference Description
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,3,MW g/mol 267.36 Lit. 267.36 [24] 267.36 Lit. 267.36 [24] Molecularweight
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,4,pKa(base) - 9.70 Lit. 9.70 [24] 9.70 Lit. 9.70 [24] Aciddissociationconstant
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,5,Solubilitytart.(pH7.4) g/ml 1.00 Lit. 1.00 [2] 1.00 Lit. 1.00 [2] Solubility
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,6,Solubilitysucc.(pH5.5) g/ml 0.16 Lit. 0.16 [6] 0.16 Lit. 0.16 [6] Solubility
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,7,logP - 1.77 Lit. 1.77 [57] 1.77 Lit. 1.77 [57] Lipophilicity
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,8,fu % 88 Lit. 88 [32] 88 Lit. 88 [32] Fractionunbound
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,9,CYP2D6Km →αHM µmol/l 10.08 Lit. 10.08‡ [33] 10.75 Lit. 10.75‡ [33] Michaelis-Mentenconstant
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,10,CYP2D6kcat NM→αHM 1/min 6.02 Optim.† 7.50 [33] 6.55 Optim.† 8.27 [33] Catalyticrateconstant
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,11,CYP2D6kcat AS=2→αHM 1/min 10.17 Optim.† - - 11.19 Optim.† - - Catalyticrateconstant
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,12,CYP2D6Km →ODM µmol/l 8.82 Lit. 8.82‡ [33] 12.43 Lit. 12.43‡ [33] Michaelis-Mentenconstant
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,13,CYP2D6kcat NM→ODM 1/min 9.87 Optim.† 12.30 [33] 8.21 Optim.† 10.37 [33] Catalyticrateconstant
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,14,CYP2D6kcat AS=2→ODM 1/min 16.69 Optim.† - - 14.02 Optim.† - - Catalyticrateconstant
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,15,CL 1/min 0.08 Optim. - - 0.09 Optim. - - Unspecifichepaticclearance
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,16,"hep,unsp."
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,17,GFRfraction - 1.00 Asm. - - 1.00 Asm. - - Filtereddrugintheurine
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,18,EHCcontinuousfraction - 1.00 Asm. - - 1.00 Asm. - - Bilefractioncont.released
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,19,"NRWeibulltimeparameter min 12.31 Optim. - [20,23] 12.31 Optim. - [20,23] Dissolutionprofiletime"
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,20,"NRWeibullshapeparameter - 0.72 Optim. - [20,23] 0.72 Optim. - [20,23] Dissolutionprofileshape"
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,21,CRWeibulltimeparameter min 331.92 Optim. - [11] 331.92 Optim. - [11] Dissolutionprofiletime
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,22,CRWeibullshapeparameter - 1.53 Optim. - [11] 1.53 Optim. - [11] Dissolutionprofileshape
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,23,"Partitioncoefficients - Diverse Calc. R&R [43,44] Diverse Calc. R&R [43,44] Celltoplasmapartitioning"
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,24,Cellularpermeability cm/min 4.64E-03 Calc. PK-Sim [37] 4.64E-03 Calc. PK-Sim [37] Perm.intocellularspace
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,25,Intestinalpermeability cm/min 4.14E-05 Optim. 1.12E-05 Calc.[50] 4.14E-05 Optim. 1.12E-05 Calc.[50] Transcellularintestinalperm.
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,26,"-:notavailable,†:allCYP2D6kcatvalueswereoptimizedinafixedratio(kcat →αHM:kcat →ODM)equivalenttotheratioofreportedvmaxvalues[33]."
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,27,"‡:invitrovaluescorrectedforbindingintheassayusingestimatedfractionunboundtomicrosomalprotein(fu =84%)[1],αHM:α-hydroxylation,"
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,28,"mic,estimated"
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,29,"asm.:assumed,CR:controlledreleasereleasetablet,calc.:calculated,cont.:continously,CYP2D6:cytochromeP4502D6,EHC:enterohepaticcirculation,lit.:literature,"
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,30,"GFR:glomerularfiltrationrate,NR:normalreleasetablet,NM:normalmetabolizer,ODM:O-demethylation,optim.:optimized,PK-Sim:PK-Simcalculationmethod,"
+TableS2.3.2,TableS2.3.2 :(R)-and(S)-metoprololdrug-dependentparameters,13,31,"R&R:RodgersandRowlandcalculationmethod,succ.:metoprololsuccinate,tart.:metoprololtartrate,unsp.:unspecific"

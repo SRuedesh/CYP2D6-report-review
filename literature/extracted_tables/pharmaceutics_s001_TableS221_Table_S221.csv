@@ -1,0 +1,17 @@
+table_id,title,pdf_page,line_number,text
+Table S2.2.1,Table S2.2.1,4,1,forinformationonallstudies). Studiesformodeltrainingwereselectedtoincludedif-
+Table S2.2.1,Table S2.2.1,4,2,"ferent routes of administration (intravenous and oral), a wide range of administered"
+Table S2.2.1,Table S2.2.1,4,3,"doses, single- and multiple-dose regimens as well as stratification for cytochrome P450"
+Table S2.2.1,Table S2.2.1,4,4,2D6 (CYP2D6) genotype or activity score. The training dataset was used for estima-
+Table S2.2.1,Table S2.2.1,4,5,tionofmodelinputparameterswhichcouldnotbeobtainedfromliterature. Thefinal
+Table S2.2.1,Table S2.2.1,4,6,modelparametersformetoprololenantiomersand α-hydroxymetoprololareprovided
+Table S2.2.1,Table S2.2.1,4,7,"in Tables S2.3.2 and S2.4.3, respectively. The metoprolol enantiomer PBPK model was"
+Table S2.2.1,Table S2.2.1,4,8,"built in a stepwise approach; first, appropriate quantitative structure-activity relation-"
+Table S2.2.1,Table S2.2.1,4,9,ship (QSAR) methods to estimate the cellular permeabilities and partition coefficients
+Table S2.2.1,Table S2.2.1,4,10,wereselectedbyminimizingtheresidualsumofsquaresofsimulationsofintravenous
+Table S2.2.1,Table S2.2.1,4,11,"metoprololadministrationandtheirobserveddata. Subsequently,studiesoforallyad-"
+Table S2.2.1,Table S2.2.1,4,12,ministered metoprolol in poor metabolizers (PMs) were used to optimize parameters
+Table S2.2.1,Table S2.2.1,4,13,"independentofCYP2D6metabolism. Finally,(R)-and(S)-enantiomerCYP2D6catalytic"
+Table S2.2.1,Table S2.2.1,4,14,rateconstant(k )valueswereoptimizedforstudiesofthetrainingdatasetwherethe
+Table S2.2.1,Table S2.2.1,4,15,cat
+Table S2.2.1,Table S2.2.1,4,16,volunteerswereeithernormalmetabolizers(NMs)ornotphenotyped.

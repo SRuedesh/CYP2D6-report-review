@@ -1,0 +1,12 @@
+table_id,title,pdf_page,line_number,text
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,1,Dose[mg] Route N DFI MRD Dataset Reference
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,2,1200 tabm.d 2 unknown 1.23 test Craven1983[33]
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,3,N-Deacetylketoconazole
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,4,400 tabs.d 12 fasted 2.51 training Weiss2021[27]
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,5,MeanMRDforketoconazole 1.42
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,6,MeanMRDforN-deacetylketoconazole 2.51
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,7,OverallmeanMRD(range) 1.45(1.09–2.69)
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,8,92.45%(49/53)≤ 2
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,9,"cap:capsule,DFI:drug-food-interaction,m.d:multipledose,MRD:meanrelativedeviation,N:numberofindividuals"
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,10,"studied,Route:routeofadministration,s.d:singledose,sol:solution,tab:tablet"
+TableS2.4,TableS2.4 : MeanrelativedeviationvaluesofketoconazoleandN-deacetylketoconazole(continued),26,11,25

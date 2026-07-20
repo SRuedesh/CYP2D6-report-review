@@ -1,0 +1,25 @@
+table_id,title,pdf_page,line_number,text
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,1,detailsontheimplementationofCYP2D6.
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,2,2.3. DGIModeling
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,3,The metoprolol clearance processes via CYP2D6 were implemented using Michaelis–Menten
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,4,kineticsaccordingtoEquation(1)[32]:
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,5,v ·S k ·E·S
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,6,v = max = cat (1)
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,7,K +S K +S
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,8,m m
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,9,"where v = reaction velocity, v = maximum reaction velocity, S = free substrate concentration,"
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,10,max
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,11,"K =Michaelis-Mentenconstant,k =catalyticrateconstant,andE=enzymeconcentration."
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,12,m cat
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,13,CYP2D6Michaelis–Mentenconstant(K )valueswerekeptconstantoverthewholerangeofmodeled
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,14,m
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,15,activityscores. CYP2D6k valueswereoptimizedforeachactivityscoreseparately. CYP2D6poor
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,16,cat
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,17,"metabolizers (AS = 0) were assumed to show no CYP2D6 activity (0%), whereas populations with"
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,18,twowildtypealleles(AS=2)wereusedasreference(100%)tocalculaterelativek valuesaccording
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,19,cat
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,20,toEquation(2).
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,21,"k cat,rel,AS=i = k cat,AS=i ×100% (2)"
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,22,"k cat,AS=2"
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,23,"wherek cat,rel,AS=i =k cat fortheinvestigatedactivityscorerelativetoAS=2,k cat,AS=i =k cat forthe"
+TableS4.0.1,TableS4.0.1 -dependentparameterswithtechnical,4,24,"investigatedactivityscore,andk cat,AS=2 =k cat forAS=2."

@@ -1,0 +1,34 @@
+table_id,title,pdf_page,line_number,text
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,1,Model(PK-Sim®Version) Mechanism Parameter Value Publication Modelrepository
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,2,Atomoxetine(V11) Rüdesheimetal.2022[1] Atomoxetine-Model
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,3,Atomoxetine Competitiveinhibition CYP3A4Ki[µmol/L] 34.00 [17]
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,4,Competitiveinhibition CYP2D6Ki[µmol/L] 3.60 [17]
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,5,Bupropion(V11) Maroketal.2021[55] Bupropion-DDGI-Model
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,6,"Bupropion Downregulation CYP2D6Emax -0.63 [56,57]"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,7,"Downregulation CYP2D6EC50 0.61 [56,57]"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,8,Competitiveinhibition CYP2D6Ki 21 [16]
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,9,"Hydroxybupropion Downregulation CYP2D6Emax -0.96 [56,57]"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,10,"Downregulation CYP2D6EC50 1.78 [56,57]"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,11,Competitiveinhibition CYP2D6ECi 13.30 [16]
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,12,"Erythrohydrobupropion Downregulation CYP2D6Emax -0.23 [56,57]"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,13,"Downregulation CYP2D6EC50 2.30 [56,57]"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,14,Competitiveinhibition CYP2D6ECi 1.70 [16]
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,15,"Threohydrobupropion Downregulation CYP2D6Emax -0.53 [56,57]"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,16,"Downregulation CYP2D6EC50 0.10 [56,57]"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,17,Competitiveinhibition CYP2D6ECi 5.40 [16]
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,18,"Carbamazepine(V11) Fuhretal.2021[58] Carbamazepine-Model(OSP,v1.0)a"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,19,Carbamazepine Induction CYP3A4Emax 6.00
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,20,Induction CYP3A4EC50[µmol/L] 20.00
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,21,"Carbamazepine-10,11-epoxide - - -"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,22,"Cimetidine(V11) Hankeetal.2020[59] Cimetidine-Model(OSP,v1.1)a"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,23,Cimetidine Competitiveinhibition CYP3A4Ki[µmol/L] 268.00
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,24,Competitiveinhibition CYP2D6Ki[µmol/L] 38.00 [60]
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,25,"Clarithromycin(V11) Hankeetal.2018[50] Clarithromycin-Model(OSP,v1.2)a"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,26,Clarithromycin Mechanism-basedinactivation CYP3A4KI 6.04
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,27,Mechanism-basedinactivation CYP3A4kinact[µmol/L] 0.04
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,28,"CYP:cytochromeP450,EC50:concentrationforhalfmaximalinduction,Emax:maximalinductioneffect,Ki:dissociationconstantoftheinhibitor-enzyme/transporter(competitive)"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,29,"andinhibitor-enzyme/transporter(-substrate)complex(non-competitive),KI:concentrationfor50%inactivation(mechanism-basedinactivation),kinact:maximuminactivationrate"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,30,"(mechanism-basedinactivation),OSP:OpenSystemsPharmacology,P-gp: P-glycoprotein. Ifnototherwiseindicated,interactionconstantswereadoptedfromtherespective"
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,31,publishedmodels.Hyperlinksrefertotherespectivemodelrepositories.aOpenSystemsPharmacologymodelrepository(https://github.com/Open-Systems-Pharmacology).b
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,32,modificationbyFeicketal.[66].
+TableS11,TableS11 : Publishedperpetratormodelsandincludedrelevantinteractionconstants,30,33,29

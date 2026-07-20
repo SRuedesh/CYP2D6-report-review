@@ -1,0 +1,23 @@
+table_id,title,pdf_page,line_number,text
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,1,d
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,2,Quinidineadministration Vd
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,3,Dosesalt[mg] Dosebase[mg] Route Pred[L/kg] Obs[L/kg] Pred/Obs Molecule Dataset Reference
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,4,Quinidine
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,5,260.3a 162.2 s.d.iv60mininf 3.03 2.27 1.33 QUI te Fremstad1979[22]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,6,6/kga 3.74/kg s.d.iv25mininf 2.72 2.04 1.33 QUI te Guentert1979[25]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,7,6/kga 3.74/kg s.d.iv25mininf 2.44 1.6 1.39 QUI te Guentert1979[25]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,8,6/kga 3.74/kg s.d.iv25mininf 2.46 1.27 1.94 QUI te Guentert1979[25]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,9,6.42/kga 4.00/kg s.d.iv20mininf 2.36b 2.85b 0.83 QUI te Shin2007[27]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,10,6.42/kga 4.00/kg s.d.iv20mininf 2.20b 2.18b 1.01 QUI te Shin2007[27]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,11,6.42/kga 4.00/kg s.d.iv20mininf 2.44b 2.70b 0.91 QUI te Shin2007[27]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,12,6.42/kga 4.00/kg s.d.iv20mininf 2.36b 2.66b 0.89 QUI te Shin2007[27]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,13,481.4a 300 s.d.iv15mininf 2.65 1.84 1.44 QUI tr Ochs1980[28]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,14,481.4a 300 s.d.iv15mininf 2.97 2.55 1.16 QUI tr Ochs1980[28]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,15,520.6a 324.4 s.d.iv60mininf 2.64 2.27 1.16 QUI te Fremstad1979[22]
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,16,"MeanQUIGMFEtrainingdataset(range): 1.30(1.16–1.44),2/2withGMFE≤2"
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,17,"MeanQUIGMFEtestdataset(range): 1.27(1.01–1.94),9/9withGMFE≤2"
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,18,"OverallQUIGMFE(range): 1.27(1.01–1.94),11/11withGMFE≤2"
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,19,"GMFE:geometricmeanfolderror,inf:infusion,iv:intravenous,obs:observed,pred:predicted,QUI:quinidine,s.d.:singledose,te:testdataset,tr:training"
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,20,"dataset,Vd:apparentvolumeofdistribution.Respectivedosesofquinidinebasewerecalculatedandincorporatedinsimulations.aQuinidinegluconate"
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,21,dose.bvolumeofdistributionatsteadystate(Vss).
+TableS8,TableS8 : PredictedandobservedquinidineV values,30,22,29

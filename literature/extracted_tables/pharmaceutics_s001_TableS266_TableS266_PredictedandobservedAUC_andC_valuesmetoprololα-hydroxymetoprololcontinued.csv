@@ -1,0 +1,7 @@
+table_id,title,pdf_page,line_number,text
+TableS2.6.6,"TableS2.6.6 :PredictedandobservedAUC andC values(metoprolol,α-hydroxymetoprolol)(continued)",32,1,last max
+TableS2.6.6,"TableS2.6.6 :PredictedandobservedAUC andC values(metoprolol,α-hydroxymetoprolol)(continued)",32,2,CYP2D6 AUClast Cmax
+TableS2.6.6,"TableS2.6.6 :PredictedandobservedAUC andC values(metoprolol,α-hydroxymetoprolol)(continued)",32,3,Dosing Molecule status Pred[h·ng/ml] Obs[h·ng/ml] Pred/Obs Pred[ng/ml] Obs[ng/ml] Pred/Obs Reference
+TableS2.6.6,"TableS2.6.6 :PredictedandobservedAUC andC values(metoprolol,α-hydroxymetoprolol)(continued)",32,4,40/43withGMFE≤2 32/34withGMFE≤2
+TableS2.6.6,"TableS2.6.6 :PredictedandobservedAUC andC values(metoprolol,α-hydroxymetoprolol)(continued)",32,5,"-:notavailable,AUClast:AUCfromthetimeofthefirstconcentrationmeasurementtothelasttimepointofconcentrationmeasurement,bid:twicedaily,CR:controlledrelease,GMFE:geometricmeanfolderror,"
+TableS2.6.6,"TableS2.6.6 :PredictedandobservedAUC andC values(metoprolol,α-hydroxymetoprolol)(continued)",32,6,"inf:infusion,iv:intravenous,po:oral,Pred:predicted,Obs:observed,sol:oralsolution,tab:tablet"

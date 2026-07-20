@@ -1,0 +1,25 @@
+table_id,title,pdf_page,line_number,text
+Table S4,Table S4 ,12,1,⎛−(t−T )β⎞
+Table S4,Table S4 ,12,2,lag
+Table S4,Table S4 ,12,3,m=1−exp (S2)
+Table S4,Table S4 ,12,4,⎝ α ⎠
+Table S4,Table S4 ,12,5,withα=(T )β (S3)
+Table S4,Table S4 ,12,6,d
+Table S4,Table S4 ,12,7,"Here, m represents the fraction of dissolved drug at time t, T"
+Table S4,Table S4 ,12,8,lag
+Table S4,Table S4 ,12,9,is the lag time before onset of
+Table S4,Table S4 ,12,10,"dissolution, α is the scaling parameter, β the shape parameter and T"
+Table S4,Table S4 ,12,11,d
+Table S4,Table S4 ,12,12,the time needed to dissolve
+Table S4,Table S4 ,12,13,63% of the formulation [37].
+Table S4,Table S4 ,12,14,S1.7. Handling Data Below the Lower Limit of Quantification (LLOQ)
+Table S4,Table S4 ,12,15,"In the pharmacokinetic panel study used for model building and evaluation, 9% of measured concen-"
+Table S4,Table S4 ,12,16,trations fell below the lower limit of quantification (LLOQ). For handling lower limit of quantification
+Table S4,Table S4 ,12,17,"(LLOQ) data, a combination of the M5 and M6 method [41] was used. Below limit of quantification"
+Table S4,Table S4 ,12,18,"(BLQ) individual plasma concentrations were substituted by LLOQ/2. Subsequently, mean concen-"
+Table S4,Table S4 ,12,19,trations were calculated for each CYP2D6 activity score (AS) and only the first BLQ data was used
+Table S4,Table S4 ,12,20,"for model building and evaluation, while subsequent concentrations were excluded. During the initial"
+Table S4,Table S4 ,12,21,"period of metabolite formation, BLQ data also appeared in the ascending branch of the plasma pro-"
+Table S4,Table S4 ,12,22,"files. In this case, the last BLQ concentration was included in the data, while BLQ concentrations"
+Table S4,Table S4 ,12,23,before this time point were discarded.
+Table S4,Table S4 ,12,24,12

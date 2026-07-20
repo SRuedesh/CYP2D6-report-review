@@ -1,0 +1,4 @@
+table_id,title,pdf_page,line_number,text
+TableS2.2.1,TableS2.2.1 AUC : areaundertheplasmaconcentration-timecurvefrom,9,1,last
+TableS2.2.1,TableS2.2.1 AUC : areaundertheplasmaconcentration-timecurvefrom,9,2,"thetimeofthefirstconcentrationmeasurementt3o thetimeofthelastconcentrationmeasurement,"
+TableS2.2.1,TableS2.2.1 AUC : areaundertheplasmaconcentration-timecurvefrom,9,3,"Cmax: maximumplasmaconcentration,vs:versus."

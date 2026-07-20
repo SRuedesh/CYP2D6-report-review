@@ -1,0 +1,33 @@
+table_id,title,pdf_page,line_number,text
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,1,"S1forparoxetine,atomoxetineandrisperidone,respectively). Specifically,theCYP2D6"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,2,"k valuesforextensivemetabolizerswere35%,30%and36%lowercomparedtoactivity"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,3,cat
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,4,"score 1.25 for paroxetine, atomoxetine and risperidone, respectively. This is caused by"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,5,"the limited intersection between the aforementioned activities, mainly due to the often"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,6,arbitrarydefinitionoftheextensivemetabolizerphenotype[16].
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,7,WhilethepresentedapproachofmodelingCYP2D6DGIsbasedontheactivityscore
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,8,"categorieswasanecessarysimplification,italsorepresentsoneofthelimitationsofthe"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,9,"presentedstudyand,byextension,theactivityscoresystemitself. Assuggestedbyvander"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,10,"Leeetal.,CYP2D6DGIsmaybemoreaccuratelydescribedusingacontinuousscaleap-"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,11,"proach,reflectingtheeffectofCYP2D6allelicvariantsonthepharmacokineticsofCYP2D6"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,12,"substrates invivo and invitro compared to the activity score system [9]. Additionally,"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,13,certainCYP2D6alleleshavebeendescribedtodisplaysubstrate-specificeffectsinvitro
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,14,"andinvivo. Forinstance,theCYP2D6*17allele,classifiedasareducedfunction(activity"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,15,"score0.5)allele,showsincreasedactivityinrisperidonemetabolismwhencomparedto"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,16,thewildtype*1allele[63]. Theseeffectsarenotconsideredintheclassificationofalleles
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,17,"usingtheactivityscoresystem[61]. Regardless,currentclinicalguidelinesbytheDutch"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,18,"PharmacogeneticsWorkingGroup(DPWG),theClinicalPharmacogeneticsImplementation"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,19,"Consortium(CPIC)andothermajorinstitutionsinthisfield,arebasedontheactivityscore"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,20,"system[5]. Moreover,aallele-specificmodelingapproachwoulddrasticallyincreasemodel"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,21,complexityandwouldrequireanextensiveamountofinvitroandinvitromodelinput
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,22,"data[18]. Hence,theapproachpresentedinthisstudywasdeemedamorepracticalchoice"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,23,inthecontextofPBPKmodeling.
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,24,ThepresentedparoxetinemodelincludesmetabolismviaCYP2D6andCYP3A4andan
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,25,unspecifichepaticclearancepathwayasasurrogatepathwayformetabolismviaotherCYP
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,26,"enzymesthatwerereportedtometabolizeparoxetineinvitro[22]. Here,additionalexperi-"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,27,mentalinvitrodatasuchasK andV valueswereavailableforparoxetinemetabolism
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,28,M max
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,29,"viaCYP1A2,CYP2C19andCYP3A5. However,theseenzymesweredescribedtohavea"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,30,"smallereffectonparoxetinekineticscomparedtoCYP2D6andCYP3A4[22]. Furthermore,"
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,31,CYP3A4 was implemented to describe the effect of auto-inhibition via CYP3A4 on the
+Table2,"Table2 1.1,S3.1.1andS4.1.1ofSupplementaryMaterials",14,32,"pharmacokineticsofparoxetine[23,55],especiallyinpoormetabolizersofCYP2D6. No"

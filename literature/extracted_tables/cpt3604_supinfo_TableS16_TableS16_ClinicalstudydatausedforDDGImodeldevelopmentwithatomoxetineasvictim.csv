@@ -1,0 +1,19 @@
+table_id,title,pdf_page,line_number,text
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,1,Drugadministration
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,2,Perpetrator Atomoxetine n Populationa Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Phenotype/AS Molecule Reference
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,3,Bupropion
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,4,150/300mgq.d.po 25mgs.d.po 2 European[3] - (18–55) - - PM ATO Todor2016[74]
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,5,150/300mgq.d.po 25mgs.d.po 18 European[3] - (18–55) - - NM ATO Todor2016[74]
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,6,Fluvoxamine
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,7,50/100mgq.d.po 25mgs.d.po 18 European[3] - (18–55) - (19–25) NM ATO Todor2017[97]
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,8,Paroxetine
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,9,20mgq.d.po 20mgs.d.po 7 Asian[98] 8 22.7±1.9 - 21.4±1.6 AS=0 ATO Jung2020[71]
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,10,20mgq.d.po 20mgs.d.po 9 Asian[98] 8 23.2±1.4 - 21.3±1.3 AS=1.25 ATO Jung2020[71]
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,11,20mgq.d.po 20mgs.d.po 10 Asian[98] 8 22±1.8 - 21.8±1.8 AS=2 ATO Jung2020[71]
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,12,20mgb.i.d./q.d.po 25mgs.d.po 22 European[3] 32 25.3±2.3 - 24.1±3.1 - ATO Todor2015[99]
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,13,"20mgq.d.po 20mgb.i.d.po 22 American[7] 23 38(20–49) - 23.8(fem.) NM ATO,PAR Belle2002[100]"
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,14,24.4(male)
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,15,"AS:CYP2D6activityscore,ATO:atomoxetine,b.i.d.:twicedaily,BMI:bodymassindex,DD(G)I:drug-drug(-gene)interaction,fem:females,n:numberofstudyparticipants,NM:"
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,16,"CYP2D6normalmetabolizer,PAR:paroxetine,PM:CYP2D6poormetabolizer,po:oral,q.d.:oncedaily,s.d:singledose,-:notavailable.Valuesaregivenasmean(range).If"
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,17,"perpetratororvictimdrugswereappliedinformofsalts,therespectivedoseofbasewascalculatedandincorporatedinsimulations.aPopulationusedinsimulations."
+TableS16,TableS16 : ClinicalstudydatausedforDD(G)Imodeldevelopmentwithatomoxetineasvictim,44,18,43

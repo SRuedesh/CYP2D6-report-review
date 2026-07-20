@@ -1,0 +1,46 @@
+table_id,title,pdf_page,line_number,text
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,1,Referenceconcentration[µmol/L]
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,2,Protein Relevantmodel Highestexpression Meana GSD
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,3,Enzymes
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,4,AADAC Rifampicin Liver[1] 1.00b[2] 1.40c
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,5,"CYP1A2 Fluvoxamine,Mexiletine Liver[3] 1.80[4] 1.63[5]"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,6,CYP2B6 Carbamazepine Liver[1] 1.56[4] 1.56[5]
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,7,CYP2C8 Carbamazepine Liver[3] 2.56[4] 2.05[5]
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,8,CYP2C19 R-/S-Omeprazole Liver[3] 0.76[4] 1.80[5]
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,9,"CYP2D6 Dextromethorphan, Liver[3] 0.40[4] 2.49[5]"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,10,"Fluvoxamine,"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,11,"R-/S-Metoprolol,"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,12,"Mexiletine,"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,13,Paroxetine
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,14,"CYP3A4 Carbamazepine, Liver[3] 4.32[4] 1.18liver,1.46int.[5]"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,15,"Dextromethorphan,Dextrorphan,"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,16,"Itraconazole(+metabolites),"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,17,"R-/S-Omeprazole,"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,18,"Paroxetine,"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,19,"Quinidine,3-Hydroxyquinidine,"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,20,R-/S-Verapamil(+metabolites)
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,21,"EPHX1 Carbamazepine10,11-epoxide Liver[1] 1.00b[2] 1.40c"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,22,UGT2B7 Carbamazepine Kidney[6] 2.78[7] 1.60[5]
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,23,"UGT2B15 Dextrorphan Liver[1] 2.48d[8,9] 1.26[8]"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,24,Transporters
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,25,"MATE1 Cimetidine Kidney[10,11] 0.13e[9,12] 1.53[12]"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,26,"OAT3 Cimetidine Kidney[13] 0.09e[9,12] 1.53[12]"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,27,OATP1B1 Rifampicin Liver[13] 0.07f[14] 1.54[14]
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,28,"OCT1 Cimetidine Liver[15] 0.16f[14,16] 1.50[16]"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,29,"P-gp Digoxin, Duodenummucusa, 1.41g[17] 1.60[14]"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,30,"Quinidine, Upperjejunummucosa,"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,31,"Rifampicin, Lowerjejunummucosa,"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,32,R-/S-Verapamil(+metabolites) Upperileummucosa
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,33,Lowerileummucosa[13]
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,34,Bindingproteins
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,35,ATP1A2 Digoxin Brain[15] 0.48g[17] 1.40c
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,36,"AADAC:arylacetamidedeacetylase,ATP1A2:ATPaseNa+/K+transportingsubunitalpha2,CYP:cytochromeP450,EPHX:epoxide"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,37,"hydrolase, GSD:geometricstandarddeviation, int: intestine, MATE:multidrugandtoxinextrusionprotein, OAT:organicanion"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,38,"transporter,OATP:organicaniontransportingpolypeptide,OCT:organiccationtransporter,P-gp: P-glycoprotein,UGT:uridine"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,39,"5’-diphospho-glucuronosyltransferase.aInthetissueofhighestexpression.bIfnoinformationwasavailable,themeanreference"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,40,"concentrationwassetto1.00µmol/Landthecatalyticrateconstantwasoptimizedaccordingto[2].cIfnoinformationwasavailable,"
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,41,amoderatevariabilityof35%CVwasassumed(=1.40GSD).d Calculatedfromproteinpermgmicrosomalproteinx40mg
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,42,microsomalproteinpergliver[9].eCalculatedfromtransporterpermgmembraneproteinx26.2mghumankidneymicrosomal
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,43,proteinpergkidney[9]. fCalculatedfromtransporterpermgmembraneproteinx37.0mgmembraneproteinpergliver[14]. g
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,44,PreviouslyoptimizedbyHankeetal[17].
+TableS1,"TableS1 : Relevantenzymes,transportersandbindingproteins",3,45,2

@@ -1,0 +1,11 @@
+table_id,title,pdf_page,line_number,text
+TableS32,TableS32 : ClinicalstudydatausedforDDImodeldevelopmentwithparoxetineasvictim,98,1,Drugadministration
+TableS32,TableS32 : ClinicalstudydatausedforDDImodeldevelopmentwithparoxetineasvictim,98,2,Perpetrator Paroxetine n Populationa Fem.[%] Age[years] Weight[kg] BMI[kg/m²] Phenotype Molecule Reference
+TableS32,TableS32 : ClinicalstudydatausedforDDImodeldevelopmentwithparoxetineasvictim,98,3,Itraconazole
+TableS32,TableS32 : ClinicalstudydatausedforDDImodeldevelopmentwithparoxetineasvictim,98,4,100mgb.i.d.po 20mgs.d.po 13 Japanese[113] 77 24.2±3.5 57.3±7.2 - - PAR Yasui-Furukori2007[114]
+TableS32,TableS32 : ClinicalstudydatausedforDDImodeldevelopmentwithparoxetineasvictim,98,5,QUI/DEX
+TableS32,TableS32 : ClinicalstudydatausedforDDImodeldevelopmentwithparoxetineasvictim,98,6,30mgb.i.d.po 20mgq.d.po 14 American[7] 14.3 33.6(19–55) 75.3 25.3 NM PAR Schoedel2012[101]
+TableS32,TableS32 : ClinicalstudydatausedforDDImodeldevelopmentwithparoxetineasvictim,98,7,"b.i.d.:twicedaily,BMI:bodymassindex,DDI:drug-druginteraction,DEX:dextromethorphan,fem:females,n:numberofstudyparticipants,NM:CYP2D6normalmetabolizer,PAR:"
+TableS32,TableS32 : ClinicalstudydatausedforDDImodeldevelopmentwithparoxetineasvictim,98,8,"paroxetine,po:oral,q.d.:oncedaily,QUI:quinidine,s.d:singledose,-:notavailable.Valuesaregivenasmean(range).Ifperpetratororvictimdrugswereappliedinformofsalts,"
+TableS32,TableS32 : ClinicalstudydatausedforDDImodeldevelopmentwithparoxetineasvictim,98,9,therespectivedoseofbasewascalculatedandincorporatedinsimulations.aPopulationusedinsimulations.
+TableS32,TableS32 : ClinicalstudydatausedforDDImodeldevelopmentwithparoxetineasvictim,98,10,97

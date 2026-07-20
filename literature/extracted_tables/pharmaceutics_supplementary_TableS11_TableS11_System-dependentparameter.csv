@@ -1,0 +1,22 @@
+table_id,title,pdf_page,line_number,text
+TableS1.1,TableS1.1 : System-dependentparameter,3,1,Protein Referenceconcentration Localization Half-life
+TableS1.1,TableS1.1 : System-dependentparameter,3,2,Meana GSDb Relativeexpressionc liver[h] intestine
+TableS1.1,TableS1.1 : System-dependentparameter,3,3,[h]
+TableS1.1,TableS1.1 : System-dependentparameter,3,4,AADAC d1.00[1] e1.40 RT-PCR[2] Intracellular 36 23
+TableS1.1,TableS1.1 : System-dependentparameter,3,5,CYP3A4 4.32[3] 1.18liver[4] RT-PCR[5] Intracellular 36[6] 23[7]
+TableS1.1,TableS1.1 : System-dependentparameter,3,6,1.46int.[4]
+TableS1.1,TableS1.1 : System-dependentparameter,3,7,FMO3 d1.00 1.00[1] RT-PCR[2] Intracellular - 23
+TableS1.1,TableS1.1 : System-dependentparameter,3,8,UGT1A4 f1.32[8] 1.07[4] RT-PCR[2] Intracellular 36 23
+TableS1.1,TableS1.1 : System-dependentparameter,3,9,P-gp h1.41 1.60[9] RT-PCR[10] Apical(Efflux) 36 23
+TableS1.1,TableS1.1 : System-dependentparameter,3,10,"AADAC:arylacetamidedeacetylase,CYP:cytochromeP450,FMO:flavin-containingmonooxygenase,P-gp:P-glycoprotein,RT-PCR:"
+TableS1.1,TableS1.1 : System-dependentparameter,3,11,"reversetranscription-polymerasechainreactionmeasuredexpressionprofile,UGT:UDP-glucuronosyltransferase."
+TableS1.1,TableS1.1 : System-dependentparameter,3,12,aµmolprotein/linthetissueofhighestexpression
+TableS1.1,TableS1.1 : System-dependentparameter,3,13,bgeometricstandarddeviationofthereferenceconcentration
+TableS1.1,TableS1.1 : System-dependentparameter,3,14,cinthedifferentorgans(PK-Sim®expressiondatabaseprofile)
+TableS1.1,TableS1.1 : System-dependentparameter,3,15,"d ifnoinformationwasavailable,themeanreferenceconcentrationwassetto1.00µmol/landthecatalyticrateconstantwas"
+TableS1.1,TableS1.1 : System-dependentparameter,3,16,optimizedaccordingto[1]
+TableS1.1,TableS1.1 : System-dependentparameter,3,17,"eifnoinformationwasavailable,amoderatevariabilityof35%CVwasassumed(=1.40GSD)"
+TableS1.1,TableS1.1 : System-dependentparameter,3,18,fcalculatedfromproteinpermgmicrosomalproteinx40mgmicrosomalproteinpergliver[11]
+TableS1.1,TableS1.1 : System-dependentparameter,3,19,gcalculatedfromtransporterpermgmembraneproteinx26.2mghumankidneymicrosomalproteinpergkidney[11]
+TableS1.1,TableS1.1 : System-dependentparameter,3,20,hoptimized
+TableS1.1,TableS1.1 : System-dependentparameter,3,21,2

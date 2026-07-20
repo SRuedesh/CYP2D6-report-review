@@ -1,0 +1,14 @@
+table_id,title,pdf_page,line_number,text
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,1,Dose[mg] Route N Age[years] Weight[kg] Height[cm] BMI[kg/m²] Females[%] Dataset Reference
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,2,200 tabm.d 24 26.6(18-39) 73.5(53.8-98.8) - 23.8(18-28) 41.67 test Boyce2012a[28]
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,3,200 tabm.d 8 25(21-46) - - - 0 test Daneshmend1983[15]
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,4,200 tabm.d 15 36(22-43) 74.7(50.1-95) 168.8(154-179) 26(21.1-30.3) 19 test Patel2011[29]
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,5,200 tabm.d 21 - - - - - test Tiseo2002[30]
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,6,200 tabm.d 15 - - - - - training Wire2007[31]
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,7,200 tabm.d 8 (18-38) - - - - test Greenblatt1998Control[32]
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,8,800 tabm.d 2 - - - - - test Craven1983[33]
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,9,1200 tabm.d 2 - - - - - test Craven1983[33]
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,10,"BMI:bodymassindex,cap:capsule,m.d:multipledose,N:numberofindividualsstudied,Route:routeofadministration,tab:tablet,s.d:singledose,sol:solution"
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,11,"-:nodataavailable.Valuesaremeanswithranges,ifavailable."
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,12,* median
+TableS1.2,TableS1.2 : ClinicalstudydatausedforKetoconazolemodeldevelopment(continued),7,13,6

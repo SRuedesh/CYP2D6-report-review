@@ -1,0 +1,15 @@
+table_id,title,pdf_page,line_number,text
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,1,Clinical study Route Dose E/Z n Females Age Weight BMI Metabolites CYP2D6
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,2,[mg]a ratio [%] [years]b [kg]b [kg/m2]b measured genotyped
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,3,"Mikkelsonetal. 1986[1] po,tab,s.d. 50 -c 23 100 32 62.4 - no no"
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,4,"StudyRatioph. 1991[2] po,tab,s.d. 50 62/38 18 - - - - no no"
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,5,"Wiehleetal. 2013(a)[3] po,caps,m.d. 6.25 100/0 16 0 53.3±10.2 - 34.7±7.2 no no"
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,6,"Wiehleetal. 2013(b)[3] po,caps,m.d. 12.5 100/0 14 0 53.3±10.2 - 34.7±7.2 no no"
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,7,"Wiehleetal. 2013(c)[3] po,caps,m.d. 25 100/0 16 0 53.3±10.2 - 34.7±7.2 no no"
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,8,"Milleretal. 2018[4] po,tab,m.d. 50 62/38 12 0 31.5±3.6 77.9±8.2 24.4±2.4 no no"
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,9,"BMI:bodymassindex,caps: capsule,CYP:cytochromeP450,E/Z:(E)-/(Z)-clomiphene,m.d.: multipledose,n: numberofsubjects,po: peroral,"
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,10,"Ratioph.: Ratiopharm® GmbH,s.d.: singledose,tab: tablet"
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,11,a (E)-/(Z)-clomiphenecitrate
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,12,b mean(±SD)ifapplicable
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,13,c E/Z-ratioof62/38wasassumed
+Table S2,Table S2 Overview of clinical study data from literature used for model evaluation.,4,14,4
