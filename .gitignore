@@ -1,3 +1,10 @@
-reviews/
+# Past review run outputs
+*review_round*.md
+*_review.md
+cross-repository-expression-profile-comparison.csv
+source-parameter-table-mappings.csv
+literature_source_hashes_round3.md
+__pycache__/
+
+# Temporary files
 tmp/
-review-source-text/

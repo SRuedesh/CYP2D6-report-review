@@ -1,0 +1,2298 @@
+--- Page 1 ---
+Supplementary Materials
+Physiologically Based Pharmacokinetic Modeling to
+Describe the CYP2D6 Activity Score-Dependent
+Metabolism of Paroxetine, Atomoxetine and Risperidone
+Simeon Rüdesheim 1,2, Dominik Selzer 1, Thomas Mürdter 2, Svetlana Igel 2, Reinhold Kerb 2,
+Matthias Schwab 2,3,4 and Thorsten Lehr 1,∗
+1
+Department of Clinical Pharmacy, Saarland University, 66123 Saarbrücken, Germany
+2 Dr. Margarete Fischer-Bosch-Institute of Clinical Pharmacology, 70376 Stuttgart, Germany
+3 Departments of Clinical Pharmacology, Pharmacy and Biochemistry, University Tübingen,
+72076 Tübingen, Germany
+4 Cluster of Excellence iFIT (EXC2180) "Image-Guided and Functionally Instructed Tumor Therapies",
+University of Tübingen, 72076 Tübingen, Germany
+∗ Correspondence: thorsten.lehr@mx.uni-saarland.de; Tel.: +49-681-302-70255
+Received: 11 July 2022; Accepted: 17 August; Published: 18 August 2022
+Corresponding Author Prof. Dr. Thorsten Lehr
+Clinical Pharmacy, Saarland University
+Campus C5 3, 66123 Saarbrücken
+Phone: +49 681 302 70255
+Email: thorsten.lehr@mx.uni-saarland.de
+ORCID: 0000 0002 8372 1465
+
+--- Page 2 ---
+2 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+Contents
+S1 Methods (Addendum) 3
+S1.1 Virtual Individuals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+S1.2 Virtual Populations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+S1.3 System-Dependent Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+S1.4 PBPK Model Sensitivity Analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+S2 Paroxetine 5
+S2.1 Paroxetine PBPK Base Model Building . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+S2.1.1 Paroxetine Drug-Dependent Parameters . . . . . . . . . . . . . . . . . . . . . . 5
+S2.1.2 Paroxetine Clinical Studies . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+S2.2 Paroxetine PBPK Base Model Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . 7
+S2.2.1 Plasma Concentration-Time Profiles . . . . . . . . . . . . . . . . . . . . . . . . 7
+S2.2.2 Goodness-of-Fit Plots . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+S2.2.3 Sensitivity Analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+S2.3 Paroxetine DGI Model Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+S2.3.1 Plasma Concentration-Time Profiles . . . . . . . . . . . . . . . . . . . . . . . . 11
+S2.3.2 Goodness-of-Fit Plots . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+S2.3.3 DGI Ratios . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+S3 Atomoxetine 16
+S3.1 Atomoxetine PBPK Base Model Building . . . . . . . . . . . . . . . . . . . . . . . . . 16
+S3.1.1 Drug-dependent Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+S3.1.2 Clinical studies . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+S3.2 Atomoxetine PBPK Base Model Evaluation . . . . . . . . . . . . . . . . . . . . . . . . 18
+S3.2.1 Plasma Concentration-Time Profiles . . . . . . . . . . . . . . . . . . . . . . . . 18
+S3.2.2 Goodness-of-Fit Plots . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+S3.2.3 Sensitivity Analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+S3.3 Atomoxetine DGI Model Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+S3.3.1 Plasma Concentration-Time Profiles . . . . . . . . . . . . . . . . . . . . . . . . 20
+S3.3.2 Goodness-of-Fit Plots . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+S3.3.3 DGI ratios . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+S4 Risperidone 25
+S4.1 Risperidone PBPK Base Model Building . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+S4.1.1 Drug-dependent parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+S4.1.2 Clinical studies . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+S4.2 Risperidone PBPK Base Model Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . 28
+S4.2.1 Plasma Concentration-Time Profiles . . . . . . . . . . . . . . . . . . . . . . . . 28
+S4.2.2 Goodness-of-Fit Plots . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+S4.2.3 Sensitivity Analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+S4.3 Risperidone DGI Model Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+S4.3.1 Plasma Concentration-Time Profiles . . . . . . . . . . . . . . . . . . . . . . . . 32
+S4.3.2 Goodness-of-Fit Plots . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+S4.3.3 DGI Ratios . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+S5 Abbreviations 37
+2
+
+--- Page 3 ---
+3 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+S1 Methods (Addendum)
+S1.1 Virtual Individuals
+The PBPK model was built based on data from healthy individuals, using the reported sex, ethnicity
+and mean values for age, weight and height from each study protocol. If no demographic information
+was provided, the following default values were substituted: male, European, 30 years of age, 73 kg
+body weight and 176 cm body height (characteristics from the PK-Sim® population database [34,
+48, 50]. CYP2D6 was implemented in accordance with literature, using the PK-Sim® expression
+database to define their relative expression in the different organs of the body [37]. Details on the
+implemen
+tation of CYP2D6 are summarized in Section S1.3.
+S1.2 Virtual Populations
+For population simulations, virtual populations of 1000 individuals were created based on the pop-
+ulation characteristics stated in the respective publication. If no information was provided in the
+publication, populations based on European male individuals aged 20–50 years were assumed. Met-
+ricsweregenerated(dependingonethnicity)fromoneofthefollowingdatabases; American: NHANES
+[34] database, Asian: Tanaka model [48], European: ICRP database [50]. In the generated virtual
+p
+opulations, system-dependent parameters such as weight, height, organ volumes, blood flow rates,
+tissue compositions, etc. were varied by the implemented algorithm in PK-Sim® within the limits
+of the databases listed above [34, 48, 50]. Since study populations were grouped by their AS or phe-
+not
+ype, no variability in CYP2D6 reference concentrations was assumed for population simulations.
+Reference concentrations of implemented proteins as well as the relative expression are provided in
+Section S1.3.
+3
+
+--- Page 4 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 4 of 42
+S1.3 System-Dependent Parameters
+Table S1.3.1: System-dependent parameters
+Reference concentration Localization Half-life
+Mean† GSD* Relative expressiona Liver [h] Intestine [h]
+Enzymes
+CYP2C19 0.76 [41] 1.79 [37] RT-PCR [37] Intracellular 26 [37] 23 [37]
+CYP2D6 0.40 [41] 0 b RT-PCR [37] Intracellular 51 [37] 23 [37]
+CYP3A4 4.32 [41] 1.18 [37] RT-PCR [37] Intracellular 36 [42] 23 [13]
+Transporters
+P-gp 1.41[15] 1.60 [38] RT-PCR [35] Apical (Efflux) 36 [37] 23 [37]
+†: µmol protein/l in the tissue of highest expression,*: Geometric standard deviation of the
+reference concentration, a: In the different organs (PK-Sim expression database profile),
+b: Variability for Cytochrome P450 2D6 (CYP2D6) was set to 0, as study populations were
+stratified by CYP2D6 activity,
+S1.4 PBPK Model Sensitivity Analysis
+Sensitivity of the final models to single parameter changes  (local sensitivity analysis)  was calculated 
+as relative change of the AUC0–24 h. Sensitivity analysis was carried out using a relative perturbation 
+of 1000% (variation range 10.0, maximum number of 9 steps). Parameters were included into the 
+analysis if they have been optimized, if they are associated with optimized parameters or if they might 
+have a strong impact due to calculation methods used in the model. Sensitivity to a parameter was 
+calculated as the ratio of the relative change of the simulated area under the plasma concentration-
+time curve (AUC) from the time of the drug administration extrapolated to infinity (AUC0–inf) to 
+the relative variation of the parameter according to Eq. S1:
+S = ∆AU C0−−inf
+∆p × p
+AU C0−−inf
+(S1)
+where S = sensitivity of theAU C0−24 h to the examined model parameter,∆AU C0−−inf = change
+of the AUC0–inf, AU C0−24 h = simulated AUC0–infwith the original parameter value,∆p = change
+of the examined parameter value,p = original parameter value.
+A sensitivity of +0.5 signifies that a 100% increase of the examined parameter value causes a 50%
+increase of the simulated AUC0–24 h.
+4
+
+--- Page 5 ---
+5 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+S2 Paroxetine
+S2.1 Paroxetine PBPK Base Model Building
+S2.1.1 Paroxetine Drug-Dependent Parameters
+T able S2.1.1: Drug-dependent parameters for the final paroxetine PBPK model
+Parameter Unit Value Source Literature Reference
+MW g/mol 329.37 Literature 329.37 [57]
+pKa (base) - 9.90 Literature 9.90 [1]
+Solubility (pH 4.5) mg/mL 7.31 Literature 7.31 [20]
+logP - 3.95 Literature 3.95 [1]
+fu % 5.00 Literature 5.00 [19]
+CYP3A4 KM µmol/L 4.70 Literature 4.70 † [17]
+CYP3A4 kcat 1/min 1.01 Optimized 5.32 [17]
+CYP2D6 KM µmol/L 0.03 Literature 0.03 † [17]
+CYP2D6 kcat EM 1/min 1.37 Optimized 9.70 [17]
+CYP2D6 kcat PM 1/min 0.00 Assumed - [17]
+Unspecific CLhep 1/min 1.37 Optimized - [17]
+CYP2D6 Ki µmol/L 0.17 Optimized 0.32 [52]
+CYP2D6 kinact 1/min 0.17 Literature 0.17 [52]
+CYP3A4 Ki µmol/L 4.48 Literature 4.48 † [5]
+CYP3A4 kinact 1/min 0.01 Literature 0.01 [5]
+GFR fraction - 1.00 Assumed - -
+CR Weibull shape - 7.17 Optimized - -
+CR Weibull time min 276.35 Optimized - [9, 21]
+Partition coefficients - Diverse Calculated R&R [40]
+Cellular permeabilities cm/min 0.28 Calculated PK-Sim [18]
+Specific intestinal perm. cm/min 3.93E-05 Calculated 4.89E-04 [18]
+-: not given, †: in vitro values corrected for binding in the assay fumic calculated according to [2].
+5
+
+--- Page 6 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 6 of 42
+S2.1.2 Paroxetine Clinical Studies
+T able S2.1.2: Paroxetine study table
+Route Dose n Females Age Weight CYP2D6 Dataset References
+[mg] [%] [years] [kg] activity
+PBPK base model building and evaluation
+iv (inf, sd) 28 1 0 28 75 - training Lund 1982 [25]
+iv (inf, sd) 28 1 0 24 66 - training Lund 1982 [25]
+iv (inf, sd) 28 1 0 26 88 - training Lund 1982 [25]
+iv (inf, sd) 23 1 0 29 72 - training Lund 1982 [25]
+po (tab, qd) 20 22 23 38 (20-49) - g-EM training Belle 2002 [3]
+po (-, qd) 20 25 64 26 64 - test Calvo 2004 [8]
+po (po, sd) 45 1 0 28 75 - training Lund 1982 [25]
+po (po, sd) 45 1 0 24 66 - training Lund 1982 [25]
+po (po, sd) 45 1 0 26 88 - training Lund 1982 [25]
+po (po, sd) 45 1 0 29 72 - training Lund 1982 [25]
+po (tab, sd) 20 28 0 28 (18-42) 72 (57-87) - training Massaroti 2005 [29]
+po (-, sd) 70 5 0 31 (22-44) - - test McClelland 1984 [30]
+po (-, qd) 20 14 14 34 (19-55) 75 - test Schoedel 2012 [44]
+po (tab, qd) 20 7 0 23 65 p-EM test Segura 2005 [45]
+po (tab, qd) 20 26 69 44 (18-64) 69 (51-89) g-EM test van der Lee 2007 [51]
+po (-, sd) 20 12 25 25 (20-35) 58 (46-75) AS = 1.25* test Yasui-Furukori 2006 [54]
+po (-, sd) 20 13 23 24 (21-35) 57 (45-67) - test Yasui-Furukori 2007 [53]
+DGI model building and evaluation
+po (CR, sd) 25 4 25 26 (19–45) 64 AS = 0.5* test Chen 2015 [9]
+po (CR, sd) 25 11 45 26 (19–45) 61 AS = 1.0* test Chen 2015 [9]
+po (CR, sd) 25 5 60 22 (19–45) 58 AS = 1.5* test Chen 2015 [9]
+po (CR, sd) 25 4 25 28 (19–45) 61 AS = 2* test Chen 2015 [9]
+po (tab, sd) 40 3 100 25 (22–26) 62 (50–70) AS = 0* test Mürdter 2016 [12, 16, 31]
+po (tab, sd) 40 4 100 24 (21–20) 59 (56–64) AS = 0.5* test Mürdter 2016 [12, 16, 31]
+po (tab, sd) 40 1 100 25 68 AS = 0.75* test Mürdter 2016 [12, 16, 31]
+po (tab, sd) 40 2 100 26 (23–28) 67 (64–74) AS = 1* test Mürdter 2016 [12, 16, 31]
+po (tab, sd) 40 3 100 32 (26–43) 57 (48–64) AS = 2* training Mürdter 2016 [12, 16, 31]
+po (tab, sd) 40 3 100 26 (22–28) 62 (54–73) AS = 3* test Mürdter 2016 [12, 16, 31]
+po (tab, qd) 30 8 0 27 (23–39) 82 (68–95) p-PM training Sindrup 1992 [46]
+po (tab, qd) 30 9 0 24 (20–30) 73 (65–81) p-EM training Sindrup 1992 [46]
+po (tab, sd) 40 1 100 21 58 AS = 0* test Yoon 2000 [55]
+po (tab, sd) 40 3 0 22 68 AS = 0.5* test Yoon 2000 [55]
+po (tab, sd) 40 6 0 22 67 AS = 1.25* test Yoon 2000 [55]
+po (tab, sd) 40 6 17 23 59 AS = 2* training Yoon 2000 [55]
+-: not given, *: full genotype provided in publication.
+6
+
+--- Page 7 ---
+7 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+S2.2 Paroxetine PBPK Base Model Evaluation
+S2.2.1 Plasma Concentration-Time Profiles
+0 20 40 60
+Time [hours]
+101
+102
+Plasma concentration [ng/mL]
+(a) Paroxetine 28 mg, iv
+Lund  1982, n = 1, EM
+paroxetine
+0 20 40 60
+Time [hours]
+101
+102
+Plasma concentration [ng/mL]
+(b) Paroxetine 28 mg, iv
+Lund  1982, n = 1, EM
+paroxetine
+0 20 40 60
+Time [hours]
+101
+Plasma concentration [ng/mL]
+(c) Paroxetine 28 mg, iv
+Lund  1982, n = 1, EM
+paroxetine
+ GMFE(AUClast): 1.19
+ GMFE(Cmax): 1.63
+MRD: 1.92
+ GMFE(AUClast): 1.2
+ GMFE(Cmax): 1.57
+MRD: 1.48
+ GMFE(AUClast): 1.67
+ GMFE(Cmax): 1.98
+MRD: 1.71
+0 20 40 60
+Time [hours]
+101
+Plasma concentration [ng/mL]
+(d) Paroxetine 23 mg, iv
+Lund  1982, n = 1, EM
+paroxetine
+0 100 200 300
+Time [hours]
+0
+10
+20
+30
+40
+50
+60
+Plasma concentration [ng/mL]
+(e) Paroxetine 20 mg, po
+Belle  2002, n = 22, EM
+paroxetine
+0 100 200 300 400 500
+Time [hours]
+0
+10
+20
+30
+40
+50
+60
+Plasma concentration [ng/mL]
+(f) Paroxetine 20 mg, po
+Calvo  2004, n = 25, EM
+paroxetine
+ GMFE(AUClast): 1.09
+ GMFE(Cmax): 1.03
+MRD: 1.28
+ GMFE(AUClast): 1.32
+ GMFE(Cmax): 1.02
+MRD: 1.31
+ GMFE(AUClast): 1.38
+ GMFE(Cmax): 1.03
+MRD: 1.37
+0 20 40 60
+Time [hours]
+0
+5
+10
+15
+20
+Plasma concentration [ng/mL]
+(g) Paroxetine 45 mg, po
+Lund  1982, n = 1, EM
+paroxetine
+0 20 40 60
+Time [hours]
+0
+10
+20
+30
+40
+Plasma concentration [ng/mL]
+(h) Paroxetine 45 mg, po
+Lund  1982, n = 1, EM
+paroxetine
+0 20 40 60
+Time [hours]
+0
+5
+10
+15
+20
+Plasma concentration [ng/mL]
+(i) Paroxetine 45 mg, po
+Lund  1982, n = 1, EM
+paroxetine
+ GMFE(AUClast): 1.44
+ GMFE(Cmax): 1.19
+MRD: 1.57
+ GMFE(AUClast): 1.25
+ GMFE(Cmax): 2.18
+MRD: 1.62
+ GMFE(AUClast): 1.37
+ GMFE(Cmax): 1.06
+MRD: 1.52
+Figure S2.2.1: Paroxetine plasma concentration-time profiles. Population predictions (n=1000) are
+shown as lines with ribbons (arithmetic mean± SD). Individual predictions (n=1) are shown as lines.
+Symbols represent the corresponding observed data± SD if provided.
+7
+
+--- Page 8 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 8 of 42
+0 20 40 60
+Time [hours]
+0
+5
+10
+15
+20
+25
+30
+Plasma concentration [ng/mL]
+(a) Paroxetine 45 mg, po
+Lund  1982, n = 1, EM
+paroxetine
+0 30 60 90 120 150
+Time [hours]
+0
+2
+4
+6
+8
+Plasma concentration [ng/mL]
+(b) Paroxetine 20 mg, po
+Massaroti  2005, n = 28, EM
+paroxetine
+0 20 40 60 80
+Time [hours]
+0
+10
+20
+30
+40
+Plasma concentration [ng/mL]
+(c) Paroxetine 70 mg, po
+McClelland  1984, n = 5, EM
+paroxetine
+ GMFE(AUClast): 1.23
+ GMFE(Cmax): 1.6
+MRD: 1.41
+ GMFE(AUClast): 1.16
+ GMFE(Cmax): 1.02
+MRD: 1.51
+ GMFE(AUClast): 2.12
+ GMFE(Cmax): 1.14
+MRD: 2.26
+0 100 200 300
+Time [hours]
+0
+10
+20
+30
+40
+50
+60
+Plasma concentration [ng/mL]
+(d) Paroxetine 20 mg, po
+Schoedel  2012, n = 14, EM
+paroxetine
+0 10 20 30 40 50
+Time [hours]
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+15.0
+Plasma concentration [ng/mL]
+(e) Paroxetine 20 mg, po
+Segura  2005, n = 7, EM
+paroxetine
+0 60 120 180 240 300
+Time [hours]
+0
+20
+40
+60
+Plasma concentration [ng/mL]
+(f) Paroxetine 20 mg, po
+van der Lee  2007, n = 26, EM
+paroxetine
+ GMFE(AUClast): 1.21
+ GMFE(Cmax): 1.02
+MRD: 1.24
+ GMFE(AUClast): 1.36
+ GMFE(Cmax): 1.28
+MRD: 1.6
+ GMFE(AUClast): 1.42
+ GMFE(Cmax): 1.23
+MRD: 1.58
+0 20 40 60
+Time [hours]
+0
+2
+4
+6
+8
+10
+Plasma concentration [ng/mL]
+(g) Paroxetine 20 mg, po
+Yasui-Furukori  2006, n = 12, AS=1.25
+paroxetine
+0 20 40 60
+Time [hours]
+0
+2
+4
+6
+8
+10
+Plasma concentration [ng/mL]
+(h) Paroxetine 20 mg, po
+Yasui-Furukori  2007, n = 13, EM
+paroxetine
+ GMFE(AUClast): 1.18
+ GMFE(Cmax): 1.14
+MRD: 2.27
+ GMFE(AUClast): 1.14
+ GMFE(Cmax): 1.16
+MRD: 1.73
+Figure S2.2.2: Paroxetine plasma concentration-time profiles. Population predictions (n=1000) are
+shown as lines with ribbons (arithmetic mean± SD). Individual predictions (n=1) are shown as lines.
+Symbols represent the corresponding observed data± SD if provided.
+8
+
+--- Page 9 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 9 of 42
+S2.2.2 Goodness-of-Fit Plots
+102 103 104
+Observed AUClast [ng h/mL]
+102
+103
+104
+Predicted AUClast [ng h/mL]
+(a) GOF plot - AUClast
+ paroxetine
+Lund 1982, 28 mg, EM
+Lund 1982, 28 mg, EM
+Lund 1982, 28 mg, EM
+Lund 1982, 23 mg, EM
+McClelland 1984, 70 mg, EM
+Lund 1982, 45 mg, EM
+Lund 1982, 45 mg, EM
+Lund 1982, 45 mg, EM
+Lund 1982, 45 mg, EM
+Belle 2002, 20 mg, EM
+Calvo 2004, 20 mg, EM
+Massaroti 2005, 20 mg, EM
+Schoedel 2012, 20 mg, EM
+Segura 2005, 20 mg, EM
+van der Lee 2007, 20 mg, EM
+Yasui-Furukori 2006, 20 mg, AS=1.25
+Yasui-Furukori 2007, 20 mg, EM
+101 102
+Observed Cmax [ng/mL]
+101
+102
+Predicted Cmax [ng/mL]
+(b) GOF plot - Cmax
+paroxetine
+Lund 1982, 28 mg, EM
+Lund 1982, 28 mg, EM
+Lund 1982, 28 mg, EM
+Lund 1982, 23 mg, EM
+McClelland 1984, 70 mg, EM
+Lund 1982, 45 mg, EM
+Lund 1982, 45 mg, EM
+Lund 1982, 45 mg, EM
+Lund 1982, 45 mg, EM
+Belle 2002, 20 mg, EM
+Calvo 2004, 20 mg, EM
+Massaroti 2005, 20 mg, EM
+Schoedel 2012, 20 mg, EM
+Segura 2005, 20 mg, EM
+van der Lee 2007, 20 mg, EM
+Yasui-Furukori 2006, 20 mg, AS=1.25
+Yasui-Furukori 2007, 20 mg, EM
+10 1
+ 100 101 102
+Observed plasma concentrations [ng/mL]
+10 1
+100
+101
+102
+Predicted plasma concentrations [ng/mL]
+(c) GOF plot - plasma concentrations
+ paroxetine
+Lund 1982, 28 mg, EM
+Lund 1982, 28 mg, EM
+Lund 1982, 28 mg, EM
+Lund 1982, 23 mg, EM
+McClelland 1984, 70 mg, EM
+Lund 1982, 45 mg, EM
+Lund 1982, 45 mg, EM
+Lund 1982, 45 mg, EM
+Lund 1982, 45 mg, EM
+Belle 2002, 20 mg, EM
+Calvo 2004, 20 mg, EM
+Massaroti 2005, 20 mg, EM
+Schoedel 2012, 20 mg, EM
+Segura 2005, 20 mg, EM
+van der Lee 2007, 20 mg, EM
+Yasui-Furukori 2006, 20 mg, AS=1.25
+Yasui-Furukori 2007, 20 mg, EM
+Figure S2.2.3: Goodness of fit plots. Predicted versus observed (a) AUClast, (b) Cmax and (c) plasma
+concentration values for all studies. The solid black line marks the line of identity, the dashed grey
+lines mark the 0.8- to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range. Colored
+symbols represent the study population given in the legend.
+9
+
+--- Page 10 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 10 of 42
+S2.2.3 Sensitivity Analysis
+0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.5
+Sensitivity, ranked by absolute value
+Lipophilicity (paroxetine)
+fu (paroxetine)
+CYP2D6 kinact (paroxetine)
+CYP2D6 kcat (paroxetine)
+Unspecific hepatic clearance (paroxetine)
+CYP3A4 KM (paroxetine)
+CYP2D6 Ki (paroxetine)
+pKa (paroxetine, basic)
+CYP3A4 kcat (paroxetine)
+Intestinal permeability (paroxetine)
+GFR fraction (paroxetine)
+CYP3A4 Ki (paroxetine)
+CYP3A4 kinact (paroxetine)
+Solubility at reference pH (paroxetine)
+3.49
+3.34
+0.39
+0.38
+0.32
+0.29
+0.27
+0.23
+0.15
+0.15
+0.01
+0.01
+0.00
+0.00
+(a) Sensitivity analysis: paroxetine
+Figure S2.2.4: Sensitivity analysis of the paroxetine model. Sensitivity of the model to single
+parameters, determined as change of the simulated AUC from time of the administration extrapolated
+to infinity of a single oral administration of 20 mg paroxetine hydrochloride.
+10
+
+--- Page 11 ---
+11 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+S2.3 Paroxetine DGI Model Evaluation
+S2.3.1 Plasma Concentration-Time Profiles
+0 30 60 90 120
+Time [hours]
+0
+5
+10
+15
+20
+Plasma concentration [ng/mL]
+(a) Paroxetine 25 mg, po
+Chen  2015, n = 4, AS=0.5
+paroxetine
+0 30 60 90 120
+Time [hours]
+0
+5
+10
+15
+20
+Plasma concentration [ng/mL]
+(b) Paroxetine 25 mg, po
+Chen  2015, n = 11, AS=1.0
+paroxetine
+0 30 60 90 120
+Time [hours]
+0
+5
+10
+15
+20
+Plasma concentration [ng/mL]
+(c) Paroxetine 25 mg, po
+Chen  2015, n = 5, AS=1.5
+paroxetine
+ GMFE(AUClast): 2.03
+ GMFE(Cmax): 1.31
+MRD: 2.4
+ GMFE(AUClast): 2.62
+ GMFE(Cmax): 1.76
+MRD: 2.78
+ GMFE(AUClast): 3.02
+ GMFE(Cmax): 3.64
+MRD: 4.59
+0 30 60 90 120
+Time [hours]
+0
+5
+10
+15
+20
+Plasma concentration [ng/mL]
+(d) Paroxetine 25 mg, po
+Chen  2015, n = 4, AS=2.0
+paroxetine
+ GMFE(AUClast): 2.8
+ GMFE(Cmax): 2.64
+MRD: 2.8
+Figure S2.3.5: Paroxetine plasma concentration-time profiles [9]. Population predictions (n=1000)
+are shown as lines with ribbons (arithmetic mean ± SD). Symbols represent the corresponding
+observed data ± SD if provided.
+11
+
+--- Page 12 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 12 of 42
+0 60 120 180 240
+Time [hours]
+0
+20
+40
+60
+80
+100
+Plasma concentration [ng/mL]
+(a) Paroxetine 40 mg, po
+Mürdter  2016, n = 3, AS=0.0
+paroxetine
+0 60 120 180 240
+Time [hours]
+0
+20
+40
+60
+80
+100
+Plasma concentration [ng/mL]
+(b) Paroxetine 40 mg, po
+Mürdter  2016, n = 4, AS=0.5
+paroxetine
+0 60 120 180 240
+Time [hours]
+0
+20
+40
+60
+80
+100
+Plasma concentration [ng/mL]
+(c) Paroxetine 40 mg, po
+Mürdter  2016, n = 1, AS=0.75
+paroxetine
+  GMFE(AUClast): 1.18
+  GMFE(Cmax): 1.01
+MRD: 1.26
+  GMFE(AUClast): 1.24
+  GMFE(Cmax): 1.04
+MRD: 1.3
+  GMFE(AUClast): 1.26
+  GMFE(Cmax): 1.12
+MRD: 1.3
+0 60 120 180 240
+Time [hours]
+0
+20
+40
+60
+80
+100
+Plasma concentration [ng/mL]
+(d) Paroxetine 40 mg, po
+Mürdter  2016, n = 2, AS=1.0
+paroxetine
+0 60 120 180 240
+Time [hours]
+0
+20
+40
+60
+80
+100
+Plasma concentration [ng/mL]
+(e) Paroxetine 40 mg, po
+Mürdter  2016, n = 3, AS=2.0
+paroxetine
+0 60 120 180 240
+Time [hours]
+0
+20
+40
+60
+80
+100
+Plasma concentration [ng/mL]
+(f) Paroxetine 40 mg, po
+Mürdter  2016, n = 3, AS=3.0
+paroxetine
+  GMFE(AUClast): 1.65
+  GMFE(Cmax): 1.34
+MRD: 1.82
+  GMFE(AUClast): 1.55
+  GMFE(Cmax): 1.09
+MRD: 1.79
+  GMFE(AUClast): 1.37
+  GMFE(Cmax): 1.21
+MRD: 1.57
+Figure S2.3.6: Paroxetine plasma concentration-time profiles [12]. Population predictions (n=1000)
+are shown as lines with ribbons (arithmetic mean± SD). Individual predictions (n=1) are shown as
+lines. Symbols represent the corresponding observed data± SD if provided.
+0 200 400
+Time [hours]
+0
+20
+40
+60
+80
+100
+Plasma concentration [ng/mL]
+(a) Paroxetine 30 mg, po
+Sindrup  1992, n = 8, PM
+paroxetine
+0 200 400
+Time [hours]
+0
+20
+40
+60
+80
+100
+Plasma concentration [ng/mL]
+(b) Paroxetine 30 mg, po
+Sindrup  1992, n = 9, EM
+paroxetine
+  GMFE(AUClast): 1.06
+  GMFE(Cmax): 1.12
+MRD: 1.22
+  GMFE(AUClast): 1.17
+  GMFE(Cmax): 1.04
+MRD: 1.66
+Figure S2.3.7: Paroxetine plasma concentration-time profiles [46]. Population predictions (n=1000)
+are shown as lines with ribbons (arithmetic mean ± SD). Symbols represent the corresponding
+observed data ± SD if provided.
+12
+
+--- Page 13 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 13 of 42
+0 60 120 180 240 300
+Time [hours]
+0
+10
+20
+30
+40
+Plasma concentration [ng/mL]
+(a) Paroxetine 40 mg, po
+Yoon  2000, n = 1, AS=0.0
+paroxetine
+0 60 120 180 240
+Time [hours]
+0
+10
+20
+30
+40
+Plasma concentration [ng/mL]
+(b) Paroxetine 40 mg, po
+Yoon  2000, n = 3, AS=0.5
+paroxetine
+0 30 60 90 120 150
+Time [hours]
+0
+10
+20
+30
+40
+Plasma concentration [ng/mL]
+(c) Paroxetine 40 mg, po
+Yoon  2000, n = 6, AS=1.25
+paroxetine
+ GMFE(AUClast): 1.59
+ GMFE(Cmax): 1.3
+MRD: 1.78
+ GMFE(AUClast): 1.77
+ GMFE(Cmax): 1.92
+MRD: 1.86
+ GMFE(AUClast): 1.24
+ GMFE(Cmax): 1.43
+MRD: 1.74
+0 30 60 90 120 150
+Time [hours]
+0
+10
+20
+30
+40
+Plasma concentration [ng/mL]
+(d) Paroxetine 40 mg, po
+Yoon  2000, n = 6, AS=2.0
+paroxetine
+ GMFE(AUClast): 1.74
+ GMFE(Cmax): 1.34
+MRD: 1.76
+Figure S2.3.8: Paroxetine plasma concentration-time profiles [55]. Population predictions (n=1000)
+are shown as lines with ribbons (arithmetic mean± SD). Individual predictions (n=1) are shown as
+lines. Symbols represent the corresponding observed data± SD if provided.
+13
+
+--- Page 14 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 14 of 42
+S2.3.2 Goodness-of-Fit Plots
+101 102 103 104
+Observed AUClast [ng h/mL]
+101
+102
+103
+104
+Predicted AUClast [ng h/mL]
+(a) GOF plot - AUClast
+ paroxetine
+Mürdter 2016, 40 mg, AS=3.0
+Mürdter 2016, 40 mg, AS=2.0
+Mürdter 2016, 40 mg, AS=1.0
+Mürdter 2016, 40 mg, AS=0.75
+Mürdter 2016, 40 mg, AS=0.5
+Mürdter 2016, 40 mg, AS=0.0
+Yoon 2000, 40 mg, AS=2.0
+Yoon 2000, 40 mg, AS=1.25
+Yoon 2000, 40 mg, AS=0.5
+Yoon 2000, 40 mg, AS=0.0
+Sindrup 1992, 30 mg, EM
+Sindrup 1992, 30 mg, PM
+Chen 2015, 25 mg, AS=2.0
+Chen 2015, 25 mg, AS=1.5
+Chen 2015, 25 mg, AS=1.0
+Chen 2015, 25 mg, AS=0.5
+100 101 102
+Observed Cmax [ng/mL]
+100
+101
+102
+Predicted Cmax [ng/mL]
+(b) GOF plot - Cmax
+paroxetine
+Mürdter 2016, 40 mg, AS=3.0
+Mürdter 2016, 40 mg, AS=2.0
+Mürdter 2016, 40 mg, AS=1.0
+Mürdter 2016, 40 mg, AS=0.75
+Mürdter 2016, 40 mg, AS=0.5
+Mürdter 2016, 40 mg, AS=0.0
+Yoon 2000, 40 mg, AS=2.0
+Yoon 2000, 40 mg, AS=1.25
+Yoon 2000, 40 mg, AS=0.5
+Yoon 2000, 40 mg, AS=0.0
+Sindrup 1992, 30 mg, EM
+Sindrup 1992, 30 mg, PM
+Chen 2015, 25 mg, AS=2.0
+Chen 2015, 25 mg, AS=1.5
+Chen 2015, 25 mg, AS=1.0
+Chen 2015, 25 mg, AS=0.5
+10 2
+ 10 1
+ 100 101 102
+Observed plasma concentrations [ng/mL]
+10 2
+10 1
+100
+101
+102
+Predicted plasma concentrations [ng/mL]
+(c) GOF plot - plasma concentrations
+ paroxetine
+Mürdter 2016, 40 mg, AS=3.0
+Mürdter 2016, 40 mg, AS=2.0
+Mürdter 2016, 40 mg, AS=1.0
+Mürdter 2016, 40 mg, AS=0.75
+Mürdter 2016, 40 mg, AS=0.5
+Mürdter 2016, 40 mg, AS=0.0
+Yoon 2000, 40 mg, AS=2.0
+Yoon 2000, 40 mg, AS=1.25
+Yoon 2000, 40 mg, AS=0.5
+Yoon 2000, 40 mg, AS=0.0
+Sindrup 1992, 30 mg, EM
+Sindrup 1992, 30 mg, PM
+Chen 2015, 25 mg, AS=2.0
+Chen 2015, 25 mg, AS=1.5
+Chen 2015, 25 mg, AS=1.0
+Chen 2015, 25 mg, AS=0.5
+Figure S2.3.9: Goodness of fit plots. Predicted versus observed (a) AUClast, (b) Cmax and (c)
+plasma concentration values for all DGI studies. The solid black line marks the line of identity, the
+dashed grey lines mark the 0.8- to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range.
+Colored symbols represent the study population given in the legend.
+14
+
+--- Page 15 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 15 of 42
+S2.3.3 DGI Ratios
+10 1
+ 100 101
+Observed DGI AUClast ratio
+10 1
+100
+101
+Predicted DGI AUClast ratio
+(a) DGI AUClast ratios
+10 1
+ 100 101
+Observed DGI Cmax ratio
+10 1
+100
+101
+Predicted DGI Cmax ratio
+(b) DGI Cmax ratios
+Chen 2015 - AS = 1.5 vs AS = 2.0, Paroxetine
+Chen 2015 - AS = 1.0 vs AS = 2.0, Paroxetine
+Chen 2015 - AS = 0.5 vs AS = 2.0, Paroxetine
+Ganchev 2014 - AS = 3.0 vs AS = 2.0, Paroxetine
+Ganchev 2014 - AS = 1.0 vs AS = 2.0, Paroxetine
+Ganchev 2014 - AS = 0.75 vs AS = 2.0, Paroxetine
+Ganchev 2014 - AS = 0.5 vs AS = 2.0, Paroxetine
+Ganchev 2014 - AS = 0.0 vs AS = 2.0, Paroxetine
+Sindrup 1992 - PM vs EM, Paroxetine
+Yoon 2000 - AS = 1.25 vs AS = 2.0, Paroxetine
+Yoon 2000 - AS = 0.5 vs AS = 2.0, Paroxetine
+Yoon 2000 - AS = 0.0 vs AS = 2.0, Paroxetine
+ AUClast ratios within Guest et al.  criteria: 10/12
+ GMFE(AUClast ratios): 1.37
+       C max ratios within Guest et al.  criteria: 9/12
+ GMFE(Cmax ratios): 1.33
+Figure S2.3.10: DGI ratio plot. Predicted versus observed (a) DGI AUClast and (b) Cmax ratios for
+all DGI studies. The solid straight black line marks the line of identity, the solid curved black line
+shows the prediction success limits proposed byGuest et al.[14], the dashed grey lines mark the 0.8-
+to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range. Colored symbols represent
+the study population given in the legend.
+15
+
+--- Page 16 ---
+16 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+S3 Atomoxetine
+S3.1 Atomoxetine PBPK Base Model Building
+S3.1.1 Drug-dependent Parameters
+T able S3.1.1: Drug-dependent parameters for the final atomoxetine PBPK model
+Parameter Unit Value Source Literature Reference
+MW g/mol 255.35 Literature 255.35 [57]
+pKa (base) - 9.80 Literature 9.80 [47]
+Solubility (pH 7.4) mg/mL 10.29 Literature 10.29 [47]
+logP - 3.49 Optimized 3.81 [47]
+fu % 1.30 Literature 1.30 [56]
+CYP2C19 KM µmol/L 83.00 Literature 83.00 [39]
+CYP2C19 kcat 1/min 165.23 Optimized 5.11 [39]
+CYP2D6 KM µmol/L 2.30 Literature 2.30 [39]
+CYP2D6 kcat EM 1/min 37.44 Optimized 11.50 [39]
+CYP2D6 kcat PM 1/min 0.00 Assumed - [39]
+GFR fraction - 1.00 Assumed - -
+EHC continuous fraction - 1.00 Assumed - -
+Partition coefficients - Diverse Calculated Be [4]
+Cellular permeabilities - 0.32 Calculated PK-Sim [18]
+Specific intestinal perm. cm/min 5.23E-5 Optimized 7.23E-04 [18]
+-: not given, perm.: permeability.
+16
+
+--- Page 17 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 17 of 42
+S3.1.2 Clinical studies
+Table S3.1.2: Atomoxetine study table
+Route Dose n Females Age Weight CYP2D6 Dataset References
+[mg] [%] [years] [kg] activity
+PBPK base model building and evaluation
+po (tab, qd) 20 22 23 38 (20-49) - g-EM test Belle 2002 [3]
+po (cap, sd) 40 16 33 (20-29) (53-72) AS = 1* test Cui 2007 [10]
+po (cap, qd) 80 16 33 (20-29) (53-72) AS = 1* test Cui 2007 [10]
+po (sol, sd) 50 42 0 23 (20-37) 62 (52-76) g-EM training Nakano 2016 [33]
+po (cap, sd) 50 42 0 23 (20-37) 62 (52-76) g-EM training Nakano 2016 [33]
+DGI model building and evaluation
+po (cap, sd) 40 18 0 23 68 AS = 0.5* test Byeon 2015 [7]
+po (cap, sd) 40 22 0 23 65 AS = 1.25* test Byeon 2015 [7]
+po (cap, sd) 40 22 0 23 67 AS = 2* training Byeon 2015 [7]
+po (cap, sd) 20 8 0 (19-25) (52-72) AS = 0.5* test Kim 2018 [23]
+po (cap, sd) 20 11 0 (19-25) (49-73) AS = 2* training Kim 2018 [23]
+po (cap, qd) 20 3 0 35 (19-49) - g-PM training Sauer 2003 [43]
+po (cap, qd) 20 4 0 45 (38-54) - g-EM training Sauer 2003 [43]
+po (cap, sd) 40 12 0 (18-55) - g-PM test Todor 2016 [49]
+po (cap, sd) 40 18 0 (18-55) - g-EM test Todor 2016 [49]
+-: not given, *: full genotype provided in publication.
+17
+
+--- Page 18 ---
+18 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+S3.2 Atomoxetine PBPK Base Model Evaluation
+S3.2.1 Plasma Concentration-Time Profiles
+0 60 120 180
+Time [hours]
+0
+50
+100
+150
+200
+250
+Plasma concentration [ng/mL]
+(a) Atomoxetine 20 mg, po
+Belle  2002, n = 22, EM
+atomoxetine
+0 10 20 30
+Time [hours]
+0
+100
+200
+300
+400
+500
+600
+Plasma concentration [ng/mL]
+(b) Atomoxetine 40 mg, po
+Cui  2007, n = 16, AS=1.0
+atomoxetine
+0 60 120 180
+Time [hours]
+0
+200
+400
+600
+800
+1000
+1200
+Plasma concentration [ng/mL]
+(c) Atomoxetine 80 mg, po
+Cui  2007, n = 16, AS=1.0
+atomoxetine
+ GMFE(AUClast): 2.26
+ GMFE(Cmax): 1.27
+MRD: 3.58
+ GMFE(AUClast): 1.17
+ GMFE(Cmax): 1.18
+MRD: 1.48
+ GMFE(AUClast): 1.1
+ GMFE(Cmax): 1.1
+MRD: 1.23
+0 6 12 18 24
+Time [hours]
+0
+100
+200
+300
+400
+500
+600
+Plasma concentration [ng/mL]
+(d) Atomoxetine 50 mg, po
+Nakano  2016, n = 42, EM
+atomoxetine
+0 6 12 18 24
+Time [hours]
+0
+100
+200
+300
+400
+500
+600
+Plasma concentration [ng/mL]
+(e) Atomoxetine 50 mg, po
+Nakano  2016, n = 42, EM
+atomoxetine
+ GMFE(AUClast): 1.15
+ GMFE(Cmax): 1.29
+MRD: 1.35
+ GMFE(AUClast): 1.15
+ GMFE(Cmax): 1.02
+MRD: 1.42
+Figure S3.2.1: Atomoxetine plasma concentration-time profiles. Population predictions (n=1000)
+are shown as lines with ribbons (arithmetic mean± standard deviation (SD)). Symbols represent the
+corresponding observed data± SD if provided.
+18
+
+--- Page 19 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 19 of 42
+S3.2.2 Goodness-of-Fit Plots
+103 104
+Observed AUClast [ng h/mL]
+103
+104
+Predicted AUClast [ng h/mL]
+(a) GOF plot - AUClast
+atomoxetine
+Cui 2007, 80 mg, AS=1.0
+Nakano 2016, 50 mg, EM
+Nakano 2016, 50 mg, EM
+Cui 2007, 40 mg, AS=1.0
+Belle 2002, 20 mg, EM
+102 103
+Observed Cmax [ng/mL]
+102
+103
+Predicted Cmax [ng/mL]
+(b) GOF plot - Cmax
+atomoxetine
+Cui 2007, 80 mg, AS=1.0
+Nakano 2016, 50 mg, EM
+Nakano 2016, 50 mg, EM
+Cui 2007, 40 mg, AS=1.0
+Belle 2002, 20 mg, EM
+100 101 102 103
+Observed plasma concentrations [ng/mL]
+100
+101
+102
+103
+Predicted plasma concentrations [ng/mL]
+(c) GOF plot - plasma concentrations
+ atomoxetine
+Cui 2007, 80 mg, AS=1.0
+Nakano 2016, 50 mg, EM
+Nakano 2016, 50 mg, EM
+Cui 2007, 40 mg, AS=1.0
+Belle 2002, 20 mg, EM
+Figure S3.2.2: Goodness of fit plots. Predicted versus observed (a) AUClast, (b) Cmax and (c) plasma
+concentration values for all studies. The solid black line marks the line of identity, the dashed grey
+lines mark the 0.8- to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range. Colored
+symbols represent the study population given in the legend.
+19
+
+--- Page 20 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 20 of 42
+S3.2.3 Sensitivity Analysis
+0.0 0.5 1.0 1.5 2.0 2.5 3.0
+Sensitivity, ranked by absolute value
+fu (atomoxetine)
+CYP2D6 kcat (atomoxetine)
+Lipophilicity (atomoxetine)
+CYP2D6 KM (atomoxetine)
+CYP2C19 KM (atomoxetine)
+Intestinal permeability (atomoxetine)
+CYP2C19 kcat (atomoxetine)
+pKa (atomoxetine, basic)
+GFR fraction (atomoxetine)
+Dissolution time (80%, atomoxetine)
+Solubility at reference pH (atomoxetine)
+3.05
+1.38
+1.34
+0.70
+0.36
+0.22
+0.20
+0.02
+0.01
+0.00
+0.00
+(a) Sensitivity analysis: atomoxetine
+Figure S3.2.3: Sensitivity analysis of the atomoxetine model. Sensitivity of the model to single
+parameters, determined as change of the simulated AUC from time of the drug administration ex-
+trapolated to infinity of a single oral administration of 20 mg atomoxetine.
+S3.3 Atomoxetine DGI Model Evaluation
+S3.3.1 Plasma Concentration-Time Profiles
+0 10 20 30
+Time [hours]
+0
+100
+200
+300
+400
+500
+600
+Plasma concentration [ng/mL]
+(a) Atomoxetine 40 mg, po
+Byeon  2015, n = 18, AS=0.5
+atomoxetine
+0 10 20 30
+Time [hours]
+0
+100
+200
+300
+400
+500
+600
+Plasma concentration [ng/mL]
+(b) Atomoxetine 40 mg, po
+Byeon  2015, n = 22, AS=1.25
+atomoxetine
+0 10 20 30
+Time [hours]
+0
+100
+200
+300
+400
+500
+600
+Plasma concentration [ng/mL]
+(c) Atomoxetine 40 mg, po
+Byeon  2015, n = 22, AS=2.0
+atomoxetine
+ GMFE(AUClast): 1.03
+ GMFE(Cmax): 1.24
+MRD: 1.44
+ GMFE(AUClast): 1.04
+ GMFE(Cmax): 1.07
+MRD: 1.22
+ GMFE(AUClast): 1.31
+ GMFE(Cmax): 1.25
+MRD: 1.32
+Figure S3.3.4: Atomoxetine plasma concentration-time profiles. Population predictions (n=1000)
+are shown as lines with ribbons (arithmetic mean ± SD). Symbols represent the corresponding
+observed data ± SD if provided.
+20
+
+--- Page 21 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 21 of 42
+0 10 20 30
+Time [hours]
+0
+100
+200
+300
+400
+Plasma concentration [ng/mL]
+(a) Atomoxetine 20 mg, po
+Kim  2018, n = 8, AS=0.5
+atomoxetine
+0 6 12 18 24
+Time [hours]
+0
+100
+200
+300
+400
+Plasma concentration [ng/mL]
+(b) Atomoxetine 20 mg, po
+Kim  2018, n = 11, AS=2.0
+atomoxetine
+  GMFE(AUClast): 1.6
+  GMFE(Cmax): 1.12
+MRD: 1.84
+  GMFE(AUClast): 1.18
+  GMFE(Cmax): 1.1
+MRD: 1.32
+Figure S3.3.5: Atomoxetine plasma concentration-time profiles. Population predictions (n=1000)
+are shown as lines with ribbons (arithmetic mean ± SD). Symbols represent the corresponding
+observed data ± SD if provided.
+0 100 200 300 400
+Time [hours]
+0
+200
+400
+600
+800
+1000
+Plasma concentration [ng/mL]
+(a) Atomoxetine 20 mg, po
+Sauer  2003, n = 3, PM
+atomoxetine
+0 100 200 300 400
+Time [hours]
+0
+200
+400
+600
+800
+1000
+Plasma concentration [ng/mL]
+(b) Atomoxetine 20 mg, po
+Sauer  2003, n = 4, EM
+atomoxetine
+  GMFE(AUClast): 1.01
+  GMFE(Cmax): 1.34
+MRD: 2.03
+  GMFE(AUClast): 1.12
+  GMFE(Cmax): 1.26
+MRD: 1.21
+Figure S3.3.6: Atomoxetine plasma concentration-time profiles. Population predictions (n=1000)
+are shown as lines with ribbons (arithmetic mean ± SD). Symbols represent the corresponding
+observed data ± SD if provided.
+21
+
+--- Page 22 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 22 of 42
+0 20 40 60
+Time [hours]
+0
+100
+200
+300
+400
+Plasma concentration [ng/mL]
+(a) Atomoxetine 25 mg, po
+T odor  2016, n = 2, PM
+atomoxetine
+0 20 40 60
+Time [hours]
+0
+100
+200
+300
+400
+Plasma concentration [ng/mL]
+(b) Atomoxetine 25 mg, po
+T odor  2016, n = 18, EM
+atomoxetine
+  GMFE(AUClast): 1.0
+  GMFE(Cmax): 1.18
+MRD: 1.63
+  GMFE(AUClast): 1.0
+  GMFE(Cmax): 1.14
+MRD: 1.14
+Figure S3.3.7: Atomoxetine plasma concentration-time profiles. Population predictions (n=1000)
+are shown as lines with ribbons (arithmetic mean ± SD). Symbols represent the corresponding
+observed data ± SD if provided.
+22
+
+--- Page 23 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 23 of 42
+S3.3.2 Goodness-of-Fit Plots
+102 103 104 105
+Observed AUClast [ng h/mL]
+102
+103
+104
+105
+Predicted AUClast [ng h/mL]
+(a) GOF plot - AUClast
+atomoxetine
+Byeon 2015, 40 mg, AS=2.0
+Byeon 2015, 40 mg, AS=1.25
+Byeon 2015, 40 mg, AS=0.5
+T odor 2016, 25 mg, EM
+T odor 2016, 25 mg, PM
+Kim 2018, 20 mg, AS=2.0
+Kim 2018, 20 mg, AS=0.5
+Sauer 2003, 20 mg, EM
+Sauer 2003, 20 mg, PM
+102 103
+Observed Cmax [ng/mL]
+102
+103
+Predicted Cmax [ng/mL]
+(b) GOF plot - Cmax
+atomoxetine
+Byeon 2015, 40 mg, AS=2.0
+Byeon 2015, 40 mg, AS=1.25
+Byeon 2015, 40 mg, AS=0.5
+T odor 2016, 25 mg, EM
+T odor 2016, 25 mg, PM
+Kim 2018, 20 mg, AS=2.0
+Kim 2018, 20 mg, AS=0.5
+Sauer 2003, 20 mg, EM
+Sauer 2003, 20 mg, PM
+100 101 102 103
+Observed plasma concentrations [ng/mL]
+100
+101
+102
+103
+Predicted plasma concentrations [ng/mL]
+(c) GOF plot - plasma concentrations
+ atomoxetine
+Byeon 2015, 40 mg, AS=2.0
+Byeon 2015, 40 mg, AS=1.25
+Byeon 2015, 40 mg, AS=0.5
+T odor 2016, 25 mg, EM
+T odor 2016, 25 mg, PM
+Kim 2018, 20 mg, AS=2.0
+Kim 2018, 20 mg, AS=0.5
+Sauer 2003, 20 mg, EM
+Sauer 2003, 20 mg, PM
+Figure S3.3.8: Goodness of fit plots. Predicted versus observed (a) AUClast, (b) Cmax and (c)
+plasma concentration values for all DGI studies. The solid black line marks the line of identity, the
+dashed grey lines mark the 0.8- to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range.
+Colored symbols represent the study population given in the legend.
+23
+
+--- Page 24 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 24 of 42
+S3.3.3 DGI ratios
+10 1
+ 100 101
+Observed DGI AUClast ratio
+10 1
+100
+101
+Predicted DGI AUClast ratio
+(a) DGI AUClast ratios
+10 1
+ 100 101
+Observed DGI Cmax ratio
+10 1
+100
+101
+Predicted DGI Cmax ratio
+(b) DGI Cmax ratios
+Byeon 2015 - AS = 1.25 vs AS = 2.0, Atomoxetine
+Byeon 2015 - AS = 0.5 vs AS = 2.0, Atomoxetine
+Kim 2018 - AS = 0.5 vs AS = 2.0, Atomoxetine
+Sauer 2002 - PM vs EM, Atomoxetine
+Todor 2016 - PM vs EM, Atomoxetine
+ AUClast ratios within Guest et al.  criteria: 5/5
+ GMFE(AUClast ratios): 1.25
+   C max ratios within Guest et al.  criteria: 5/5
+ GMFE(Cmax ratios): 1.28
+Figure S3.3.9: DGI ratio plot. Predicted versus observed DGI (a) AUClast and (b) Cmax ratios for
+all DGI studies. The solid straight black line marks the line of identity, the solid curved black line
+shows the prediction success limits proposed byGuest et al.[14], the dashed grey lines mark the 0.8-
+to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range. Colored symbols represent
+the study population given in the legend.
+24
+
+--- Page 25 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 25 of 42
+S4 Risperidone
+For the risperidone PBPK model, a published model by Kneller et al. [24] was used. Here, most
+mo
+delparameterswereusedunchangedfromtheinitialmodel. However, astheintestinalpermeability
+for risperidone as well as system-dependent parameters were not reported in the article, and the model
+could not be reproduced entirely from the reported values, minor refinements were made.
+S4.1 Risperidone PBPK Base Model Building
+S4.1.1 Drug-dependent parameters
+T able S4.1.1: Drug-dependent parameters for the final risperidone PBPK model
+Parameter Unit Value Source Literature Reference
+Risperidone
+MW g/mol 410.48 Literature 410.48 [24]
+pKa (base) - 8.76 Literature 8.76 [24]
+pKa (acid) - 3.11 Literature 3.11 [24]
+Solubility (pH 7.3) mg/mL 0.17 Literature 0.17 [24]
+logP - 2.40 Literature 2.40 [24]
+fu % 17.50 Literature 17.50 [24]
+CYP3A4 KM → 9-HR µmol/L 61.00 Literature 61.00 [24]
+CYP3A4 kcat → 9-HR 1/min 0.70 Literature 0.70 [24]
+CYP3A4 KM → sink µmol/L 61.00 Literature 61.00 [24]
+CYP3A4 kcat → sink 1/min 0.15 Literature 0.15 [24]
+CYP2D6 KM → 9-HR µmol/L 1.10 Literature 1.10 [24]
+CYP2D6 kcatEM → 9-HR 1/min 1.07 Optimized 2.30 [24]
+CYP2D6 kcatPM → 9-HR 1/min 0.00 Literature 0.00 [24]
+CYP2D6 KM → sink µmol/L 1.10 Literature 1.10 [24]
+CYP2D6 kcatEM → sink 1/min 0.67 Optimized 1.40 [24]
+CYP2D6 kcatPM → sink 1/min 0.00 Literature 0.00 [24]
+P-gp KM µmol/L 26.30 Literature 26.30 [24]
+P-gp kcat 1/min 12.72 Optimized 0.20 [24]
+GFR fraction - 1.00 Assumed - -
+Partition coefficients - Diverse Calculated R&R [40]
+Cell permeabilities cm/min 1.95E-03 Calculated PK-Sim [18]
+Specific intestinal perm. cm/min 8.04E-06 Optimized - [18]
+9-Hydroxyrisperidone
+MW g/mol 426.48 Literature 426.48 [24]
+pKa (base) - 8.76 Literature 8.76 [24]
+pKa (acid) - 3.11 Literature 3.11 [24]
+Solubility (pH 6.5) mg/mL 0.17 Literature 0.17 [24]
+-: not available, 9-HR: 9-hydroxyrisperidone, perm.: permeabilities.
+25
+
+--- Page 26 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 26 of 42
+T able S4.1.1: Drug-dependent parameters for the final risperidone PBPK model
+Parameter Unit Value Source Literature Reference
+logP - 2.10 Literature 2.10 [24]
+fu % 29.00 Literature 29.00 [24]
+Unspecific CLhep 1/min 0.08 Optimized 0.04 [24]
+P-gp KM µmol/L 26.30 Literature 26.30 [24]
+P-gp kcat 1/min 5.70E-03 Optimized 9.64E-03 [24]
+GFR fraction - 1.00 Assumed - -
+Partition coefficients - Diverse Calculated R&R [40]
+Cell permeabilities cm/min 7.69E-04 Calculated PK-Sim [18]
+Specific intestinal perm. cm/min 3.53E-06 Calculated 3.53E-06 [18]
+-: not available, 9-HR: 9-hydroxyrisperidone, perm.: permeabilities.
+26
+
+--- Page 27 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 27 of 42
+S4.1.2 Clinical studies
+T able S4.1.2: Risperidone study table
+Route Dose n Females Age Weight CYP2D6 Metabolite Dataset References
+[mg] [%] [years] [kg] activity measured
+PBPK base model building and evaluation
+po (tab sd) 2 36 33 32 79 - no training Darwish 2015 [11]
+po (tab, sd) 1 10 0 (23-38) (65-80) AS = 1.25* yes test Kim 2008 [22]
+po (tab, sd) 1 11 21 28 (22-42) - - no training Markowitz 2002 [28]
+po (tab, sd) 2 10 0 33 (23-44) 64 (55-76) - yes training Mahatthanatrakul 2012 [27]
+po (tab, sd) 4 10 0 31 (55-76) - no test Mahatthanatrakul 2007 [26]
+po (tab, sd) 1 12 0 24 (20-28) 65 (53-86) AS = 1* yes test Nakagami 2005 [32]
+DGI model building and evaluation
+po (tab, qd) 2 8 27 43 (18-63) - g-EM no training Bondolfi 2001 [6]
+po (tab, qd) 2 3 27 43 (18-63) - g-PM no training Bondolfi 2001 [6]
+po (tab, sd) 1 6 33 24 (19-27) 67 (51-86) AS = 0* yes test Novalbos 2010 [36]
+po (tab, sd) 1 26 58 23 (19-27) 65 (43-106) AS = 1* yes test Novalbos 2010 [36]
+po (tab, sd) 1 33 55 23 (19-27) 66 (46-89) AS = 2* yes training Novalbos 2010 [36]
+po (tab, sd) 1 6 17 23 (19-34) 73 (56-81) AS = 3* yes test Novalbos 2010 [36]
+-: not given, *: full genotype provided in publication.
+27
+
+--- Page 28 ---
+28 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+S4.2 Risperidone PBPK Base Model Evaluation
+S4.2.1 Plasma Concentration-Time Profiles
+0 6 12 18 24
+Time [hours]
+0
+5
+10
+15
+20
+Plasma concentration [ng/mL]
+(a) Risperidone 2 mg, po
+Darwish  2015, n = 36, EM
+risperidone
+0 20 40 60
+Time [hours]
+0
+2
+4
+6
+8
+10
+Plasma concentration [ng/mL]
+(b) Risperidone 1 mg, po
+Kim  2008, n = 10, AS=1.25
+risperidone
+9-hydroxyrisperidone
+0 20 40 60
+Time [hours]
+0
+10
+20
+30
+40
+Plasma concentration [ng/mL]
+(c) Risperidone 4 mg, po
+Mahatthanatrakul  2007, n = 10, EM
+risperidone
+ GMFE(AUClast): 1.08
+ GMFE(Cmax): 1.29
+MRD: 1.35
+ GMFE(AUClast): 1.42
+ GMFE(Cmax): 1.43
+MRD: 1.89
+ GMFE(AUClast): 1.31
+ GMFE(Cmax): 1.01
+MRD: 1.49
+0 20 40 60 80 100
+Time [hours]
+0
+5
+10
+15
+20
+Plasma concentration [ng/mL]
+(d) Risperidone 2 mg, po
+Mahatthanatrakul  2012, n = 10, EM
+risperidone
+9-hydroxyrisperidone
+0 6 12 18 24 30
+Time [hours]
+0
+2
+4
+6
+8
+Plasma concentration [ng/mL]
+(e) Risperidone 1 mg, po
+Markowitz  2002, n = 11, EM
+risperidone
+0 20 40 60
+Time [hours]
+0
+2
+4
+6
+8
+10
+Plasma concentration [ng/mL]
+(f) Risperidone 1 mg, po
+Nakagami  2005, n = 12, AS=1.0
+risperidone
+9-hydroxyrisperidone
+ GMFE(AUClast): 1.58
+ GMFE(Cmax): 1.55
+MRD: 1.85
+ GMFE(AUClast): 1.09
+ GMFE(Cmax): 1.19
+MRD: 1.39
+ GMFE(AUClast): 1.22
+ GMFE(Cmax): 1.36
+MRD: 1.51
+Figure S4.2.1: Risperidone and 9-hydroxyrisperidone plasma concentration-time profiles. Popu-
+lation predictions (n=1000) are shown as lines with ribbons (arithmetic mean ± SD) Individual
+predictions (n=1) are shown as lines. Symbols represent the corresponding observed data± SD if
+provided.
+28
+
+--- Page 29 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 29 of 42
+S4.2.2 Goodness-of-Fit Plots
+101 102 103
+Observed AUClast [ng h/mL]
+101
+102
+103
+Predicted AUClast [ng h/mL]
+(a) GOF plot - AUClast
+ risperidone
+Mahatthanatrakul 2007, 4 mg, EM
+Darwish 2015, 2 mg, EM
+Mahatthanatrakul 2012, 2 mg, EM
+Kim 2008, 1 mg, AS=1.25
+Markowitz 2002, 1 mg, EM
+Nakagami 2005, 1 mg, AS=1.0
+100 101 102
+Observed Cmax [ng/mL]
+100
+101
+102
+Predicted Cmax [ng/mL]
+(b) GOF plot - Cmax
+risperidone
+Mahatthanatrakul 2007, 4 mg, EM
+Darwish 2015, 2 mg, EM
+Mahatthanatrakul 2012, 2 mg, EM
+Kim 2008, 1 mg, AS=1.25
+Markowitz 2002, 1 mg, EM
+Nakagami 2005, 1 mg, AS=1.0
+10 1
+ 100 101 102
+Observed plasma concentrations [ng/mL]
+10 1
+100
+101
+102
+Predicted plasma concentrations [ng/mL]
+(c) GOF plot - plasma concentrations
+ risperidone
+Mahatthanatrakul 2007, 4 mg, EM
+Darwish 2015, 2 mg, EM
+Mahatthanatrakul 2012, 2 mg, EM
+Kim 2008, 1 mg, AS=1.25
+Markowitz 2002, 1 mg, EM
+Nakagami 2005, 1 mg, AS=1.0
+Figure S4.2.2: Goodness of fit plots. Predicted versus observed (a) AUClast, (b) Cmax and (c) plasma
+concentration values for all studies. The solid black line marks the line of identity, the dashed grey
+lines mark the 0.8- to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range. Colored
+symbols represent the study population given in the legend.
+29
+
+--- Page 30 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 30 of 42
+102 103
+Observed AUClast [ng h/mL]
+102
+103
+Predicted AUClast [ng h/mL]
+(a) GOF plot - AUClast
+9-hydroxyrisperidone
+Mahatthanatrakul 2012, 2 mg, EM
+Kim 2008, 1 mg, AS=1.25
+Nakagami 2005, 1 mg, AS=1.0
+100 101
+Observed Cmax [ng/mL]
+100
+101
+Predicted Cmax [ng/mL]
+(b) GOF plot - Cmax
+9-hydroxyrisperidone
+Mahatthanatrakul 2012, 2 mg, EM
+Kim 2008, 1 mg, AS=1.25
+Nakagami 2005, 1 mg, AS=1.0
+10 1
+ 100 101
+Observed plasma concentrations [ng/mL]
+10 1
+100
+101
+Predicted plasma concentrations [ng/mL]
+(c) GOF plot - plasma concentrations
+9-hydroxyrisperidone
+Mahatthanatrakul 2012, 2 mg, EM
+Kim 2008, 1 mg, AS=1.25
+Nakagami 2005, 1 mg, AS=1.0
+Figure S4.2.3: Goodness of fit plots. Predicted versus observed (a) AUClast, (b) Cmax and (c) plasma
+concentration values for all studies. The solid black line marks the line of identity, the dashed grey
+lines mark the 0.8- to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range. Colored
+symbols represent the study population given in the legend.
+30
+
+--- Page 31 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 31 of 42
+S4.2.3 Sensitivity Analysis
+0 1 2 3 4
+Sensitivity, ranked by absolute value
+fu (risperidone)
+Lipophilicity (risperidone)
+Intestinal permeability (risperidone)
+CYP2D6 kcat (9-hydroxylation, risperidone)
+CYP2D6 KM (9-hydroxylation, risperidone)
+P-gp KM (risperidone)
+CYP2D6 KM (sink, risperidone)
+CYP2D6 kcat (sink, risperidone)
+P-gp kcat (risperidone)
+CYP3A4 KM (sink, risperidone)
+GFR fraction (risperidone)
+Solubility at reference pH (risperidone)
+CYP3A4 kcat (9-hydroxylation, risperidone)
+CYP3A4 KM (9-hydroxylation, risperidone)
+pKa (risperidone, basic)
+CYP3A4 kcat (sink, risperidone)
+pKa (risperidone, acidic)
+4.54
+1.17
+0.53
+0.49
+0.48
+0.39
+0.38
+0.27
+0.16
+0.14
+0.06
+0.05
+0.05
+0.04
+0.03
+0.01
+0.00
+(a) Sensitivity analysis: risperidone
+0 1 2 3 4 5
+Sensitivity, ranked by absolute value
+fu (9-hydroxyrisperidone)
+Unspecific hepatic clearance (9-hydroxyrisperidone)
+Intestinal permeability (risperidone)
+CYP2D6 kcat (9-hydroxylation, risperidone)
+CYP2D6 KM (9-hydroxylation, risperidone)
+CYP2D6 KM (sink, risperidone)
+P-gp KM (risperidone)
+GFR fraction (9-hydroxyrisperidone)
+CYP2D6 kcat (sink, risperidone)
+P-gp kcat (risperidone)
+CYP3A4 KM (sink, risperidone)
+Lipophilicity (9-hydroxyrisperidone)
+Solubility at reference pH (risperidone)
+GFR fraction (risperidone)
+CYP3A4 kcat (9-hydroxylation, risperidone)
+CYP3A4 KM (9-hydroxylation, risperidone)
+pKa (risperidone, basic)
+Lipophilicity (risperidone)
+CYP3A4 kcat (sink, risperidone)
+pKa (9-hydroxyrisperidone, acidic)
+pKa (9-hydroxyrisperidone, basic)
+fu (risperidone)
+pKa (risperidone, acidic)
+P-gp KM (9-hydroxyrisperidone)
+Intestinal permeability (9-hydroxyrisperidone)
+P-gp kcat (9-hydroxyrisperidone)
+Solubility at reference pH (9-hydroxyrisperidone)
+5.35
+0.72
+0.50
+0.41
+0.40
+0.37
+0.37
+0.33
+0.27
+0.15
+0.11
+0.08
+0.05
+0.04
+0.04
+0.04
+0.03
+0.03
+0.01
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+(b) Sensitivity analysis: 9-hydroxyrisperidone
+Figure S4.2.4: Sensitivity analysis of the risperidone (a) and 9-hydroxyrisperidone (b) model. Sen-
+sitivity of the model to single parameters, determined as change of the simulated AUC from time of
+the drug adminstration extrapolated to infinity of a single oral administration of 2 mg risperidone.
+31
+
+--- Page 32 ---
+32 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+S4.3 Risperidone DGI Model Evaluation
+S4.3.1 Plasma Concentration-Time Profiles
+0 30 60 90 120 150
+Time [hours]
+0
+10
+20
+30
+40
+50
+60
+70
+Plasma concentration [ng/mL]
+(a) Risperidone 2 mg, po
+Bondolfi  2001, n = 2, PM
+risperidone
+0 30 60 90 120 150
+Time [hours]
+0
+10
+20
+30
+40
+50
+60
+70
+Plasma concentration [ng/mL]
+(b) Risperidone 2 mg, po
+Bondolfi  2001, n = 8, EM
+risperidone
+  GMFE(AUClast): 1.08
+  GMFE(Cmax): 1.09
+MRD: 1.13
+  GMFE(AUClast): 1.03
+  GMFE(Cmax): 1.07
+MRD: 1.21
+Figure S4.3.5: Risperidone plasma concentration-time profiles [9]. Population predictions (n=1000)
+areshownaslineswithribbons(arithmeticmean ±SD)Symbolsrepresentthecorrespondingobserved
+data ± SD if provided.
+32
+
+--- Page 33 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 33 of 42
+0 20 40 60
+Time [hours]
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+15.0
+17.5
+Plasma concentration [ng/mL]
+(a) Risperidone 1 mg, po
+Novalbos  2010, n = 6, AS=0.0
+risperidone
+9-hydroxyrisperidone
+0 20 40 60
+Time [hours]
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+15.0
+17.5
+Plasma concentration [ng/mL]
+(b) Risperidone 1 mg, po
+Novalbos  2010, n = 26, AS=1.0
+risperidone
+9-hydroxyrisperidone
+0 20 40 60
+Time [hours]
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+15.0
+17.5
+Plasma concentration [ng/mL]
+(c) Risperidone 1 mg, po
+Novalbos  2010, n = 33, AS=2.0
+risperidone
+9-hydroxyrisperidone
+  GMFE(AUClast): 1.29
+  GMFE(Cmax): 1.1
+MRD: 1.41
+  GMFE(AUClast): 1.12
+  GMFE(Cmax): 1.13
+MRD: 1.24
+  GMFE(AUClast): 1.04
+  GMFE(Cmax): 1.08
+MRD: 1.2
+0 20 40 60
+Time [hours]
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+15.0
+17.5
+Plasma concentration [ng/mL]
+(d) Risperidone 1 mg, po
+Novalbos  2010, n = 6, AS=3.0
+risperidone
+9-hydroxyrisperidone
+  GMFE(AUClast): 1.03
+  GMFE(Cmax): 1.06
+MRD: 1.34
+Figure S4.3.6: Risperidoneplasmaconcentration-timeprofiles[12]. Populationpredictions(n=1000)
+are shown as lines with ribbons (arithmetic mean± SD) Individual predictions (n=1) are shown as
+lines. Symbols represent the corresponding observed data± SD if provided.
+33
+
+--- Page 34 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 34 of 42
+S4.3.2 Goodness-of-Fit Plots
+101 102 103
+Observed AUClast [ng h/mL]
+101
+102
+103
+Predicted AUClast [ng h/mL]
+(a) GOF plot - AUClast
+ risperidone
+Bondolfi 2001, 2 mg, EM
+Bondolfi 2001, 2 mg, PM
+Novalbos 2010, 1 mg, AS=2.0
+Novalbos 2010, 1 mg, AS=1.0
+Novalbos 2010, 1 mg, AS=0.0
+Novalbos 2010, 1 mg, AS=3.0
+100 101 102
+Observed Cmax [ng/mL]
+100
+101
+102
+Predicted Cmax [ng/mL]
+(b) GOF plot - Cmax
+risperidone
+Bondolfi 2001, 2 mg, EM
+Bondolfi 2001, 2 mg, PM
+Novalbos 2010, 1 mg, AS=2.0
+Novalbos 2010, 1 mg, AS=1.0
+Novalbos 2010, 1 mg, AS=0.0
+Novalbos 2010, 1 mg, AS=3.0
+10 1
+ 100 101 102
+Observed plasma concentrations [ng/mL]
+10 1
+100
+101
+102
+Predicted plasma concentrations [ng/mL]
+(c) GOF plot - plasma concentrations
+ risperidone
+Bondolfi 2001, 2 mg, EM
+Bondolfi 2001, 2 mg, PM
+Novalbos 2010, 1 mg, AS=2.0
+Novalbos 2010, 1 mg, AS=1.0
+Novalbos 2010, 1 mg, AS=0.0
+Novalbos 2010, 1 mg, AS=3.0
+Figure S4.3.7: Goodness of fit plots. Predicted versus observed (a) AUClast, (b) Cmax and (c)
+plasma concentration values for all DGI studies. The solid black line marks the line of identity, the
+dashed grey lines mark the 0.8- to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range.
+Colored symbols represent the study population given in the legend.
+34
+
+--- Page 35 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 35 of 42
+101 102
+Observed AUClast [ng h/mL]
+101
+102
+Predicted AUClast [ng h/mL]
+(a) GOF plot - AUClast
+9-hydroxyrisperidone
+Novalbos 2010, 1 mg, AS=2.0
+Novalbos 2010, 1 mg, AS=1.0
+Novalbos 2010, 1 mg, AS=0.0
+Novalbos 2010, 1 mg, AS=3.0
+100 101
+Observed Cmax [ng/mL]
+100
+101
+Predicted Cmax [ng/mL]
+(b) GOF plot - Cmax
+9-hydroxyrisperidone
+Novalbos 2010, 1 mg, AS=2.0
+Novalbos 2010, 1 mg, AS=1.0
+Novalbos 2010, 1 mg, AS=0.0
+Novalbos 2010, 1 mg, AS=3.0
+10 2
+ 10 1
+ 100 101
+Observed plasma concentrations [ng/mL]
+10 2
+10 1
+100
+101
+Predicted plasma concentrations [ng/mL]
+(c) GOF plot - plasma concentrations
+9-hydroxyrisperidone
+Novalbos 2010, 1 mg, AS=2.0
+Novalbos 2010, 1 mg, AS=1.0
+Novalbos 2010, 1 mg, AS=0.0
+Novalbos 2010, 1 mg, AS=3.0
+Figure S4.3.8: Goodness of fit plots. Predicted versus observed (a) AUClast, (b) Cmax and (c)
+plasma concentration values for all DGI studies. The solid black line marks the line of identity, the
+dashed grey lines mark the 0.8- to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range.
+Colored symbols represent the study population given in the legend.
+35
+
+--- Page 36 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 36 of 42
+S4.3.3 DGI Ratios
+10 1
+ 100 101
+Observed DGI AUClast ratio
+10 1
+100
+101
+Predicted DGI AUClast ratio
+(a) DGI AUClast ratios
+10 1
+ 100 101
+Observed DGI Cmax ratio
+10 1
+100
+101
+Predicted DGI Cmax ratio
+(b) DGI Cmax ratios
+Bondolfi 2001 - PM vs EM, Risperidone
+Novalbos 2010 - AS = 3.0 vs AS = 2.0, Risperidone
+Novalbos 2010 - AS = 3.0 vs AS = 2.0, 9-Hydroxyrisperidone
+Novalbos 2010 - AS = 1.0 vs AS = 2.0, Risperidone
+Novalbos 2010 - AS = 1.0 vs AS = 2.0, 9-Hydroxyrisperidone
+Novalbos 2010 - AS = 0.0 vs AS = 2.0, Risperidone
+Novalbos 2010 - AS = 0.0 vs AS = 2.0, 9-Hydroxyrisperidone
+  AUClast ratios within Guest et al.  criteria: 7/7
+  GMFE(AUClast ratios): 1.11
+   C max ratios within Guest et al.  criteria: 7/7
+  GMFE(Cmax ratios): 1.16
+Figure S4.3.9: DGI ratio plot. Predicted versus observed (a) AUClast and (b) Cmax DGI ratios for
+all DGI studies. The solid straight black line marks the line of identity, the solid curved black line
+shows the prediction success limits proposed byGuest et al.[14], the dashed grey lines mark the 0.8-
+to 1.25-fold range, the solid grey lines indicate the 0.5- to 2-fold range. Colored symbols represent
+the study population given in the legend.
+36
+
+--- Page 37 ---
+37 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+S5 Abbreviations
+AS CYP2D6 activity score
+AUC Area under the plasma concentration-time curve
+AUClast AUC from the time of the first concentration measurement to the last time point of
+concentration measurement
+Be Berezhkovskiy calculation method [4]
+cap Capsule
+CLhep Hepatic clearance
+Cmax Peak plasma concentration
+CR Controlled release
+CYP2C19 Cytochrome P450 2C19
+CYP2D6 Cytochrome P450 2D6
+CYP3A4 Cytochrome P450 3A4
+DGI Drug-gene interaction
+EHC Enterohepatic circulation
+EM Extensive metabolizer
+fumic Free fraction of compound in microsomal incubation
+fu Fraction unbound
+g- Genotyped
+GFR Glomerular filtration rate
+ICRP International Commission on Radiological Protection
+inf Infusion
+iv Intravenous
+kcat Catalytic rate constant
+Ki Dissociation constant of the inhibitor-enzyme complex
+kinact Maximum inactivation rate constant
+KM Michaelis-Menten constant
+logP Partition coefficient
+MW Molecular weight
+NHANES Third National Health and Nutrition Examination Survey
+p- Phenotyped
+P-gp P-glycoprotein
+PBPK Physiologically based pharmacokinetic
+pKa Acid dissociation constant
+perm. Permeability
+PM Poor metabolizer
+po Oral
+37
+
+--- Page 38 ---
+Pharmaceutics 2022, 1734. https://doi.org/10.3390/pharmaceutics14081734 38 of 42
+qd Once daily
+R&R Rodgers and Rowland calculation method [40]
+R T-PCR Reverse transcription polymerase chain reaction
+sd Single dose
+SD Standard deviation
+sol Oral solution
+tab Tablet
+38
+
+--- Page 39 ---
+39 of 42Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734
+Bibliography
+1. Agrawal, N. Determination of Paroxetine in Pharmaceutical Preparations Using HPLC with
+Electrochemical Detection.The Open Analytical Chemistry Journal7, 1–5 (2013).
+2. Austin, R. P., Barton, P., Cockroft, S. L., Wenlock, M. C. & Riley, R. J. The influence of nonspe-
+cific microsomal binding on apparent intrinsic clearance, and its prediction from physicochemical
+properties. Drug Metabolism and Disposition30, 1497–1503 (2002).
+3. Belle, D. J. et al. Effect of potent CYP2D6 inhibition by paroxetine on atomoxetine pharma-
+cokinetics. Journal of clinical pharmacology42, 1219–27.
+4. Berezhkovskiy, L. M. Volume of distribution at steady state for a linear pharmacokinetic system
+with peripheral elimination.Journal of Pharmaceutical Sciences93, 1628–1640 (2004).
+5. Bertelsen, K. M., Venkatakrishnan, K., Von Moltke, L. L., Obach, R. S. & Greenblatt, D. J.
+Apparent mechanism-based inhibition of human CYP2D6 in vitro by paroxetine: Comparison
+with fluoxetine and quinidine.Drug Metabolism and Disposition31, 289–293.
+6. Bondolfi, G. et al.The effect of fluoxetine on the pharmacokinetics and safety of risperidone in
+psychotic patients.Pharmacopsychiatry 35, 50–56 (2002).
+7. Byeon, J. Y. et al.Effects of the CYP2* allele on the pharmacokinetics of atomoxetine and its
+metabolites. Archives of Pharmacal Research38, 2083–2091 (2015).
+8. Calvo, G. et al.Lack of pharmacologic interaction between paroxetine and alprazolam at steady
+state in healthy volunteers.Journal of clinical psychopharmacology24, 268–76 (June 2004).
+9. Chen, R., Wang, H., Shi, J., Shen, K. & Hu, P. Cytochrome P450 2D6 genotype affects the
+pharmacokinetics of controlled-release paroxetine in healthy Chinese subjects: Comparison of
+traditional phenotype and activity score systems.European Journal of Clinical Pharmacology
+71, 835–841.
+10. Cui, Y. M. et al. Atomoxetine pharmacokinetics in healthy Chinese subjects and effect of the
+CYP2D6*10 allele.British Journal of Clinical Pharmacology64, 445–449 (2007).
+11. Darwish, M., Bond, M., Yang, R., Hellriegel, E. T. & Robertson, P. Evaluation of Potential Phar-
+macokinetic Drug-Drug Interaction Between Armodafinil and Risperidone in Healthy Adults.
+Clinical Drug Investigation35, 725–733 (2015).
+12. Ganchev, B. Charakterisierung der metabolischen Bioaktivierung des Clomifens unter besonderer
+Berücksichtigung genetischer PolymorphismenPhD thesis (Tübingen, 2014), 149.
+13. Greenblatt, D. J. et al. Time course of recovery of cytochrome P450 3A function after single
+doses of grapefruit juice.Clinical Pharmacology and Therapeutics74, 121–29 (2003).
+14. Guest, E. J., Aarons, L., Houston, J. B., Rostami-Hodjegan, A. & Galetin, A. Critique of the
+two-fold measure of prediction success for ratios: application for the assessment of drug-drug
+interactions. Drug metabolism and disposition: the biological fate of chemicals39, 170–3 (Feb.
+2011).
+15. Hanke, N. et al. PBPK models for CYP3A4 and P-gp DDI prediction: a modeling network of
+rifampicin, itraconazole, clarithromycin, midazolam, alfentanil and digoxin.CPT: pharmacomet-
+rics & systems pharmacology,Supplementary document (Aug. 2018).
+16. Influence of Pharmacogenetic Factors, Paroxetine and Clarithromycin on Pharmacokinetics of
+Clomiphene - EudraCT 2009-014531-20.
+39
+
+--- Page 40 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 40 of 42
+17. Jornil, J., Jensen, K. G., Larsen, F. & Linnet, K. Identification of cytochrome P450 isoforms in-
+volved in the metabolism of paroxetine and estimation of their importance for human paroxetine
+metabolism using a population-based simulator.Drug Metabolism and Disposition38, 376–385.
+18. Kawai, R. et al.Physiologically based pharmacokinetic study on a cyclosporin derivative, SDZ
+IMM 125.Journal of pharmacokinetics and biopharmaceutics22, 327–65 (Oct. 1994).
+19. Kaye, C. M. et al.A review of the metabolism and pharmacokinetics of paroxetine in man.Acta
+Psychiatrica Scandinavica 80, 60–75 (1989).
+20. Khatavkar, U. N., Jayaram Kumar, K. & Shimpi, S. L. Novel approaches for development of
+oral controlled release compositions of galantamine hydrobromide and paroxetine hydrochloride
+hemihydrate: A review.International Journal of Applied Pharmaceutics8, 1–6 (2016).
+21. Khatavkar,U.N.,Shimpi,S.L.,JayaramKumar,K.&Deo,K.D.Developmentandcomparative
+evaluation of in vitro, in vivo properties of novel controlled release compositions of paroxetine
+hydrochloride hemihydrate as against Geomatrix™ platform technology.Drug Development and
+Industrial Pharmacy 39, 1175–1186.
+22. Kim, K. A. et al.Effect of rifampin, an inducer of CYP3A and P-glycoprotein, on the pharma-
+cokinetics of risperidone.Journal of Clinical Pharmacology48, 66–72 (2008).
+23. Kim, S. H. et al. Physiologically based pharmacokinetic modelling of atomoxetine with regard
+to CYP2D6 genotypes.Scientific Reports 8, 1–9 (2018).
+24. Kneller, L. A., Abad-Santos, F. & Hempel, G. Physiologically Based Pharmacokinetic Mod-
+elling to Describe the Pharmacokinetics of Risperidone and 9-Hydroxyrisperidone According to
+Cytochrome P450 2D6 Phenotypes.Clinical Pharmacokinetics 59, 51–65 (Jan. 2020).
+25. Lund, J. et al. Paroxetine: Pharmacokinetics and Cardiovascular Effects after Oral and Intra-
+venous Single Doses in Man.Acta Pharmacologica et Toxicologica51, 351–357.
+26. Mahatthanatrakul, W., Nontaput, T., Ridtitid, W., Wongnawa, M. & Sunbhanich, M. Rifampin,
+a cytochrome P450 3A inducer, decreases plasma concentrations of antipsychotic risperidone in
+healthy volunteers.Journal of Clinical Pharmacy and Therapeutics32, 161–167 (2007).
+27. Mahatthanatrakul, W. et al.Effect of cytochrome P450 3A4 inhibitor ketoconazole on risperi-
+done pharmacokinetics in healthy volunteers.Journal of Clinical Pharmacy and Therapeutics
+37, 221–225 (2012).
+28. Markowitz, J. S., DeVane, C. L., Liston, H. L., Boulton, D. W. & Risch, S. C. The effects
+of probenecid on the disposition of risperidone and olanzapine in healthy volunteers.Clinical
+Pharmacology and Therapeutics71, 30–38 (2002).
+29. Massaroti, P. et al.Validation of a selective method for determination of paroxetine in human
+plasma by LC-MS/MS.Journal of pharmacy & pharmaceutical sciences : a publication of the
+Canadian Society for Pharmaceutical Sciences, Societe canadienne des sciences pharmaceutiques
+8, 340–7 (Aug. 2005).
+30. McClelland, G. R. & Raptopoulos, P. EEG and blood level of the potential antidepressant
+paroxetine after a single oral dose to normal volunteers.Psychopharmacology 83, 327–9 (1984).
+31. Mürdter, T. et al. Impact of CYP2D6 genotype and co-medication with paroxetine and clar-
+ithromycin on clomiphene metabolism in vivo.Abstracts of the 82nd Annual Meeting of the Ger-
+man Society for Experimental and Clinical Pharmacology and Toxicology (DGPT) in Naunyn-
+Schmiedeberg’s Archives of Pharmacology389, 8 (Feb. 2016).
+32. Nakagami, T., Yasui-Furukori, N., Saito, M., Tateishi, T. & Kaneo, S. Effect of verapamil on
+pharmacokinetics and pharmacodynamics of risperidone: In vivo evidence of involvement of
+P-glycoprotein in risperidone disposition. Clinical Pharmacology and Therapeutics 78, 43–51
+(2005).
+40
+
+--- Page 41 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 41 of 42
+33. Nakano, M., Witcher, J., Satoi, Y. & Goto, T. Pharmacokinetic Profile and Palatability of
+Atomoxetine Oral Solution in Healthy Japanese Male Adults.Clinical Drug Investigation 36,
+903–911 (2016).
+34. National Center for Health Statistics Hyattsville MD 20782.Third National Health and Nutrition
+Examination Survey, (NHANES III)tech. rep. (1997).
+35. Nishimura, M. & Naito, S. Tissue-specific mRNA expression profiles of human ATP-binding
+cassette and solute carrier transporter superfamilies. Drug metabolism and pharmacokinetics
+20, 452–77 (2005).
+36. Novalbos, J. et al. Effects of CYP2D6 genotype on the pharmacokinetics, pharmacodynamics,
+and safety of risperidone in healthy volunteers.Journal of Clinical Psychopharmacology 30,
+504–511 (2010).
+37. Open Systems Pharmacology Suite Community. PK-Sim® Ontogeny Database Documentation,
+Version 7.3 (2018).
+38. Prasad, B. et al.Interindividual variability in hepatic organic anion - transporting polypeptides
+and P-glycoprotein (ABCB1) protein expression: quantification by liquid chromatography tan-
+dem mass spectroscopy and influence of genotype, age, and sex.Drug metabolism and disposition:
+the biological fate of chemicals42, 78–88 (2014).
+39. Ring, B. J., Gillespie, J. S., Eckstein, J. A. & Wrighton, S. A. Identification of the human
+cytochromes P450 responsible for atomoxetine metabolism.Drug Metabolism and Disposition
+30, 319–323 (2002).
+40. Rodgers, T. & Rowland, M. Mechanistic approaches to volume of distribution predictions: un-
+derstanding the processes.Pharmaceutical research24, 918–33 (May 2007).
+41. Rodrigues, A. D. Integrated cytochrome P450 reaction phenotyping: attempting to bridge the
+gap between cDNA-expressed cytochromes P450 and native human liver microsomes.Biochem-
+ical pharmacology 57, 465–80 (1999).
+42. Rowland Yeo, K., Walsky, R. L., Jamei, M., Rostami-Hodjegan, A. & Tucker, G. T. Prediction
+of time-dependent CYP3A4 drug-drug interactions by physiologically based pharmacokinetic
+modelling: Impact of inactivation parameters and enzyme turnover.European Journal of Phar-
+maceutical Sciences 43, 160–73 (2011).
+43. Sauer, J. M. et al. Disposition and metabolic fate of atomoxetine hydrochloride: The role of
+CYP2D6 in human disposition and metabolism.Drug Metabolism and Disposition31, 98–107
+(2003).
+44. Schoedel, K. A., Pope, L. E. & Sellers, E. M. Randomized open-label drug-drug interaction trial
+of dextromethorphan/quinidine and paroxetine in healthy volunteers.Clinical drug investigation
+32, 157–69 (Mar. 2012).
+45. Segura, M. et al.Contribution of cytochrome P450 2D6 to 3,4-methylenedioxymethamphetamine
+disposition in humans: Use of paroxetine as a metabolic inhibitor probe.Clinical Pharmacoki-
+netics 44, 649–660 (2005).
+46. Sindrup, S. H. et al.The relationship between paroxetine and the sparteine oxidation polymor-
+phism. Clinical pharmacology and therapeutics51, 278–87 (Mar. 1992).
+47. Swain, M. chemicalize.org. Journal of Chemical Information and Modeling52, 613–615 (Feb.
+2012).
+48. Tanaka, G. & Kawamura, H. Anatomical and physiological characteristics for Asian reference
+man: male and female of different ages: Tanaka model. Division of Radioecology, National Insti-
+tute of Radiological Sciences. Hitachinaka 311-12 Japan. NIRS-M-115 (1996).
+41
+
+--- Page 42 ---
+Pharmaceutics 2022, 14, 1734. https://doi.org/10.3390/pharmaceutics14081734 42 of 42
+49. Todor, I. et al. Evaluation of a potential metabolism-mediated drug-drug interaction between
+atomoxetine and bupropion in healthy volunteers.Journal of Pharmacy and Pharmaceutical
+Sciences 19, 198–207 (2016).
+50. Valentin, J. Basic anatomical and physiological data for use in radiological protection: refer-
+ence values. A report of age- and gender-related differences in the anatomical and physiological
+characteristics of reference individuals. ICRP Publication 89.Annals of the ICRP 32, 5–265
+(2002).
+51. Van der Lee, M. J.et al.Interaction study of the combined use of paroxetine and fosamprenavir-
+ritonavir in healthy subjects.Antimicrobial agents and chemotherapy51, 4098–104 (Nov. 2007).
+52. Venkatakrishnan, K. & Obach, R. S. In vitro-in vivo extrapolation of CYP2D6 inactivation by
+paroxetine: prediction of nonstationary pharmacokinetics and drug interaction magnitude.Drug
+metabolism and disposition: the biological fate of chemicals33, 845–52 (June 2005).
+53. Yasui-Furukori, N. et al. Effect of itraconazole on pharmacokinetics of paroxetine: the role of
+gut transporters.Therapeutic drug monitoring29, 45–8 (Feb. 2007).
+54. Yasui-Furukori, N. et al. Terbinafine increases the plasma concentration of paroxetine after
+a single oral administration of paroxetine in healthy subjects. European Journal of Clinical
+Pharmacology 63, 51–56 (2007).
+55. Yoon, Y. R. et al. Relationship of paroxetine disposition to metoprolol metabolic ratio and
+CYP2D6*10 genotype of Korean subjects.Clinical Pharmacology and Therapeutics67, 567–576
+(2000).
+56. Yu, G., Li, G. F. & Markowitz, J. S. Atomoxetine: A Review of Its Pharmacokinetics and
+Pharmacogenomics Relative to Drug Disposition.Journal of Child and Adolescent Psychophar-
+macology 26, 314–326 (2016).
+57. Zhong, H., Mashinson, V., Woolman, T. & Zha, M. Understanding the Molecular Properties
+and Metabolism of Top Prescribed Drugs.Current Topics in Medicinal Chemistry13, 1290–
+1307 (2013).
+42

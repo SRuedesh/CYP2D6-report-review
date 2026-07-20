@@ -1,0 +1,1922 @@
+--- Page 1 ---
+Citation: Kovar, C.; Kovar, L.;
+Rüdesheim, S.; Selzer, D.; Ganchev,
+B.; Kröner, P .; Igel, S.; Kerb, R.;
+Schaeffeler, E.; Mürdter, T.E.; et al.
+Prediction of Drug–Drug–Gene
+Interaction Scenarios of
+(E)-Clomiphene and Its Metabolites
+Using Physiologically Based
+Pharmacokinetic Modeling.
+Pharmaceutics 2022, 14, 2604.
+https://doi.org/10.3390/
+pharmaceutics14122604
+Academic Editors: Yoon-Jee Chae
+and Kyeong-Ryoon Lee
+Received: 24 October 2022
+Accepted: 22 November 2022
+Published: 25 November 2022
+Publisher’s Note: MDPI stays neutral
+with regard to jurisdictional claims in
+published maps and institutional afﬁl-
+iations.
+Copyright: © 2022 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license (https://
+creativecommons.org/licenses/by/
+4.0/).
+pharmaceutics
+Article
+Prediction of Drug–Drug–Gene Interaction Scenarios of
+(E)-Clomiphene and Its Metabolites Using Physiologically
+Based Pharmacokinetic Modeling
+Christina Kovar 1,2
+ , Lukas Kovar 1
+ , Simeon Rüdesheim 1,2
+ , Dominik Selzer 1, Boian Ganchev 2,
+Patrick Kröner 2, Svitlana Igel 2, Reinhold Kerb 2, Elke Schaeffeler 2, Thomas E. Mürdter 2, Matthias Schwab 2,3
+and Thorsten Lehr 1,*
+1 Clinical Pharmacy, Saarland University, 66123 Saarbrücken, Germany
+2 Dr. Margarete Fischer-Bosch Institute of Clinical Pharmacology, University of Tübingen,
+70376 Stuttgart, Germany
+3 Departments of Clinical Pharmacology, Pharmacy and Biochemistry, University of Tübingen,
+72076 Tübingen, Germany
+* Correspondence: thorsten.lehr@mx.uni-saarland.de; Tel.: +49-681-302-70255
+Abstract: Clomiphene, a selective estrogen receptor modulator (SERM), has been used for the
+treatment of anovulation for more than 50 years. However, since (E)-clomiphene ((E)-Clom) and its
+metabolites are eliminated primarily via Cytochrome P450 (CYP) 2D6 and CYP3A4, exposure can be
+affected by CYP2D6 polymorphisms and concomitant use with CYP inhibitors. Thus, clomiphene
+therapy may be susceptible to drug–gene interactions (DGIs), drug–drug interactions (DDIs) and
+drug–drug–gene interactions (DDGIs). Physiologically based pharmacokinetic (PBPK) modeling is a
+tool to quantify such DGI and DD(G)I scenarios. This study aimed to develop a whole-body PBPK
+model of (E)-Clom including three important metabolites to describe and predict DGI and DD(G)I
+effects. Model performance was evaluated both graphically and by calculating quantitative measures.
+Here, 90% of predicted Cmax and 80% of AUClast values were within two-fold of the corresponding
+observed value for DGIs and DD(G)Is with clarithromycin and paroxetine. The model also revealed
+quantitative contributions of different CYP enzymes to the involved metabolic pathways of (E)-Clom
+and its metabolites. The developed PBPK model can be employed to assess the exposure of ( E)-Clom
+and its active metabolites in as-yet unexplored DD(G)I scenarios in future studies.
+Keywords: clomiphene; pharmacokinetics; cytochrome P450 2D6 (CYP2D6) polymorphisms;drug–drug
+interactions (DDIs); drug–drug–gene interactions (DDGIs); drug–gene interactions (DGIs); (E)-clomiphene;
+physiologically based pharmacokinetic (PBPK) modeling
+1. Introduction
+Ovulation disorders resulting in infertility can be caused by polycystic ovary syn-
+drome (PCOS), which shows a prevalence of 4–20% in women of reproductive age world-
+wide [1,2]. Clomiphene has been used for the treatment of infertility in women with
+PCOS since the late 1960s and is administered orally as a racemic mixture of ( E)- and
+(Z)-clomiphene ((E)-Clom and (Z)-Clom) [1,3]. As a selective estrogen receptor modulator
+(SERM), clomiphene—particularly ( E)-Clom and its metabolites—inhibits the estrogen
+receptor at the hypothalamic arcuate nucleus [4–6]. Here, a rise in gonadotropin-releasing
+hormone levels leads to an increase in follicle-stimulating and luteinizing hormones, which
+in turn, induces ovulation [7]. In addition, antimicrobial activity of SERMs against different
+strains of bacteria has been shown in recent work [8,9].
+During clomiphene therapy , 8–54% of women do not respond, while variability in
+response is affected by various factors such as hyperandrogenemia and obesity[10–12]. Addi-
+tionally , research efforts have identified the importance of the highly polymorphic cytochrome
+Pharmaceutics 2022, 14, 2604. https://doi.org/10.3390/pharmaceutics14122604 https://www.mdpi.com/journal/pharmaceutics
+
+--- Page 2 ---
+Pharmaceutics 2022, 14, 2604 2 of 20
+P450 (CYP) 2D6 enzyme in the bioactivation of ( E)-Clom [6,13]. Here, the two metabo-
+lites (E)-4-hydroxyclomiphene ((E)-4-OH-Clom) and (E)-4-hydroxy-N-desethylclomiphene
+((E)-4-OH-DE-Clom) were identified to exhibit the highest inhibitory affinity towards the
+estrogen receptor with half-maximal inhibitory concentrations of 2.2 and 0.9 nM, respec-
+tively [7]. In contrast, the parent drug ( E)-Clom as well as ( Z)-Clom and its metabolites
+showed lower inhibitory effects inin vitroassays [5,6]. Thus, (E)-4-OH-Clom and (E)-4-OH-
+DE-Clom are assumed to be key components in the bioactivation process of clomiphene with
+their pharmacokinetics (PK) strongly depending on CYP2D6 activity [5].
+As a result, treatment with clomiphene can be subject to drug–gene interactions (DGIs)
+which has been conﬁrmed in a study with healthy female volunteers [5]. Here, CYP2D6
+poor metabolizers (PM) showed approximately ten-fold lower maximum plasma concentra-
+tions (Cmax) of (E)-4-OH-Clom and (E)-4-OH-DE-Clom compared with normal metabolizers
+(NM) [5]. Furthermore, the in vitro formation rates for both (E)-4-OH-Clom and (E)-4-OH-
+DE-Clom increased with CYP2D6 activity [5]. The impact of CYP2D6 polymorphisms has
+also been observed in a recent clinical trial, where all CYP2D6 intermediate metaboliz-
+ers (IM) responded to clomiphene therapy, while 30% of NM were non-responders [14].
+However, this non-classical gene–dose effect points to a more complex metabolic scheme.
+As the biotransformation of its active metabolites does not only depend on CYP2D6,
+but also on CYP3A4 metabolism, among others, systemic exposure of ( E)-Clom and its
+metabolites can be altered by drug–drug interactions (DDIs) with CYP2D6 inhibitors and
+additionally with CYP3A4 inhibitors/inducers [15,16]. This dependency of (E)-Clom PK
+and bioactivation on CYP2D6 and CYP3A4 leads to a complex network of possible DGI, DDI
+and drug–drug–gene interaction (DDGI) scenarios that can cause a high variability in the
+longitudinal trajectory of plasma concentrations for (E)-Clom and its metabolites. The fact,
+that not only the formation, but also the elimination, of the active metabolites depends on
+CYP2D6 and CYP3A4 activity, adds to the complexity of the PK. Here, physiologically based
+pharmacokinetic (PBPK) modeling can integrate available in vitro and in vivo information
+on these processes to quantify and investigate DGI, DDI and DDGI scenarios.
+Thus, this study aimed to develop a whole-body parent–metabolite PBPK model of
+(E)-Clom and its metabolites ( E)-4-OH-Clom, (E)-N-desethylclomiphene ((E)-DE-Clom)
+and (E)-4-OH-DE-Clom to support the investigation of CYP2D6 DGI effects on the PK and
+bioactivation of (E)-Clom. In addition, the model was applied to predict various DD(G)I
+scenarios with the CYP2D6 inhibitor paroxetine and the CYP3A4 inhibitor clarithromycin
+and to gain insights into the PK regarding the contribution of different metabolic pathways
+to the elimination of ( E)-Clom and its metabolites. The supplementary document to
+this article serves as a model reference and includes a detailed evaluation of the model
+performance. In addition, the model ﬁles will be made publicly available (http://models.
+clinicalpharmacy.me/).
+2. Materials and Methods
+2.1. Clinical Study Data
+Clinical data from a recently performed pharmacokinetic panel study (EudraCT-Nr.:
+2009-014531-20, ClinicalTrails.gov: NCT01289756) were used for PBPK model develop-
+ment [6]. The study protocol, patient information sheet and consent form were approved
+by the Ethics Committee of the University of Tübingen and the German Federal Institute
+for Drugs and Medical Devices (BfArM). All study participants had signed an informed
+consent form.
+The study was conducted in 20 healthy, Caucasian, premenopausal female volun-
+teers that were genotyped for CYP2D6 polymorphisms and subsequently assigned to
+predicted phenotypes according to the respective CYP2D6 activity score (AS) as depicted
+in Table 1 [17,18]. All subjects received 100 mg clomiphene citrate (two 50 mg tablets
+Ratiopharm GmbH, Ulm, Germany, with 62:38 (E)-Clom:(Z)-Clom) as a single dose after
+an overnight fast and without any concomitant medication. After a wash-out phase of at
+least three weeks, clomiphene was administered concomitantly with the strong CYP3A4
+
+--- Page 3 ---
+Pharmaceutics 2022, 14, 2604 3 of 20
+inhibitor clarithromycin [19]. Here, the participants received 500 mg clarithromycin twice
+daily for four days. On day 5, a single dose of clomiphene citrate was administered together
+with 500 mg clarithromycin. Finally, in the third period, all subjects received clomiphene
+citrate together with the strong CYP2D6 inhibitor paroxetine [19]. Here, 40 mg paroxetine
+was administered once daily for two days. On day 3, participants received a single dose of
+clomiphene citrate concomitantly with 40 mg paroxetine (Figure 1).
+Table 1. Overview of clinical data integrated from the pharmacokinetic panel study.
+AS = 0 AS = 0.5 AS = 0.75 AS = 1 AS = 2 AS = 3
+n 6 # 4 1 + 2 3 3
+CYP2D6
+phenotypes PM IM IM IM NM UM
+CYP2D6
+genotypes
+*4/*4
+*4/*5
+*4/*6
+*4/*41
+*4/*9 *9/*10 *1/*4 *1/*1 *1/*1 × 3
+Demographics
+Age [years] 25.2
+(22–29)
+24.3
+(21–30)
+22.0
+(-)
+25.5
+(23–28)
+32.3
+(26–43)
+25.7
+(22–28)
+Weight [kg] 62.3
+(50.0–70.0)
+59.3
+(55.5–64.0)
+63.0
+(-)
+68.8
+(63.5–74.0)
+56.5
+(48.0–63.5)
+61.7
+(54.0–73.0)
+Height [cm] 1.70
+(1.53–1.75)
+1.68
+(1.59–1.72)
+1.66
+(-)
+1.71
+(1.68–1.73)
+1.63
+(1.60–1.67)
+1.65
+(1.57–1.75)
+BMI [kg/m2] 21.6
+(20.6–22.9)
+21.1
+(20.3–22.0)
+22.9
+(-)
+23.6
+(22.5–24.7)
+21.3
+(18.8–24.2)
+22.6
+(20.3–23.8)
+# number of study participants decreased during the DDGI setting due to drop-outs (n = 5 for clarithromycin, n = 4
+for paroxetine); + one study participant classiﬁed as AS = 0.75 was excluded from the analysis (see Section S1.1 of
+the supplementary document); demographic parameters are presented as mean (range); AS, CYP2D6 activity
+score; BMI, body mass index; IM, intermediate metabolizers; n, number of subjects; NM, normal metabolizers;
+PM, poor metabolizers; UM, ultrarapid metabolizers.
+Period 1 Period 2 Period 3
+100 mg 
+clomiphene citrate
+wash-out 
+≥ 3 weeks
+500 mg 
+clarithromycin
+twice daily
+100 mg clomiphene citrate + 
+500 mg clarithromycin
+100 mg clomiphene citrate +
+40 mg paroxetine
+40 mg 
+paroxetine
+once daily
+days0    1  2  3    4 5   6  7 0 1    2 3    4  5  6 7 8 9 10 11 0    1 2    3    4 5    6  7  8
+wash-out 
+≥ 3 weeks
+Figure 1. Drug administration schedule in the pharmacokinetic panel study. In period I, clomiphene
+citrate alone; in period II, combined with clarithromycin; and in period III, combined with paroxetine
+was administered.
+Both plasma concentration–time proﬁles as well as renal excretion data of (E)-Clom
+and its metabolites (E)-4-OH-Clom, (E)-DE-Clom and (E)-4-OH-DE-Clom were obtained by
+validated liquid chromatography–tandem mass spectrometry (LC-MS/MS) methods [13,20].
+The demographic and clinical characteristics of the study population are shown in Table 1.
+Additionally, (E)-Clom plasma concentration–time profiles from two single-dose[21,22]
+and two multiple-dose [23,24] studies were identified in a literature search and plasma
+profiles were digitized for further model evaluation. In these clinical trials,CYP2D6 geno-
+types of study participants were not reported. Additional information including study
+populations and the corresponding administration protocols are listed in Table S2 of the
+supplementary document.
+
+--- Page 4 ---
+Pharmaceutics 2022, 14, 2604 4 of 20
+2.2. Software
+PBPK modeling and simulation was performed in PK-Sim ® and MoBi ® (version
+9.1 part of the Open Systems Pharmacology (OSP) Suite, http://www.open-systems-
+pharmacology.org) [25]. Published clinical data of (E)-Clom were digitized with GetData
+Graph Digitizer version 2.26.0.20 (S. Fedorov) according to Wojtyniak and coworkers [26].
+PK parameter calculations, model performance evaluations and graphics were accom-
+plished with the R programming language version 3.6.3 (R Foundation for Statistical Com-
+puting, Vienna, Austria) [27]. Model parameter estimation via Monte-Carlo optimization
+as well as local sensitivity analysis were performed within PK-Sim®.
+2.3. PBPK Model Development
+For PBPK model building, information on physicochemical properties, as well as
+absorption, distribution, metabolism and excretion (ADME) processes of all investigated
+compounds, were gathered from the literature. Clinical data were split into a training and
+a test dataset. The training dataset for model development comprised mean plasma and
+renal excretion proﬁles of (E)-Clom and its metabolites from NM and PM study populations
+(n = 8 plasma concentration–time proﬁles and n = 8 renal excretion proﬁles). This dataset
+was selected to inform catalytic rate constant (kcat) parameters associated with CYP2D6-
+dependent and -independent metabolic pathways, respectively. Plasma concentration–time
+proﬁles and renal excretion data of IM and ultrarapid metabolizers (UM) in the DGI setting,
+data from all phenotypes in the DD(G)I setting as well as digitized clinical study data from
+the published literature were utilized as the test dataset for PBPK model evaluation (n = 70
+plasma concentration–time proﬁles and n = 64 renal excretion proﬁles).
+Metabolic pathways of ( E)-Clom and its metabolites comprising hydroxylation, N-
+de-ethylation and glucuronidation, among others, were implemented via CYP enzymes
+(CYP2D6, CYP3A4 and CYP2B6) and unspeciﬁc hepatic clearance mechanisms (Figure 2). In
+summary, (E)-Clom is primarily metabolized via CYP2D6 to the active metabolite (E)-4-OH-
+Clom as well as to (Z)-3-hydroxyclomiphene (implemented as an undeﬁned metabolite) [6].
+An additional biotransformation process via CYP2B6 to (E)-4-OH-Clom was implemented
+to cover the fraction of CYP2D6-independent metabolism observed in the PM population
+and in CYP2D6 DD(G)I scenarios [ 5,6]. Biotransformation of ( E)-Clom to ( E)-DE-Clom
+was implemented mainly through CYP3A4 with CYP2D6 playing only a minor role in this
+metabolic pathway [5,28].
+CYP2D6
+(E)-Clom
+(E)-4-OH-DE-Clom
+(E)-4-OH-Clom(E)-DE-Clom
+undef. metab.
+undef. metab.undef. metab.
+undef. metab.
+undef. metab.
+undef. metab.
+CYP2B6
+unsp. hep.
+CL
+unsp. hep.
+CL
+CYP2D6CYP3A4
+CYP2D6
+CYP2D6
+CYP2D6
+CYP2D6
+CYP2D6
+CYP3A4
+CYP3A4
+Firefox file:///E:/proofreading/pharmaceutics-2020207/%E9%80%81%E8%BD%AC/pharmaceutics-2...
+1 of 1 11/25/2022, 10:13 AM
+Figure 2. Overview of implemented metabolic processes in the ( E)-Clom PBPK model. CYP , cy-
+tochrome P450; (E)-4-OH-Clom, (E)-4-hydroxyclomiphene; (E)-4-OH-DE-Clom, (E)-4-hydroxy-N-
+desethylclomiphene; ( E)-Clom, (E)-clomiphene; ( E)-DE-Clom, (E)-N-desethylclomiphene; undef.
+metab., undeﬁned metabolite; unsp. hep. CL, unspeciﬁc hepatic clearance.
+
+--- Page 5 ---
+Pharmaceutics 2022, 14, 2604 5 of 20
+(E)-4-OH-Clom is metabolized via CYP2D6 to (Z)-3,4-dihydroxyclomiphene (imple-
+mented as an undeﬁned metabolite), via an unspeciﬁc hepatic clearance mechanism and via
+CYP3A4 to the second active metabolite (E)-4-OH-DE-Clom [5,6,28]. (E)-4-OH-DE-Clom is
+also formed via CYP2D6 metabolism of (E)-DE-Clom, which in turn, represents the main
+route of elimination of (E)-DE-Clom [5,28]. Furthermore, (E)-DE-Clom is metabolized to
+minor extents through CYP2D6 and CYP3A4 to ( E)-N,N-didesethylclomiphene (imple-
+mented as an undeﬁned metabolite) [5,28]. The metabolism of (E)-4-OH-DE-Clom has not
+been extensively investigated, yet. According to work by Kröner [6], (E)-4-OH-DE-Clom is
+presumably metabolized through a CYP-mediated pathway to (Z)-3,4-dihydroxydesethyl-
+clomiphene. Additionally, glucuronidation, sulfation and potentially further unexplored
+pathways play a role in (E)-4-OH-DE-Clom biotransformation [6] and were grouped under
+an unspeciﬁc hepatic clearance process in the PBPK model (Figure 2).
+Renal excretion through glomerular ﬁltration was implemented and potential reab-
+sorption or secretion processes were informed via renal excretion data. Model parameters
+that could not be informed from experimental reports during model development were
+optimized by ﬁtting the model to the observed data of the training dataset. Moreover,
+a fraction of ( E)-Clom metabolized via CYP3A4 was calculated (see Section S1.5 of the
+supplementary document) and used to inform k cat model parameters associated with
+(E)-Clom metabolism. For detailed information on PBPK model building, see Section S1 of
+the supplementary document.
+2.4. DGI and DD(G)I Modeling
+Using the training dataset, kcat values for CYP2D6-mediated pathways were estimated
+for the NM population, while CYP2D6 kcat values for the PM population were set to zero.
+To predict DGIs and plasma concentration–time proﬁles in the IM and UM populations, IM
+and UM kcat values for CYP2D6-dependent pathways were extrapolated from the estimated
+NM-kcat value (Equation (1)):
+kcat, AS=i = kcat, AS=2 ·IVSFi (1)
+Here, kcat, AS=i represents the catalytic rate constant for CYP2D6 AS = i, k cat, AS=2 is
+the catalytic rate constant for the NM population and IVSFi is the corresponding in vitro
+scaling factor (IVSF). IVSFs were obtained using in vitro information on CYP2D6 AS-
+speciﬁc formation rates regarding the metabolism of (E)-Clom and its three metabolites
+(see Table S8 of the supplementary document) [5]. For predictions of plasma concentrations
+from clinical trials that did not report CYP2D6 phenotypes, CYP2D6 kcat parameters were
+ﬁtted to the respective plasma concentration–time proﬁles for each study.
+In the DD(G)I setting, study participants in the pharmacokinetic panel study received
+clomiphene citrate together with the CYP3A4 inhibitor clarithromycin or the CYP2D6 in-
+hibitor paroxetine that additionally acts as a weak inhibitor of CYP3A4 [19,29]. Predictions
+for DD(G)I scenarios of (E)-Clom and the investigated metabolites were performed for all
+CYP2D6 AS by coupling the developed parent–metabolite PBPK model with previously
+published PBPK models of the perpetrator drugs clarithromycin [16] and paroxetine [30].
+Inhibition mechanisms of CYP3A4 and CYP2D6 were implemented as described in the
+OSP Suite manual [31]. Interaction parameters were used as published in the respective
+perpetrator PBPK models [16].
+2.5. PBPK DGI and DD(G)I Model Evaluation
+The performance of the parent–metabolite PBPK model was evaluated, applying
+several graphical and quantitative methods. The predicted plasma concentration–time
+proﬁles of (E)-Clom, (E)-4-OH-Clom, (E)-DE-Clom and (E)-4-OH-DE-Clom were graphically
+compared with their respective observed plasma proﬁles for all investigated CYP2D6 AS
+populations. Additionally, goodness-of-ﬁt plots were used to compare predicted and
+observed areas under the plasma concentration–time curves from the ﬁrst to the last time
+point of measurements (AUC last), Cmax values and plasma concentrations of all model
+
+--- Page 6 ---
+Pharmaceutics 2022, 14, 2604 6 of 20
+compounds for the DGI and DD(G)I scenarios. As quantitative measures, the mean relative
+deviation (MRD) of predicted plasma concentrations and the geometric mean fold error
+(GMFE) of predicted AUClast and Cmax were calculated according to Equations (2) and (3),
+respectively:
+MRD = 10x with x =
+√
+1
+n ∑
+n
+i=1 (log10 ˆci − log10 ci)2 (2)
+Here, ˆci represents the i-th predicted plasma concentration, c i is the corresponding
+observed plasma concentration and n equals the number of observed values.
+GMFE = 10x with x = 1
+n ∑
+n
+i=1
+⏐⏐⏐⏐log10
+( ˆai
+ai
+)⏐⏐⏐⏐ (3)
+Here, ˆai represents the i-th predicted AUClast and Cmax value, respectively, ai is the
+corresponding observed value and n equals the number of predicted plasma proﬁles.
+For the evaluation of DGI and DD(G)I effects, the predicted AUClast and Cmax effect
+ratios were calculated according to Equations (4) and (5) and compared with the corre-
+sponding observed values. Here, model performance was assessed using the prediction
+acceptance limits proposed by Guest et al. with 1.25-fold variability [32].
+AUClast, AS=i ratio = AUClast, effect, AS =i
+AUClast, control
+(4)
+Cmax, AS=i ratio = Cmax, effect, AS =i
+Cmax, control
+(5)
+For the calculation of DGI ratios, AUClast, effect, AS=i and Cmax, effect, AS=i represent the
+AUClast and Cmax for CYP2D6 AS = i, while AUClast, control and Cmax, control are the AUClast
+and Cmax values for the NM (AS = 2) population. For the calculation of DD(G)I ratios,
+AUClast, effect, AS=i and Cmax, effect, AS=i represent the AUClast and Cmax for the CYP2D6 AS = i
+in the DD(G)I scenario with clarithromycin or paroxetine, while AUC last, control and
+Cmax, control are the AUClast and Cmax values for the CYP2D6 AS = i without the concomitant
+use of perpetrator drugs.
+Moreover, a local sensitivity analysis was performed using PK-Sim®. A detailed descrip-
+tion of the analysis and results is provided in Section S4.4 of the supplementary document.
+3. Results
+3.1. PBPK Model Building and Evaluation
+The developed whole-body parent–metabolite PBPK model successfully described
+plasma concentration–time proﬁles and renal excretion proﬁles in NM and PM populations.
+In addition, DGI effects in IM and UM populations as well as DD(G)I scenarios with
+clarithromycin and paroxetine in various phenotypes could be successfully predicted.
+With that, the PBPK model of (E)-Clom and the three metabolites (E)-4-OH-Clom, (E)-DE-
+Clom and (E)-4-OH-DE-Clom was able to capture the complexity of the parent–metabolite
+network and was used to characterize the contribution of various elimination pathways.
+For model building and evaluation, plasma concentration–time and renal excretion–
+time proﬁles of various CYP2D6 AS from a pharmacokinetic panel study as well as from four
+published clinical studies with a dose range from 6.25 mg to 62 mg of orally administered
+(E)-Clom citrate were included. In total, 22 plasma concentration–time proﬁles for (E)-Clom,
+16 plasma proﬁles each for (E)-4-OH-Clom, (E)-DE-Clom and (E)-4-OH-DE-Clom as well
+as 64 renal excretion proﬁles were available. With the observed increase in exposure for
+NM during concomitant clarithromycin administration, a fraction metabolized (f m) of
+(E)-Clom via CYP3A4 of approximately 13% could be estimated (cf., Section S1.5 of the
+supplementary document) and subsequently integrated into the model building process to
+inform the contribution of the CYP3A4-dependent pathway. The drug-dependent model
+input parameters of (E)-Clom, (E)-4-OH-Clom, (E)-DE-Clom and (E)-4-OH-DE-Clom are
+provided in Tables S4–S7 of the supplementary document.
+
+--- Page 7 ---
+Pharmaceutics 2022, 14, 2604 7 of 20
+3.2. DGI Modeling and Evaluation
+The ﬁnal PBPK model precisely captured mean plasma concentration–time proﬁles of
+the NM (AS = 2) population for (E)-Clom and all three integrated metabolites (see Figure 3,
+third column). All predicted AUClast and Cmax values were in good agreement with the
+observed values: GMFEs for AUClast and Cmax in the NM population were 1.11 and 1.13,
+respectively. The overall MRD value for predicted plasma concentrations was 1.37.
+(a)
+0 10 20 30 40 50 60
+PM (AS=0), (E)−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+●
+●
+●
+●
+●
+●●
+●
+● ●
+● (E)−Clom, n = 6 (b)
+0 10 20 30 40 50 60
+IM (AS=0.5), (E)−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+●
+●
+●
+●
+●
+●●
+●
+● ●
+● (E)−Clom, n = 4 (c)
+0 10 20 30 40 50 60
+NM (AS=2), (E)−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+●
+●
+●●●●● ● ●
+● (E)−Clom, n = 3 (d)
+0 10 20 30 40 50 60
+UM (AS=3), (E)−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+●●
+●●●●● ● ●
+● (E)−Clom, n = 3
+(e)
+0 5 10 15 20 25 30
+PM (AS=0), (E)−4−OH−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−4−OH−Clom, n = 6 (f)
+0 5 10 15 20 25 30
+IM (AS=0.5), (E)−4−OH−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−4−OH−Clom, n = 4 (g)
+0 5 10 15 20 25 30
+NM (AS=2), (E)−4−OH−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−4−OH−Clom, n = 3 (h)
+0 5 10 15 20 25 30
+UM (AS=3), (E)−4−OH−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−4−OH−Clom, n = 3
+(i)
+0 10 20 30 40
+PM (AS=0), (E)−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−DE−Clom, n = 6 (j)
+0 10 20 30 40
+IM (AS=0.5), (E)−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−DE−Clom, n = 4 (k)
+0 10 20 30 40
+NM (AS=2), (E)−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−DE−Clom, n = 3 (l)
+0 10 20 30 40
+UM (AS=3), (E)−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−DE−Clom, n = 3
+(m)
+0 5 10 15
+PM (AS=0), (E)−4−OH−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−4−OH−DE−Clom, n = 6 (n)
+0 5 10 15
+IM (AS=0.5), (E)−4−OH−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−4−OH−DE−Clom, n = 4 (o)
+0 5 10 15
+NM (AS=2), (E)−4−OH−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−4−OH−DE−Clom, n = 3 (p)
+0 5 10 15
+UM (AS=3), (E)−4−OH−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120
+(E)−4−OH−DE−Clom, n = 3
+1
+Figure 3. Predicted and observed plasma concentration–time proﬁles of (E)-Clom (a–d), (E)-4-OH-
+Clom (e–h), (E)-DE-Clom (i–l) and (E)-4-OH-DE-Clom (m–p) in PM (ﬁrst column), IM (only AS = 0.5
+shown; second column), NM (third column) and UM (last column) for DGI scenarios. Solid lines
+depict predicted geometric mean concentration–time proﬁles in the PM, IM (AS = 0.5), NM and
+UM populations. Colored ribbons show the corresponding geometric standard deviation of the
+population simulations (n = 1000). Mean observed data are shown as symbols with the corresponding
+standard deviation. Linear and semilogarithmic predicted and observed plasma concentration–time
+proﬁles of all studies and AS are shown in Section S4.1 of the supplementary document. AS, CYP2D6
+activity score; DGI, drug–gene interaction; ( E)-4-OH-Clom, (E)-4-hydroxyclomiphene; (E)-4-OH-
+DE-Clom, (E)-4-hydroxy-N-desethylclomiphene; (E)-Clom, (E)-clomiphene; ( E)-DE-Clom, (E)-N-
+desethylclomiphene; IM, intermediate metabolizers; n, number of subjects; NM, normal metabolizers,
+PM, poor metabolizers; UM, ultrarapid metabolizers.
+
+--- Page 8 ---
+Pharmaceutics 2022, 14, 2604 8 of 20
+For DGI model predictions, CYP2D6 kcat values were extrapolated from NM to IM
+(AS = 0.5, AS = 0.75 and AS = 1) and UM populations. The extrapolation of k cat parameters
+based on in vitro scaling factors led to successful predictions of plasma proﬁles in IM and
+UM phenotypes. Plasma proﬁles in PM volunteers that were part of the training dataset
+were also well captured in model simulations (Figure 3).
+Since (E)-Clom is primarily metabolized via CYP2D6 (predicted fm = 86%), the PM
+population showed the highest AUC last for the parent compound ( E)-Clom (AUCPM >
+AUCIM > AUCNM > AUCUM), but the lowest AUClast for the two most active metabolites
+(E)-4-OH-Clom and (E)-4-OH-DE-Clom. However, since (E)-4-OH-Clom and (E)-4-OH-DE-
+Clom were not only formed but also degraded via CYP2D6, their highest AUClast could not
+be found in UM, but in IM with AS = 0.5 (AUCIM (AS = 0.5) > AUCNM > AUCUM > AUCPM).
+A detailed listing of all predicted and observed AUClast and Cmax values for all phenotypes
+in the DGI study setting is depicted in Table S11 of the supplementary document.
+Goodness-of-ﬁt plots for all modeled compounds showing predicted compared with
+observed plasma concentrations, AUC last and Cmax values in the DGI study setting are
+depicted in Figure 4. Here, 90% of Cmax, 80% of AUClast and 78% of the predicted concen-
+trations were within the two-fold acceptance criterion. GMFEs for the predicted Cmax and
+AUClast values were 1.41 and 1.43, respectively, and the overall MRD value for predicted
+plasma concentrations was 1.95.
+(a)
+Observed AUC [h ng ml]
+Predicted AUC [h ng ml]
+101 102 103 104
+101
+102
+103
+104
+●
+●
+●
+●
+●
+●
+●
+●
+●
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 0.75)
+IM (AS = 0.75)
+IM (AS = 0.75)
+IM (AS = 0.75)
+●
+●
+●
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3) (b)
+Observed Cmax [ng ml]
+Predicted Cmax [ng ml]
+10−1 100 101 102
+10−1
+100
+101
+102
+●
+●
+●
+●
+●
+●
+●
+●
+●
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 0.75)
+IM (AS = 0.75)
+IM (AS = 0.75)
+IM (AS = 0.75)
+●
+●
+●
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3) (c)
+Observed Concentration [ng ml]
+Predicted Concentration [ng ml]
+10−1 100 101 102
+10−1
+100
+101
+102
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●●●●●
+●
+●
+●
+●
+●●●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●●
+●
+●
+●
+●●
+●
+●
+●
+●
+●
+●
+●
+●●●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 0.75)
+IM (AS = 0.75)
+IM (AS = 0.75)
+IM (AS = 0.75)
+●
+●
+●
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+1
+Figure 4. Predicted versus observed AUC last (a), C max (b) and plasma concentrations ( c) of ( E)-
+Clom (circles), ( E)-4-OH-Clom (triangles), ( E)-DE-Clom (squares) and ( E)-4-OH-DE-Clom (dia-
+monds) in PM, IM, NM and UM (DGI scenarios). The black solid lines mark the lines of identity.
+Black dotted lines indicate 1.25-fold; black dashed lines indicate two-fold deviation. Goodness-
+of-ﬁt plots of digitized studies are depicted in Figure S8 of the supplementary document. AS,
+CYP2D6 activity score; DGI, drug–gene interaction; ( E)-4-OH-Clom, (E)-4-hydroxyclomiphene;
+(E)-4-OH-DE-Clom, (E)-4-hydroxy-N-desethylclomiphene; (E)-Clom, (E)-clomiphene; (E)-DE-Clom,
+(E)-N-desethylclomiphene; IM, intermediate metabolizers; NM, normal metabolizers; PM, poor
+metabolizers; UM, ultrarapid metabolizers.
+The predicted impact of CYP2D6 polymorphisms on the PK of (E)-Clom and its three
+metabolites (DGI effect ratios) is shown in Figure 5 and is highly consistent with observed
+effects. GMFEs for the predicted C max and AUClast ratios in the DGI setting were 1.46
+and 1.65, respectively. Predicted and observed renal excretion proﬁles are visualized in
+Section S4.1 of the supplementary document. Moreover, complementary prediction results
+of concentration–time proﬁles for the remaining AS and included published clinical studies
+are shown in Sections S4.1.3 and S4.1.7, respectively, of the supplementary document.
+
+--- Page 9 ---
+Pharmaceutics 2022, 14, 2604 9 of 20
+(a)
+Observed AUC ratios
+Predicted AUC ratios
+10−1 100 101 102
+10−1
+100
+101
+102
+●
+●
+●
+●
+●
+●
+●
+●
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 0.75)
+IM (AS = 0.75)
+IM (AS = 0.75)
+IM (AS = 0.75)
+●
+●
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3) (b)
+Observed Cmax ratios
+Predicted Cmax ratios
+10−2 10−1 100 101 102
+10−2
+10−1
+100
+101
+102
+●
+●
+●
+●
+●
+●
+●
+●
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 0.75)
+IM (AS = 0.75)
+IM (AS = 0.75)
+IM (AS = 0.75)
+●
+●
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+1
+Figure 5. Predicted versus observed DGI ( a) AUC last and (b) C max ratios of ( E)-Clom (circles),
+(E)-4-OH-Clom (triangles), (E)-DE-Clom (squares) and (E)-4-OH-DE-Clom (diamonds). The straight
+black lines mark the lines of identity; the curved solid black lines show the limits of the predictive
+measure proposed by Guest et al. with 1.25-fold variability [ 32]. Black dotted lines indicate 1.25-
+fold; black dashed lines indicate two-fold deviation. AS, CYP2D6 activity score; ( E)-4-OH-Clom,
+(E)-4-hydroxyclomiphene; ( E)-4-OH-DE-Clom, ( E)-4-hydroxy-N-desethylclomiphene; ( E)-Clom,
+(E)-clomiphene; (E)-DE-Clom, (E)-N-desethylclomiphene; IM, intermediate metabolizers; NM, nor-
+mal metabolizers; PM, poor metabolizers; UM, ultrarapid metabolizers.
+3.3. DD(G)I Modeling and Evaluation
+In total, 40 plasma concentration–time proﬁles and 40 renal excretion proﬁles of
+(E)-Clom and its metabolites were used for the investigation of DD(G)I scenarios with
+clarithromycin (mechanism-based inhibitor of CYP3A4) and paroxetine (mechanism-based
+inhibitor of CYP3A4 and CYP2D6) for various CYP2D6 AS (AS = 0, AS = 0.5, AS = 1, AS = 2
+and AS = 3). Here, the impact of clarithromycin- and paroxetine-induced DD(G)I effects on
+plasma concentration–time proﬁles, AUClast and Cmax values of (E)-Clom and its metabo-
+lites was assessed. For this, published PBPK model parameters for clarithromycin [16] and
+paroxetine [30] were used including the respective competitive inhibition (Ki) and the maxi-
+mum inactivation rate (kinact) constants. Plasma and renal excretion proﬁles were predicted,
+compared with observed proﬁles and served for evaluations of DD(G)I model performance.
+DD(G)I model prediction performance is visually demonstrated in the concentration–time
+proﬁles (Figure 6) and the corresponding goodness-of-ﬁt plots (Figure 7). GMFEs for the
+predicted AUClast and Cmax values were 1.30 and 1.40, respectively, and the overall MRD
+value for predicted plasma concentrations was 1.83.
+Since the metabolism of (E)-Clom is predominantly mediated via CYP2D6, the AUClast
+of (E)-Clom substantially increased with concomitant administration of the CYP2D6 in-
+hibitor paroxetine (2.5–12-fold) for all phenotypes, except PM, which possess no CYP2D6
+activity. Furthermore, due to inhibition of CYP2D6, Cmax of the metabolite (E)-4-OH-Clom
+decreased in all phenotypes except for PM. However, as (E)-4-OH-Clom is not only formed
+but also degraded via CYP2D6, a substantial decrease in AUClast during paroxetine DD(G)I
+was only predicted for the IM population in concordance with observed values. The minor
+involvement of CYP3A4 in the metabolism of (E)-Clom and (E)-4-OH-Clom is supported by
+the slight increase in the respective AUClast during CYP3A4 inhibition in all phenotypes.
+
+--- Page 10 ---
+Pharmaceutics 2022, 14, 2604 10 of 20
+(a)
+0 20 40 60 80 100
+PM (AS=0), (E)−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+●
+●
+●
+●
+●
+●●
+●
+●
+●
+●
+●●
+●
+●
+●●
+●
+● ●
+●
+●
+●
+●
+●
+●●
+●
+● ●
+●
+●
+●
+Control, n = 6
+DDI with Clarit., n = 5
+DDI with Parox., n = 4 (b)
+0 20 40 60 80 100
+IM (AS=0.5), (E)−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+●
+●●
+●
+●
+●●
+●
+● ●
+●
+●●
+●
+●●●
+●
+● ●
+●
+●
+●
+●●
+●●
+● ● ●
+●
+●
+●
+Control, n = 4
+DDI with Clarit., n = 4
+DDI with Parox., n = 4 (c)
+0 20 40 60 80 100
+NM (AS=2), (E)−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+●●
+●●●●●● ●
+●
+●
+●
+●●●●● ●
+●
+●
+●
+●
+●
+●●
+●
+● ●
+●
+●
+●
+Control, n = 3
+DDI with Clarit., n = 3
+DDI with Parox., n = 3 (d)
+0 20 40 60 80 100
+UM (AS=3), (E)−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+●
+●
+●●●●●● ●
+●
+●
+●
+●
+●
+●●
+●
+● ●
+●●
+●●●●●● ●
+●
+●
+●
+Control, n = 3
+DDI with Clarit., n = 3
+DDI with Parox., n = 3
+(e)
+0 5 10 15 20 25 30
+PM (AS=0), (E)−4−OH−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 6
+DDI with Clarit., n = 5
+DDI with Parox., n = 4 (f)
+0 5 10 15 20 25 30
+IM (AS=0.5), (E)−4−OH−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 4
+DDI with Clarit., n = 4
+DDI with Parox., n = 4 (g)
+0 5 10 15 20 25 30
+NM (AS=2), (E)−4−OH−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 3
+DDI with Clarit., n = 3
+DDI with Parox., n = 3 (h)
+0 5 10 15 20 25 30
+UM (AS=3), (E)−4−OH−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 3
+DDI with Clarit., n = 3
+DDI with Parox., n = 3
+(i)
+0 10 20 30 40 50 60
+PM (AS=0), (E)−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 6
+DDI with Clarit., n = 5
+DDI with Parox., n = 4 (j)
+0 10 20 30 40 50 60
+IM (AS=0.5), (E)−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 4
+DDI with Clarit., n = 4
+DDI with Parox., n = 4 (k)
+0 10 20 30 40 50 60
+NM (AS=2), (E)−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 3
+DDI with Clarit., n = 3
+DDI with Parox., n = 3 (l)
+0 10 20 30 40 50 60
+UM (AS=3), (E)−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 3
+DDI with Clarit., n = 3
+DDI with Parox., n = 3
+(m)
+0 2 4 6 8 10 12
+PM (AS=0), (E)−4−OH−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 6
+DDI with Clarit., n = 5
+DDI with Parox., n = 4 (n)
+0 2 4 6 8 10 12
+IM (AS=0.5), (E)−4−OH−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 4
+DDI with Clarit., n = 4
+DDI with Parox., n = 4 (o)
+0 2 4 6 8 10 12
+NM (AS=2), (E)−4−OH−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 3
+DDI with Clarit., n = 3
+DDI with Parox., n = 3 (p)
+0 2 4 6 8 10 12
+UM (AS=3), (E)−4−OH−DE−Clom
+Time [h]
+Plasma Concentration  [ng/ml]
+0 60 120 180 240
+Control, n = 3
+DDI with Clarit., n = 3
+DDI with Parox., n = 3
+1
+Figure 6. Predicted and observed plasma concentration–time proﬁles of (E)-Clom (a–d), (E)-4-OH-
+Clom (e–h), ( E)-DE-Clom (i–l) and ( E)-4-OH-DE-Clom (m–p) for DD(G)I scenarios in PM (ﬁrst
+column), IM (only AS = 0.5 shown; second column), NM (third column) and UM (last column).
+Grey dashed lines depict the predicted geometric mean concentration–time proﬁles in absence of
+clarithromycin and paroxetine (control); turquoise solid lines represent the predicted geometric
+mean proﬁles in the presence of paroxetine; and pink solid lines represent the predicted geometric
+mean proﬁles in the presence of clarithromycin (DD(G)I). Colored ribbons show the corresponding
+geometric standard deviation of the population simulations (n = 1000). Mean observed data are shown
+as symbols with the corresponding standard deviation. Linear and semilogarithmic predicted and
+observed plasma concentration–time proﬁles of all AS are shown in Section S4.2 of the supplementary
+document. For better visibility, DD(G)I scenarios were plotted with a time offset with t = 0 at the ﬁrst
+dose of the perpetrator drug. AS, CYP2D6 activity score; Clarit., Clarithromycin; DD(G)I, drug–drug
+
+--- Page 11 ---
+Pharmaceutics 2022, 14, 2604 11 of 20
+and drug–drug–gene interactions; ( E)-4-OH-Clom, ( E)-4-hydroxyclomiphene; ( E)-4-OH-DE-
+Clom, ( E)-4-hydroxy-N-desethylclomiphene; ( E)-Clom, ( E)-clomiphene; ( E)-DE-Clom, ( E)-N-
+desethylclomiphene; IM, intermediate metabolizers; n, number of subjects; NM, normal metabolizers;
+Parox., Paroxetine; PM, poor metabolizers; UM, ultrarapid metabolizers.
+(a)
+Observed AUC [h ng ml]
+Predicted AUC [h ng ml]
+100 101 102 103 104
+100
+101
+102
+103
+104
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+●
+●
+●
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5) (b)
+Observed Cmax [ng ml]
+Predicted Cmax [ng ml]
+10−1 100 101 102
+10−1
+100
+101
+102
+●
+●
+●
+●●●
+●
+●
+●
+●
+●
+●
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+●
+●
+●
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5) (c)
+Observed Concentration [ng ml]
+Predicted Concentration [ng ml]
+10−1 100 101 102
+10−1
+100
+101
+102
+●
+●●
+●
+●
+●
+●
+●
+●
+●
+●
+●●●●●
+●
+●
+●
+●
+●
+●●●●●
+●
+●
+●
+●
+●
+●●●●●
+●
+●
+●
+●
+●
+●●●●●
+●
+●
+●
+●
+●
+●●●●●
+●
+●
+●
+●
+●
+●
+●
+●
+●●
+●
+●
+●
+●
+●●●●●
+●
+●
+●
+●
+●●
+●
+●
+●
+●
+●
+●
+●
+●
+●●●●●
+●
+●
+●
+●
+●
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+●
+●
+●
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+1
+Figure 7. Predicted versus observed AUClast (a), Cmax (b) and plasma concentrations (c) of (E)-Clom
+(circles), (E)-4-OH-Clom (triangles), (E)-DE-Clom (squares) and (E)-4-OH-DE-Clom (diamonds) for
+DD(G)I scenarios with clarithromycin and paroxetine, respectively. The black solid lines mark the
+lines of identity. Black dotted lines indicate 1.25-fold; black dashed lines indicate two-fold deviation.
+AS, CYP2D6 activity score; DD(G)I, drug–drug and drug–drug–gene interactions; (E)-4-OH-Clom,
+(E)-4-hydroxyclomiphene; ( E)-4-OH-DE-Clom, ( E)-4-hydroxy-N-desethylclomiphene; ( E)-Clom,
+(E)-clomiphene; (E)-DE-Clom, (E)-N-desethylclomiphene; IM, intermediate metabolizers; NM, nor-
+mal metabolizers, PM, poor metabolizers; UM, ultrarapid metabolizers.
+The AUClast of (E)-DE-Clom is substantially reduced in all phenotypes by values
+between ~70% and 80% (NM and IM) and ~34% (PM) during concomitant clarithromycin
+administration, demonstrating that CYP3A4 is likely the major enzyme in the forma-
+tion of ( E)-DE-Clom. During CYP3A4 inhibition, AUC last and Cmax values, as well as
+the corresponding DDGI effects for (E)-4-OH-Clom and (E)-4-OH-DE-Clom in PM, were
+overpredicted by ~2.5-fold.
+Predicted and observed AUClast and Cmax ratios of (E)-Clom, (E)-4-OH-Clom, (E)-DE-
+Clom and (E)-4-OH-DE-Clom for the DD(G)I setting are shown in Figure 8. GMFEs for the
+predicted Cmax and AUClast ratios in the DD(G)I setting were 1.50 and 1.40, respectively.
+All predicted and observed values for AUClast and Cmax, DD(G)I effect ratios as well as
+calculated MRDs and GMFEs are listed in Section S4.3 of the supplementary document.
+(a)
+Observed AUC ratios
+Predicted AUC ratios
+10−1 100 101 102
+10−1
+100
+101
+102
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+●
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+●
+●
+●
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5) (b)
+Observed Cmax ratios
+Predicted Cmax ratios
+10−2 10−1 100 101 102
+10−2
+10−1
+100
+101
+102
+●
+●
+●
+● ●●
+●
+●
+●
+●
+●
+●
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+UM (AS = 3)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+IM (AS = 1)
+●
+●
+●
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+NM (AS = 2)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+PM (AS = 0)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+IM (AS = 0.5)
+1
+Figure 8. Predicted versus observed DD(G)I AUC last (a) and Cmax (b) ratios of (E)-Clom (circles),
+(E)-4-OH-Clom (triangles), (E)-DE-Clom (squares) and (E)-4-OH-DE-Clom (diamonds). The straight
+
+--- Page 12 ---
+Pharmaceutics 2022, 14, 2604 12 of 20
+black lines mark the lines of identity; the curved black lines show the limits of the predic-
+tive measure proposed by Guest et al. with 1.25-fold variability [ 32]. Black dotted lines in-
+dicate 1.25-fold; black dashed lines indicate two-fold deviation. AS, CYP2D6 activity score;
+DD(G)I, drug–drug and drug–drug–gene interactions; (E)-4-OH-Clom, (E)-4-hydroxyclomiphene;
+(E)-4-OH-DE-Clom, (E)-4-hydroxy-N-desethylclomiphene; (E)-Clom, (E)-clomiphene; (E)-DE-Clom,
+(E)-N-desethylclomiphene; IM, intermediate metabolizers; NM, normal metabolizers, PM, poor
+metabolizers; UM, ultrarapid metabolizers.
+3.4. Contribution of Metabolic Pathways to (E)-Clom and Metabolite Disposition
+In the PBPK model simulations, (E)-Clom is fully absorbed from the gastrointestinal
+tract (fraction absorbed = 1.0); however, it undergoes a substantial ﬁrst-pass metabolism
+leading to a bioavailability of approximately 9% in UM, 11% in NM, 30% in IM (AS = 0.5)
+and 49% in PM. (E)-Clom is metabolized via three pathways to ( E)-4-OH-Clom, (E)-DE-
+Clom and (Z)-3-hydroxyclomiphene with model-calculated fm for NM of 41%, 17% and
+42%, respectively (Figure 9).
+(E)-Clom
+(E)-4-OH-DE-Clom
+(E)-4-OH-Clom
+(E)-DE-Clom
+First Pass EffectOral Dose
+Fa=100% Systemic Drug
+Metabolism
+BA=11%
+(E)-Clom
+(E)-4-OH-DE-Clom
+(E)-4-OH-Clom
+(E)-DE-Clom
+unsp. hep. CL
+(6%)
+unsp. hep. CL
+(8%)
+CYP2D6 (42%)
+CYP2D6 (28%)
+CYP2D6 (14%)
+CYP3A4 (1%)
+CYP2D6 (1%)
+Excretion
+0.23‰
+0.01‰
+0.05‰
+0.09‰
+undef. metab.
+undef. metab.undef. metab.
+undef.
+metab.
+undef.
+metab.
+undef.
+metab.
+Firefox file:///E:/proofreading/pharmaceutics-2020207/%E9%80%81%E8%BD%AC/pharmaceutics-2...
+1 of 1 11/25/2022, 10:14 AM
+Figure 9. Mass balance diagram after oral administration of 62 mg (E)-Clom citrate in CYP2D6 normal
+metabolizers (AS = 2) including fraction absorbed, bioavailability and fractions of dose excreted
+in urine for ( E)-Clom and the three implemented metabolites. Drawings by Servier, licensed un-
+der CC BY 3.0 [ 33]. BA, bioavailability; CL, clearance; CYP , cytochrome P450; ( E)-4-OH-Clom,
+(E)-4-hydroxyclomiphene; ( E)-4-OH-DE-Clom, ( E)-4-hydroxy-N-desethylclomiphene; ( E)-Clom,
+(E)-clomiphene; ( E)-DE-Clom, ( E)-N-desethylclomiphene; Fa, fraction absorbed; undef. metab.,
+undeﬁned metabolite; unsp. hep. CL, unspeciﬁc hepatic clearance.
+The metabolism of the active metabolite (E)-4-OH-Clom in NM is mediated primarily
+via CYP2D6 (69%) and, to a minor extent, via an unspeciﬁc hepatic clearance (15%). Only
+17% of ( E)-4-OH-Clom is degraded to the second active metabolite ( E)-4-OH-DE-Clom
+via CYP3A4. In addition, (E)-4-OH-DE-Clom is formed of (E)-DE-Clom via CYP2D6 (90%
+of (E)-DE-Clom elimination), while 10% of (E)-DE-Clom is metabolized via CYP2D6 and
+CYP3A4 to (E)-N,N-didesethylclomiphene. The renal excretion of (E)-Clom and its three
+metabolites can be considered negligible (0.01–0.23 ‰ ). Calculated contributions for all
+
+--- Page 13 ---
+Pharmaceutics 2022, 14, 2604 13 of 20
+implemented metabolic pathways and fractions of dose excreted in urine of (E)-Clom and
+its metabolites in PBPK model simulations for NM as well as fractions of dose excreted in
+urine are illustrated in Figure 9.
+4. Discussion
+Since the approval of clomiphene for the treatment of anovulation in women by
+the U.S. Food and Drug Administration (FDA) in the late 1960s, several efforts have
+been made to explain the inter-individual variability in clomiphene PK and drug re-
+sponse [13,14,34–36]. While early studies identiﬁed obesity, hyperandrogenemia and
+high levels of serum anti-Müllerian hormone as predictors for non-response [34,35,37–39],
+polymorphisms of CYP2D6 were additionally identiﬁed to alter drug disposition and
+response [5,14,36]. This study presents the ﬁrst ( E)-Clom PBPK model that investigates
+and characterizes the impact of CYP2D6 polymorphisms and the concomitant use of
+CYP3A4 and CYP2D6 inhibitors on the PK of (E)-Clom and its three important metabolites
+(E)-4-OH-Clom, (E)-DE-Clom and (E)-4-OH-DE-Clom.
+For this, a whole-body parent–metabolite PBPK model of ( E)-Clom has been suc-
+cessfully built and evaluated, predicting plasma concentration–time proﬁles for various
+CYP2D6 AS in DGI and DD(G)I scenarios. The predicted DGI and DD(G)I effects on the PK
+of (E)-Clom and its active metabolites were in good agreement with the effects observed in
+a pharmacokinetic panel study. Despite the complex nature of the disposition of (E)-Clom
+and its metabolites, the PBPK model could capture and quantify the contribution of the
+different metabolic pathways. The developed model described and predicted plasma
+proﬁles of the training and test dataset for the DGI setting with GMFEs of 1.43 and 1.41
+for predictions of AUC last and Cmax, respectively. GMFEs in the DD(G)I settings with
+clarithromycin and paroxetine were 1.30 and 1.40 for predictions of AUC last and Cmax,
+respectively, highlighting the good descriptive and predictive model performance.
+DGI predictions for IM and UM populations were based on in vitro–in vivo extrapola-
+tion of CYP2D6 activity. Here, the application of AS-speciﬁc kcat values based on estimated
+in vivo NM-kcat and published in vitro information on differences in metabolic activity
+between CYP2D6 AS led to successful predictions of observed plasma concentrations and
+DGI effect ratios. The predicted DGI effects of CYP2D6 polymorphisms on the AUC of the
+four modeled compounds ranged from a ~60-fold increase ((E)-DE-Clom in PM vs. NM) to
+a ~70% decrease ((E)-4-OH-DE-Clom in PM vs. NM).
+The observed DGI AUClast effect ratio for (E)-Clom in IM (AS = 1) was ~1 representing
+“no effect”, while the model predicted effect ratio was about 1.7, suggesting a ~70% increase
+in AUC from NM to IM (AS = 1), which seems reasonable due to the strong CYP2D6
+involvement in (E)-Clom degradation. The corresponding predicted effect on (E)-4-OH-DE-
+Clom exposure (~1.9) was also higher than the effect observed (~0.8). Similarly, DGI AUClast
+effect ratios for IM (AS = 0.75) were higher than the corresponding effect ratios observed
+for (E)-Clom and its metabolites. Several genetic and non-genetic factors in addition to
+the CYP2D6 genotype have previously been described to affect CYP2D6 activity in vivo,
+resulting in substantial interindividual variability in the PK of CYP2D6 substrates [5,40,41].
+Here, the pharmacokinetic panel study might lack the required power to reliably predict the
+low observed mean effect ratios for IM (AS =1 and AS = 0.75) individuals (n = 2 and n =1,
+respectively). Thus, additional studies with an increased number of CYP2D6 genotyped
+individuals would be helpful to further evaluate these prediction scenarios.
+The underprediction of ( E)-4-OH-Clom AUC last DGI effects in IM (AS = 0.5) and
+UM populations based on the in vitro–in vivo extrapolation of CYP2D6 activity could
+hint towards a stronger involvement of CYP2D6 in the metabolism of (E)-4-OH-Clom or
+indicate lower CYP2D6 kcat values in IM and higher values in UM than was extrapolated
+from in vitro. Moreover, the relative importance of other enzymes for pathways mediated
+by CYP2D6 increases for lower CYP2D6 AS. Consequently, the impact of variability in
+activity for alternative pathways (e.g., due to polymorphisms in CYP2B6) increases [41,42].
+Notably, only a small number of participants (n = 3) in the pharmacokinetic panel study
+
+--- Page 14 ---
+Pharmaceutics 2022, 14, 2604 14 of 20
+were assigned to the IM (AS = 0.5) group and were genotyped for CYP2D6 only. Hence, as
+a result of the underprediction (IM (AS = 0.5)) and overprediction (UM) of (E)-4-OH-Clom
+exposure, respectively, DD(G)I model predictions for this metabolite should be interpreted
+carefully in these populations.
+Since (E)-Clom is primarily metabolized via CYP2D6 (fm of ~86% according to model
+simulations) PM showed the highest exposure for the parent compound (AUClast, (E)-Clom
+order: PM > IM > NM > UM). Additionally, as (E)-4-OH-DE-Clom is primarily formed via
+CYP2D6-dependent pathways, PM showed the lowest AUClast for the active metabolite.
+However, the complex metabolic network with additional involvement of other CYP
+enzymes and contribution of multiple CYP2D6-dependent pathways resulted in a different
+order for (E)-4-OH-DE-Clom AUC values compared with (E)-Clom. Here, the AUClast of
+(E)-4-OH-DE-Clom was highest in IM (AS = 0.5), while it was lowest for PM and second-
+lowest for UM, proposing a contribution of CYP2D6 not only in the formation but also in
+the degradation of (E)-4-OH-DE-Clom. This is supported by model simulations, where
+the integration of a CYP2D6 metabolic route for (E)-4-OH-Clom and (E)-4-OH-DE-Clom
+degradation [6,28] was crucial for successful predictions of the respective plasma proﬁles.
+The involvement of CYP2D6 in the degradation of the active metabolites might also explain
+ﬁndings from a study by Ji et al., where all nine study participants with IM phenotype
+responded to clomiphene therapy, whereas 30% of NM were non-responders [14].
+For the investigated clarithromycin DD(G)I scenario, ( E)-Clom exposure increased
+by only ~15% for NM compared with the control scenario without CYP3A4 inhibition. In
+contrast, for PM, (E)-Clom exposure increased ~2.4-fold, which was successfully predicted
+by the PBPK model. The increase in ( E)-Clom AUClast, however, also led to a model-
+predicted increase in (E)-4-OH-Clom AUClast (~2.8-fold) and consequently to an increase
+in (E)-4-OH-DE-Clom AUClast (~1.6-fold) for PM. This elevation was not observed in the
+available clinical data (effect ratio ~1.3-fold and ~0.6-fold, respectively). These differences
+between observation and prediction might be attributed to a saturated CYP2B6 metabolism
+from (E)-Clom to ( E)-4-OH-Clom in vivo that was not reﬂected in the PBPK model or
+to non-implemented alternative metabolic pathways that are active in scenarios of low
+CYP3A4 and CYP2D6 activity.
+The underprediction of paroxetine DDGI effects on (E)-4-OH-Clom AUClast in the IM
+(AS = 0.5) and UM population supports the aforementioned hint towards lower CYP2D6
+kcat values in IM and higher values in UM or a stronger involvement of CYP2D6 in the
+metabolism of (E)-4-OH-Clom than was extrapolated from in vitro.
+Many different CYP enzymes are involved in the metabolic pathways of ( E)-Clom
+and its metabolites [5,28]; therefore, the implementation of biotransformation generally
+focused on main CYP enzymes. However, of note, the implementation of CYP2D6 as an
+additional enzyme, complementing CYP3A4 in the formation of (E)-DE-Clom [43], led to a
+substantial improvement in the prediction of clarithromycin DD(G)I scenarios, preventing
+an underprediction of AUClast values for (E)-DE-Clom. Here, CYP2D6 was incorporated
+with a ~20% contribution to the formation of the desethyl metabolite [43].
+In contrast, the initial assumption of a CYP3A4-mediated desethylation of (E)-4-OH-
+DE-Clom (as for (E)-4-OH-Clom, cf. Figure 9) was rejected, since this implemented process
+led to a consistent overprediction of ( E)-4-OH-DE-Clom AUClast in the clarithromycin
+DD(G)I scenarios for all phenotypes. Instead, the metabolic pathway was replaced by an
+unspeciﬁc hepatic clearance process representing glucuronidation, sulfation and potential
+other metabolic processes of (E)-4-OH-DE-Clom as suggested by Kröner [6].
+PBPK modeling was also leveraged to gain insights into the PK of ( E)-Clom and to
+investigate contributions of the different metabolic pathways for (E)-Clom and its metabo-
+lites. According to model simulations in NM, about 22% of the administered (E)-Clom dose
+is eventually metabolized to the metabolite with the highest target afﬁnity ((E)-4-OH-DE-
+Clom [28]), mainly via the (E)-DE-Clom-pathway (~69%) and ~31% via the (E)-4-OH-Clom
+pathway. This is of note, as only ~17% of (E)-Clom is initially metabolized to (E)-DE-Clom,
+while ~41% is metabolized to (E)-4-OH-Clom. However, ~90% of (E)-DE-Clom metabolism
+
+--- Page 15 ---
+Pharmaceutics 2022, 14, 2604 15 of 20
+results in (E)-4-OH-DE-Clom formation (vs. only ~17% of ( E)-4-OH-Clom metabolism),
+eventually representing the main pathway of (E)-4-OH-DE-Clom formation according to
+model simulations.
+Clomiphene is typically administered as a racemic mixture of ( E)- and ( Z)-Clom
+(62:38) [22]. Both isomers show highly distinct pharmacokinetic characteristics and also
+differ in afﬁnity to the target receptor [22,28]. In contrast to (Z)-Clom, (E)-Clom undergoes
+an extensive ﬁrst-pass metabolism resulting in a lower bioavailability [ 44]. The model
+predicted bioavailability for (E)-Clom in NM was ~11%, which is in congruence with the
+low bioavailability of ~6.3% for the (E)-isomer calculated from the reported AUC0-24h after
+oral [21] and intravenous application of 50 mg clomiphene citrate [45]. While the calculated
+value from the literature is based on an intravenous study with a small number of study
+participants (n = 2) [45], a low bioavailability can be supported with the developed PBPK
+model. The model calculated bioavailabilities in PM, IM (AS = 0.5, AS = 0.75, AS = 1) and
+UM were 49%, 30%, 27%, 18% and 9%, respectively.
+In the pharmacokinetic panel study, renal excretion of the parent compound (E)-Clom
+and the three modeled metabolites was quantiﬁed and showed negligible overall contribu-
+tion to the respective compound elimination. The PBPK model was able to quantify this
+small contribution of renal excretion for the four investigated compounds. The respective
+simulated fractions of dose excreted in urine for NM were calculated to be 0.01‰ , 0.09‰ ,
+0.05‰ and 0.23‰ , for (E)-Clom, (E)-4-OH-Clom, (E)-DE-Clom and (E)-4-OH-DE-Clom,
+respectively. This is in concordance with recent studies, where unchanged (E)-Clom and
+unconjugated metabolites could only be detected in small amounts, or not at all in urine
+samples [46,47].
+The pharmacokinetic panel study was conducted in a cross-over design [28]. One limi-
+tation of this work is the small number of participants in the panel study (n = 20), with only
+one to six individuals per AS group available for model development. Additionally, from
+the PM group, one participant dropped out of the clinical trial during the clarithromycin
+DDGI scenario and two participants during the paroxetine DDGI scenario. In the case of
+the IM (AS = 0.75) group, no data for the DDGI scenarios were available due to drop-out.
+When additional pharmacokinetic data become available, the PBPK model can be
+further evaluated according to the “learn–conﬁrm–reﬁne” principle [48,49] to be used for
+further model applications. Moreover, the presented parent–metabolite PBPK model of
+(E)-Clom provides a basis for future investigations of different covariates (e.g., body mass
+index), individual CYP2D6 genotypes and the concomitant use of additional perpetrator
+drugs inﬂuencing the PK of ( E)-Clom and its metabolites. The evaluated model can be
+leveraged to simulate plasma concentration–time proﬁles and investigate the exposure
+of (E)-Clom and its active metabolites in as-yet unexplored DD(G)I scenarios with the
+concomitant administration of moderate and weak CYP enzyme inhibitors as well as CYP
+enzyme inducers (e.g., carbamazepine [15]). Here, future clinical investigations of DD(G)I
+scenarios with concomitant use of ( E)-Clom and CYP enzyme inducers are required for
+evaluation of such model predictions with clinically observed data. For the translation
+of exposure differences into dose recommendations, studies quantifying the efﬁcacy- and
+safety-related contributions of (E)-Clom and its metabolites would be of high interest.
+5. Conclusions
+A whole-body parent–metabolite PBPK model of (E)-Clom including the metabolites
+(E)-4-OH-Clom, (E)-DE-Clom and (E)-4-OH-DE-Clom was successfully developed. The
+model predicted plasma concentration–time proﬁles of (E)-Clom and its metabolites for
+CYP2D6 DGI, as well as CYP2D6 and CYP3A4 DDI and DDGI scenarios in six different
+CYP2D6 AS groups. For this, an in vitro–in vivo extrapolation approach to obtain CYP2D6
+kcat values for different AS was successfully integrated to predict plasma proﬁles for
+IM (AS = 0.5, AS = 0.75, AS = 1) and UM populations. Furthermore, the model was
+applied to investigate the contribution of metabolic pathways to the elimination of (E)-Clom
+and its metabolites. The developed PBPK model will be made publicly available (http:
+
+--- Page 16 ---
+Pharmaceutics 2022, 14, 2604 16 of 20
+//models.clinicalpharmacy.me/) and can be further leveraged to investigate the PK of
+(E)-Clom and its metabolites for various DD(G)I scenarios.
+Supplementary Materials: The following supporting information can be downloaded at: https:
+//www.mdpi.com/article/10.3390/pharmaceutics14122604/s1, Figure S1: Predicted and observed
+plasma concentration-time proﬁles (linear scale) of (E)-Clom (a–f), (E)-4-OH-Clom (g–l), (E)-DE-Clom
+(m–r) and (E)-4-OH-DE-Clom (s–x) for DGI scenarios; Figure S2: Predicted and observed plasma
+concentration-time proﬁles (semilogarithmic scale) of (E)-Clom (a–f), (E)-4-OH-Clom (g–l), (E)-DE-
+Clom (m–r) and (E)-4-OH-DE-Clom (s–x) for DGI scenarios; Figure S3: Predicted versus observed
+AUClast (a), Cmax (b) and plasma concentrations (c) of (E)-Clom (circles), (E)-4-OH-Clom (triangles),
+(E)-DE-Clom (squares) and (E)-4-OH-DE-Clom (diamonds) in PM, IM, NM and UM (DGI scenarios);
+Figure S4: Predicted versus observed DGI AUClast (a) and Cmax (b) ratios of (E)-Clom (circles), (E)-4-
+OH-Clom (tri-angles), (E)-DE-Clom (squares) and (E)-4-OH-DE-Clom (diamonds) in PM, IM and UM;
+Figure S5: Predicted and observed renal excretion proﬁles (linear scale) of (E)-Clom (a–f), (E)-4-OH-
+Clom (g–l), (E)-DE-Clom (m–r) and (E)-4-OH-DE-Clom (s–x) for DGI scenarios; Figure S6: Predicted
+and observed plasma concentration-time proﬁles (linear scale) of digitized studies from literature after
+single (a,b) and multiple (c–f) dosing; Figure S7: Predicted and observed plasma concentration-time
+proﬁles (semilogarithmic scale) of digitized studies from literature after single (a,b) and multiple (c–f)
+dosing; Figure S8: Predicted versus observed (a) AUClast, (b) Cmax and (c) plasma concentrations
+of (E)-Clom; Figure S9: Predicted and observed plasma concentration-time proﬁles (linear scale) of
+(E)-Clom (a–e), (E)-4-OH-Clom (f–j), (E)-DE-Clom (k–o) and (E)-4-OH-DE-Clom (p–t) for DD(G)I
+scenarios in PM, IM, NM and UM; Figure S10: Predicted and observed plasma concentration-time
+proﬁles (semilogarithmic scale) of (E)-Clom (a–e), (E)-4-OH-Clom (f–j), (E)-DE-Clom (k–o) and (E)-
+4-OH-DE-Clom (p–t) for DD(G)I scenar-ios in PM, IM, NM and UM; Figure S11: Predicted versus
+observed AUClast (a), Cmax (b) and plasma concentrations (c) of (E)-Clom (circles), (E)-4-OH-Clom
+(triangles), (E)-DE-Clom (squares) and (E)-4-OH-DE-Clom (diamonds) for DD(G)I scenarios with
+clarithromycin and paroxetine, respectively in PM, IM, NM and UM; Figure S12: Predicted versus
+observed DD(G)I AUClast (a) and Cmax (b) ratios of (E)-Clom (circles), (E)-4-OH-Clom (triangles),
+(E)-DE-Clom (squares) and ( E)-4-OH-DE-Clom (diamonds) in PM, IM, NM and UM; Figure S13:
+Predicted and observed renal excretion proﬁles (linear scale) of ( E)-Clom (a–e), ( E)-4-OH-Clom
+(f–j), (E)-DE-Clom (k–o) and (E)-4-OH-DE-Clom (p–t) for DD(G)I scenarios in PM, IM, NM and UM;
+Figure S14: Sensitivity analysis of the PBPK model for (E)-Clom, (E)-4-OH-Clom, (E)-DE-Clom and
+(E)-4-OH-DE-Clom; Figure S15: Molecular structures of (E)-Clom (a) and its metabolites (E)-DE-Clom
+(b), (E)-4-OH-Clom (c) and (E)-4-OH-DE-Clom (d); Table S1: Optimized CYP2D6 kcat values for each
+study; Table S2: Overview of clinical study data from literature used for model evaluation; Table
+S3: System-dependent parameters and expression of relevant enzymes; Table S4: Drug-dependent
+parameters for (E)-clomiphene; Table S5: Drug-dependent parameters for (E)-N-desethylclomiphene;
+Table S6: Drug-dependent parameters for ( E)-4-hydroxyclomiphene; Table S7: Drug-dependent
+parameters for (E)-4-hydroxy-N-desethyl-clomiphene; Table S8: Employed in vitro scaling factors
+(IVSFs) for individual CYP2D6 activity scores; Table S9: Mean relative deviation (MRD) values of
+DGI plasma concentration predictions; Table S10: Mean relative deviation (MRD) values of DD(G)I
+plasma concentration predictions; Table S11: Geometric Mean Fold Error (GMFE) of AUClast and
+Cmax DGI Predictions; Table S12: Geometric Mean Fold Error (GMFE) of DGI AUC last and Cmax
+ratio; Table S13: Geometric Mean Fold Error (GMFE) of AUClast and Cmax DD(G)I Predictions; Table
+S14: Geometric Mean Fold Error (GMFE) of DD(G)I AUClast and Cmax ratios. References [50–80] are
+cited in the Supplementary Materials.
+Author Contributions: Conceptualization, C.K., L.K., R.K., T.E.M., M.S. and T.L.; Data curation, C.K.;
+Formal analysis, C.K., S.R. and D.S.; Funding acquisition, M.S. and T.L.; Investigation, C.K., L.K., B.G.,
+P .K., S.I., R.K., E.S. and T.E.M.; Methodology, C.K., L.K., S.R., D.S., B.G., P .K., E.S. and T.E.M.; Project
+administration, T.E.M., M.S. and T.L.; Resources, M.S. and T.L.; Software, C.K. and D.S.; Supervision,
+T.E.M., M.S. and T.L.; Validation, C.K., L.K., D.S., T.E.M., M.S. and T.L.; Visualization, C.K. and L.K.;
+Writing—original draft, C.K. and T.L.; Writing—review and editing, C.K., L.K., S.R., D.S., B.G., P .K.,
+S.I., R.K., E.S., T.E.M., M.S. and T.L. All authors have read and agreed to the published version of
+the manuscript.
+
+--- Page 17 ---
+Pharmaceutics 2022, 14, 2604 17 of 20
+Funding: This research was funded by the Robert Bosch Stiftung, Stuttgart, Germany, the European
+Commission Horizon 2020 UPGx grant 668353 and the German Federal Ministry of Education and
+Research (BMBF) grant 031L0188D “GUIDE-IBD”.
+Institutional Review Board Statement: The pharmacokinetic panel study (EudraCT-Nr.: 2009-
+014531-20, ClinicalTrails.gov: NCT01289756) was conducted in accordance with the Declaration
+of Helsinki, and approved by the Ethics Committee of the University of Tübingen (408/2009AMG1)
+and the German Federal Institute for Drugs and Medical Devices (BfArM: 4035694).
+Informed Consent Statement: Informed consent was obtained from all subjects involved in the study.
+Data Availability Statement: The developed PBPK model will be made publicly available (http:
+//models.clinicalpharmacy.me/).
+Conﬂicts of Interest: The authors declare no conﬂict of interest.
+References
+1. Legro, R.S.; Barnhart, H.X.; Schlaff, W.D.; Carr, B.R.; Diamond, M.P .; Carson, S.A.; Steinkampf, M.P .; Coutifaris, C.; McGovern,
+P .G.; Cataldo, N.A.; et al. Clomiphene, metformin, or both for infertility in the polycystic ovary syndrome.N. Engl. J. Med. 2007,
+356, 551–566. [CrossRef] [PubMed]
+2. Deswal, R.; Narwal, V .; Dang, A.; Pundir, C.S. The prevalence of polycystic ovary syndrome: A brief systematic review.J. Hum.
+Reprod. Sci. 2022, 13, 261–271. [CrossRef]
+3. Jungheim, E.S.; Odibo, A.O. Fertility treatment in women with polycystic ovary syndrome: A decision analysis of different oral
+ovulation induction agents. Fertil. Steril. 2010, 94, 2659–2664. [CrossRef] [PubMed]
+4. European Medicines Agency (2018) Assessment Report EnCyzix. Available online: https://www.ema.europa.eu/en/documents/
+assessment-report/encyzix-epar-public-assessment-report_en.pdf (accessed on 12 August 2021).
+5. Mürdter, T.E.; Kerb, R.; Turpeinen, M.; Schroth, W.; Ganchev, B.; Böhmer, G.M.; Igel, S.; Schaeffeler, E.; Zanger, U.; Brauch, H.; et al.
+Genetic polymorphism of cytochrome p450 2D6 determines oestrogen receptor activity of the major infertility drug clomiphene
+via its active metabolites. Hum. Mol. Genet. 2012, 21, 1145–1154. [CrossRef] [PubMed]
+6. Kröner, P . Hydroxylierte Metaboliten des Clomifens:In vitro und in vivo Untersuchungen zur Bildung, Aktivität und Konjugation.
+Ph.D. Thesis, Eberhard-Karls-University Tübingen, Tübingen, Germany, 2018.
+7. Dickey, R.P .; Holtkamp, D.E. Development, pharmacology and clinical experience with clomiphene citrate.Hum. Reprod. Update
+1996, 2, 483–506. [CrossRef]
+8. Garg, A.; Singh, B.; Sharma, R.; Singh, A.; Kumar, A. Selective Estrogen Receptor Modulators (SERMs): Mechanistic insights
+against microbial infections. Curr. Mol. Med. 2019, 20, 102–115. [CrossRef]
+9. Garg, A.; Singh, A.; Kumar, A. Selective estrogen receptor modulators against Gram-positive and Gram-negative bacteria: An
+experimental study. Future Microbiol. 2021, 16, 987–1001. [CrossRef]
+10. Homburg, R. Clomiphene citrate–end of an era? A mini-review. Hum. Reprod. 2005, 20, 2043–2051. [CrossRef]
+11. Rostami-Hodjegan, A.; Lennard, M.S.; Tucker, G.T.; Ledger, W.L. Monitoring plasma concentrations to individualize treatment
+with clomiphene citrate. Fertil. Steril. 2004, 81, 1187–1193. [CrossRef]
+12. Saha, L.; Kaur, S.; Saha, P .K. Pharmacotherapy of polycystic ovary syndrome—An update.Fundam. Clin. Pharmacol. 2012, 26,
+54–62. [CrossRef]
+13. Kröner, P .; Heinkele, G.; Kerb, R.; Igel, S.; Schwab, M.; Mürdter, T.E. Stereoselective quantiﬁcation of phase 1 and 2 metabolites of
+clomiphene in human plasma and urine. T alanta2021, 221, 121658. [CrossRef]
+14. Ji, M.; Kim, K.-R.; Lee, W.; Choe, W.; Chun, S.; Min, W.-K. Genetic polymorphism of CYP2D6 and clomiphene concentrations in
+infertile patients with ovulatory dysfunction treated with clomiphene citrate. J. Korean Med. Sci. 2016, 31, 310–314. [CrossRef]
+[PubMed]
+15. Fuhr, L.M.; Marok, F.Z.; Hanke, N.; Selzer, D.; Lehr, T. Pharmacokinetics of the CYP3A4 and CYP2B6 inducer carbamazepine and
+its drug-drug interaction potential: A physiologically based pharmacokinetic modeling approach. Pharmaceutics 2021, 13, 270.
+[CrossRef] [PubMed]
+16. Hanke, N.; Frechen, S.; Moj, D.; Britz, H.; Eissing, T.; Wendl, T.; Lehr, T. PBPK models for CYP3A4 and P-gp DDI prediction:
+A modeling network of rifampicin, itraconazole, clarithromycin, midazolam, alfentanil, and digoxin. CPT Pharmacomet. Syst.
+Pharmacol. 2018, 7, 647–659. [CrossRef] [PubMed]
+17. Schroth, W.; Winter, S.; Mürdter, T.; Schaeffeler, E.; Eccles, D.; Eccles, B.; Chowbay, B.; Khor, C.C.; Tfayli, A.; Zgheib, N.K.; et al.
+Improved prediction of endoxifen metabolism by CYP2D6 genotype in breast cancer patients treated with tamoxifen. Front.
+Pharmacol. 2017, 8, 582. [CrossRef]
+18. Caudle, K.E.; Sangkuhl, K.; Whirl-Carrillo, M.; Swen, J.J.; Haidar, C.E.; Klein, T.E.; Gammal, R.S.; Relling, M.V .; Scott, S.A.;
+Hertz, D.L.; et al. Standardizing CYP2D6 genotype to phenotype translation: Consensus recommendations from the clinical
+pharmacogenetics implementation consortium and dutch pharmacogenetics working group. Clin. T ransl. Sci. 2020, 13, 116–124.
+[CrossRef]
+
+--- Page 18 ---
+Pharmaceutics 2022, 14, 2604 18 of 20
+19. FDA Drug Development and Drug Interactions. Table of Substrates, Inhibitors and Inducers. Available online: https://www.fda.
+gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers (ac-
+cessed on 13 January 2022).
+20. Ganchev, B.; Heinkele, G.; Kerb, R.; Schwab, M.; Mürdter, T.E. Quantiﬁcation of clomiphene metabolite isomers in human plasma
+by rapid-resolution liquid chromatography-electrospray ionization-tandem mass spectrometry. Anal. Bioanal. Chem. 2011, 400,
+3429–3441. [CrossRef] [PubMed]
+21. Mikkelson, T.J.; Kroboth, P .D.; Cameron, W.J.; Dittert, L.W.; Chungi, V .; Manberg, P .J. Single-dose pharmacokinetics of clomiphene
+citrate in normal volunteers **Supported by a grant from Serono Laboratories, Inc., Randolph, Massachusetts. Fertil. Steril. 1986,
+46, 392–396. [CrossRef]
+22. Ratiopharm GmbH Clomifen-ratiopharm ®50 mg Tabletten (Study 1991). Available online: https://www.ratiopharm.de/
+produkte/details/praeparate/praeparatedaten/detail/pzn-3884844.html (accessed on 23 November 2021).
+23. Wiehle, R.; Cunningham, G.R.; Pitteloud, N.; Wike, J.; Hsu, K.; Fontenot, G.K.; Rosner, M.; Dwyer, A.; Podolski, J. Testosterone
+restoration by enclomiphene citrate in men with secondary hypogonadism: Pharmacodynamics and pharmacokinetics. BJU Int.
+2013, 112, 1188–1200. [CrossRef]
+24. Miller, G.D.; Moore, C.; Nair, V .; Hill, B.; Willick, S.E.; Rogol, A.D.; Eichner, D. Hypothalamic-pituitary-testicular axis effects and
+urinary detection following clomiphene administration in males. J. Clin. Endocrinol. Metab. 2019, 104, 906–914. [CrossRef]
+25. Lippert, J.; Burghaus, R.; Edginton, A.; Frechen, S.; Karlsson, M.; Kovar, A.; Lehr, T.; Milligan, P .; Nock, V .; Ramusovic, S.; et al.
+Open systems pharmacology community-an open access, open source, open science approach to modeling and simulation in
+pharmaceutical sciences. CPT Pharmacomet. Syst. Pharmacol. 2019, 8, 878–882. [CrossRef]
+26. Wojtyniak, J.-G.; Britz, H.; Selzer, D.; Schwab, M.; Lehr, T. Data digitizing: Accurate and precise data extraction for quantitative
+systems pharmacology and physiologically-based pharmacokinetic modeling. CPT Pharmacomet. Syst. Pharmacol. 2020, 9, 322–331.
+[CrossRef] [PubMed]
+27. R Core Team. R: A Language and Environment for Statistical Computing ; R Foundation for Statistical Computing: Vienna,
+Austria, 2021.
+28. Ganchev, B. Charakterisierung der Metabolischen Bioaktivierung des Clomifens unter Besonderer Berücksichtigung Genetischer
+Polymorphismen. Ph.D. Thesis, Eberhard Karls University Tübingen, Tübingen, Germany, 2014.
+29. Obach, R.S.; Walsky, R.L.; Venkatakrishnan, K. Mechanism-based inactivation of human cytochrome p450 enzymes and the
+prediction of drug-drug interactions. Drug Metab. Dispos. 2007, 35, 246–255. [CrossRef] [PubMed]
+30. Rüdesheim, S.; Selzer, D.; Mürdter, T.; Igel, S.; Kerb, R.; Schwab, M.; Lehr, T. Physiologically based pharmacokinetic modeling
+to describe the CYP2D6 activity score-dependent metabolism of paroxetine, atomoxetine and risperidone. Pharmaceutics 2022,
+14, 1734. [CrossRef] [PubMed]
+31. Open Systems Pharmacology Suite Community. Open Systems Pharmacology Suite Manual. Available online: https://raw.
+githubusercontent.com/Open-Systems-Pharmacology/OSPSuite.Documentation/master/OpenSystemsPharmacologySuite.
+pdf (accessed on 23 November 2021).
+32. Guest, E.J.; Aarons, L.; Houston, J.B.; Rostami-Hodjegan, A.; Galetin, A. Critique of the two-fold measure of prediction success for
+ratios: Application for the assessment of drug-drug interactions. Drug Metab. Dispos. 2011, 39, 170–173. [CrossRef]
+33. Les Laboratoires Servier Servier Medical Art. Available online: https://smart.servier.com/ (accessed on 12 August 2021).
+34. Kousta, E.; White, D.M.; Franks, S. Modern use of clomiphene citrate in induction of ovulation. Hum. Reprod. Update 1997, 3,
+359–365. [CrossRef]
+35. Imani, B.; Eijkemans, M.J.C.; Te Velde, E.R.; Habbema, J.D.F.; Fauser, B.C.J.M. Predictors of patients remaining anovulatory during
+clomiphene citrate induction of ovulation in normogonadotropic oligoamenorrheic infertility. J. Clin. Endocrinol. Metab. 1998, 83,
+2361–2365. [CrossRef]
+36. Kim, M.-J.; Byeon, J.-Y.; Kim, Y.-H.; Kim, S.-H.; Lee, C.-M.; Jung, E.H.; Chae, W.K.; Lee, Y.J.; Jang, C.-G.; Lee, S.-Y.; et al. Effect of
+the CYP2D6*10 allele on the pharmacokinetics of clomiphene and its active metabolites. Arch. Pharm. Res. 2018, 41, 347–353.
+[CrossRef]
+37. Ellakwa, H.E.; Sanad, Z.F.; Hamza, H.A.; Emara, M.A.; Elsayed, M.A. Predictors of patient responses to ovulation induction with
+clomiphene citrate in patients with polycystic ovary syndrome experiencing infertility. Int. J. Gynaecol. Obstet. 2016, 133, 59–63.
+[CrossRef]
+38. Mahran, A.; Abdelmeged, A.; El-Adawy, A.R.; Eissa, M.K.; Shaw, R.W.; Amer, S.A. The predictive value of circulating anti-
+Müllerian hormone in women with polycystic ovarian syndrome receiving clomiphene citrate: A prospective observational study.
+J. Clin. Endocrinol. Metab. 2013, 98, 4170–4175. [CrossRef]
+39. Amer, S.A.; Mahran, A.; Abdelmaged, A.; El-Adawy, A.R.; Eissa, M.K.; Shaw, R.W. The inﬂuence of circulating anti-Müllerian
+hormone on ovarian responsiveness to ovulation induction with gonadotrophins in women with polycystic ovarian syndrome: A
+pilot study. Reprod. Biol. Endocrinol. 2013, 11, 115. [CrossRef]
+40. Ghobadi, C.; Gregory, A.; Crewe, H.K.; Rostami-Hodjegan, A.; Lennard, M.S. CYP2D6 is primarily responsible for the metabolism
+of clomiphene. Drug Metab. Pharmacokinet. 2008, 23, 101–105. [CrossRef] [PubMed]
+41. Rüdesheim, S.; Selzer, D.; Fuhr, U.; Schwab, M.; Lehr, T. Physiologically-based pharmacokinetic modeling of dextromethorphan to
+investigate interindividual variability within CYP2D6 activity score groups. CPT Pharmacomet. Syst. Pharmacol. 2022, 11, 494–511.
+[CrossRef]
+
+--- Page 19 ---
+Pharmaceutics 2022, 14, 2604 19 of 20
+42. Gaedigk, A.; Dinh, J.C.; Jeong, H.; Prasad, B.; Leeder, J.S. Ten years’ experience with the CYP2D6 activity score: A perspective on
+future investigations to improve clinical predictions for precision therapeutics. J. Pers. Med. 2018, 8, 15. [CrossRef] [PubMed]
+43. Mazzarino, M.; Biava, M.; de la Torre, X.; Fiacco, I.; Botrè, F. Characterization of the biotransformation pathways of clomiphene,
+tamoxifen and toremifene as assessed by LC-MS/(MS) following in vitro and excretion studies. Anal. Bioanal. Chem. 2013, 405,
+5467–5487. [CrossRef] [PubMed]
+44. Hill, S.; Arutchelvam, V .; Quinton, R. Enclomiphene, an estrogen receptor antagonist for the treatment of testosterone deﬁciency
+in men. IDrugs 2009, 12, 109–119.
+45. Szutu, M.; Morgan, D.J.; McLeish, M.; Phillipou, G.; Blackman, G.L.; Cox, L.W.; Dollman, W. Pharmacokinetics of intravenous
+clomiphene isomers. Br. J. Clin. Pharmacol. 1989, 27, 639–640. [CrossRef]
+46. Mazzarino, M.; Fiacco, I.; de la Torre, X.; Botrè, F. A mass spectrometric approach for the study of the metabolism of clomiphene,
+tamoxifen and toremifene by liquid chromatography time-of-ﬂight spectroscopy. Eur. J. Mass Spectrom. 2008, 14, 171–180.
+[CrossRef]
+47. Lu, J.; He, G.; Wang, X.; Xu, Y.; Wu, Y.; Dong, Y.; He, Z.; Liu, X.; Bo, T.; Ouyang, G. Mass spectrometric identiﬁcation and
+characterization of new clomiphene metabolites in human urine by liquid chromatography-quadrupole time-of-ﬂight tandem
+mass spectrometry. J. Chromatogr. A 2012, 1243, 23–32. [CrossRef]
+48. Sheiner, L.B. Learning versus conﬁrming in clinical drug development. Clin. Pharmacol. Ther. 1997, 61, 275–291. [CrossRef]
+49. Jones, H.; Rowland-Yeo, K. Basic concepts in physiologically based pharmacokinetic modeling in drug discovery and development.
+CPT Pharmacomet. Syst. Pharmacol. 2013, 2, 63. [CrossRef] [PubMed]
+50. Van der Lee, M.; Allard, W.G.; Vossen, R.H.A.M.; Baak-Pablo, R.F.; Menafra, R.; Deiman, B.A.L.M.; Deenen, M.J.; Neven, P .;
+Johansson, I.; Gastaldello, S.; et al. Toward predicting CYP2D6-mediated variable drug response from CYP2D6 gene sequencing
+data. Sci. T ransl. Med. 2021, 13, eabf3637. [CrossRef] [PubMed]
+51. Valentin, J. Basic anatomical and physiological data for use in radiological protection: Reference values. A report of age- and
+gender-related differences in the anatomical and physiological characteristics of reference individuals. ICRP Publication 89. Ann.
+ICRP .2002, 32, 5–265.
+52. Open Systems Pharmacology Suite Community. PK-Sim ®Ontogeny Database Documentation, Version 7.3. Available on-
+line: https://github.com/Open-Systems-Pharmacology/OSPSuite.Documentation/blob/master/PK-Sim%20Ontogeny%20
+Database%20Version%207.3.pdf (accessed on 25 March 2020).
+53. National Center for Health Statistics Hyattsville. 20782 Third National Health and Nutrition Examination Survey, NHANES III
+(1988–1994). Available online: https://wwwn.cdc.gov/nchs/nhanes/nhanes3/default.aspx (accessed on 25 March 2020).
+54. Willmann, S.; Höhn, K.; Edginton, A.; Sevestre, M.; Solodenko, J.; Weiss, W.; Lippert, J.; Schmitt, W. Development of a physiology-
+based whole-body population model for assessing the inﬂuence of individual variability on the pharmacokinetics of drugs. J.
+Pharmacokinet. Pharmacodyn. 2007, 34, 401–431. [CrossRef]
+55. Rodrigues, A.D. Integrated cytochrome P450 reaction phenotyping. Attempting to bridge the gap between cDNA-expressed
+cytochromes P450 and native human liver microsomes. Biochem. Pharmacol. 1999, 57, 465–480. [CrossRef]
+56. Nishimura, M.; Naito, S. Tissue-speciﬁc mRNA Expression Proﬁles of Human ATP-binding Cassette and Solute Carrier Trans-
+porter Superfamilies. Drug Metab. Pharmacokinet. 2005, 20, 452–477. [CrossRef]
+57. Rowland Yeo, K.; Walsky, R.L.; Jamei, M.; Rostami-Hodjegan, A.; Tucker, G.T. Prediction of time-dependent CYP3A4 drug-drug
+interactions by physiologically based pharmacokinetic modelling: Impact of inactivation parameters and enzyme turnover. Eur. J.
+Pharm. Sci. 2011, 43, 160–173. [CrossRef]
+58. Greenblatt, D.J.; von Moltke, L.L.; Harmatz, J.S.; Chen, G.; Weemhoff, J.L.; Jen, C.; Kelley, C.J.; LeDuc, B.W.; Zinny, M.A. Time
+course of recovery of cytochrome p450 3A function after single doses of grapefruit juice. Clin. Pharmacol. Ther. 2003, 74, 121–129.
+[CrossRef]
+59. Tsamandouras, N.; Rostami-Hodjegan, A.; Aarons, L. Combining the ‘bottom up’ and ‘top down’ approaches in pharmacokinetic
+modelling: Fitting PBPK models to observed clinical data. Br. J. Clin. Pharmacol. 2015, 79, 48–55. [CrossRef]
+60. Austin, R.P .; Barton, P .; Cockroft, S.L.; Wenlock, M.C.; Riley, R.J. The inﬂuence of nonspeciﬁc microsomal binding on apparent
+intrinsic clearance, and its prediction from physicochemical properties. Drug Metab. Dispos. 2002, 30, 1497–1503. [CrossRef]
+61. Obach, R.S. Nonspeciﬁc binding to microsomes: Impact on scale-up of in vitro intrinsic clearance to hepatic clearance as assessed
+through examination of warfarin, imipramine, and propranolol. Drug Metab. Dispos. Biol. Fate Chem. 1997, 25, 1359–1369.
+[PubMed]
+62. Watanabe, R.; Esaki, T.; Kawashima, H.; Natsume-Kitatani, Y.; Nagao, C.; Ohashi, R.; Mizuguchi, K. Predicting Fraction Unbound
+in Human Plasma from Chemical Structure: Improved Accuracy in the Low Value Ranges. Mol. Pharm. 2018, 15, 5302–5311.
+[CrossRef] [PubMed]
+63. Siramshetty, V .B.; Grishagin, I.; Nguyễn, Ð.T.; Peryea, T.; Skovpen, Y.; Stroganov, O.; Katzel, D.; Sheils, T.; Jadhav, A.; Mathé,
+E.A.; et al. NCATS Inxight Drugs: A comprehensive and curated portal for translational research. Nucleic Acids Res. 2022, 50,
+D1307–D1316. [CrossRef] [PubMed]
+64. Developed by ChemAxon (2009), Chemicalize Was Used for Prediction of (E)-Clomiphene Properties. Available online: https:
+//chemicalize.com/ (accessed on 9 August 2021).
+65. Das, P .; Prajapati, M.; Maity, A. Study of equilibrium solubility of Clomiphene Citrate as model compound by Saturation orbital
+shake ﬂask method. J. Pharm. Adv. Res. 2020, 3, 843–847.
+
+--- Page 20 ---
+Pharmaceutics 2022, 14, 2604 20 of 20
+66. Smith, D.A.; Dalvie, D. Why do metabolites circulate? Xenobiotica 2012, 42, 107–126. [CrossRef] [PubMed]
+67. Wishart, D.S.; Knox, C.; Guo, A.C.; Shrivastava, S.; Hassanali, M.; Stothard, P .; Chang, Z.; Woolsey, J. DrugBank: A comprehe sive
+resource for in silico drug discovery and exploration. Nucleic Acids Res. 2006, 34, D668–D672. [CrossRef]
+68. Güngör, S.; Delgado-Charro, M.B.; Masini-Etévé, V .; Potts, R.O.; Guy, R.H. Transdermal ﬂux predictions for selected selective
+oestrogen receptor modulators (SERMs): Comparison with experimental results. J. Control. Release Off. J. Control. Release Soc.
+2013, 172, 601–606. [CrossRef]
+69. Schmitt, W. General approach for the calculation of tissue to plasma partition coefﬁcients. T oxicol. Vitr. Int. J. Publ. Assoc. BIBRA
+2008, 22, 457–467. [CrossRef]
+70. Kawai, R.; Lemaire, M.; Steimer, J.L.; Bruelisauer, A.; Niederberger, W.; Rowland, M. Physiologically based pharmacokinetic
+study on a cyclosporin derivative, SDZ IMM 125. J. Pharmacokinet. Biopharm. 1994, 22, 327–365. [CrossRef] [PubMed]
+71. Developed by ChemAxon (2009), Chemicalize Was Used for Prediction of (E)-N-Desethylclomiphene Properties. Available online:
+https://chemicalize.com/ (accessed on 9 August 2021).
+72. Kim, S.; Chen, J.; Cheng, T.; Gindulyte, A.; He, J.; He, S.; Li, Q.; Shoemaker, B.A.; Thiessen, P .A.; Yu, B.; et al. PubChem in 2021:
+New data content and improved web interfaces. Nucleic Acids Res. 2021, 49, D1388–D1395. [CrossRef]
+73. Rodgers, T.; Leahy, D.; Rowland, M. Physiologically based pharmacokinetic modeling 1: Predicting the tissue distribution of
+moderate-to-strong bases. J. Pharm. Sci. 2005, 94, 1259–1276. [CrossRef] [PubMed]
+74. Rodgers, T.; Rowland, M. Physiologically based pharmacokinetic modelling 2: Predicting the tissue distribution of acids, very
+weak bases, neutrals and zwitterions. J. Pharm. Sci. 2006, 95, 1238–1257. [CrossRef] [PubMed]
+75. Developed by ChemAxon (2009), Chemicalize Was Used for Prediction of (E)-4-Hydroxyclomiphene Properties. Available online:
+https://chemicalize.com/ (accessed on 9 August 2021).
+76. Berezhkovskiy, L.M. Volume of distribution at steady state for a linear pharmacokinetic system with peripheral elimination.
+J. Pharm. Sci. 2004, 93, 1628–1640. [CrossRef]
+77. Developed by ChemAxon (2009), Chemicalize Was Used for Prediction of (E)-4-Hydroxy-N-desethylclomiphene Properties.
+Available online: https://chemicalize.com/ (accessed on 9 August 2021).
+78. T’jollyn, H.; Snoeys, J.; Vermeulen, A.; Michelet, R.; Cuyckens, F.; Mannens, G.; Van Peer, A.; Annaert, P .; Allegaert, K.; Van
+Bocxlaer, J.; et al. Physiologically Based Pharmacokinetic Predictions of Tramadol Exposure Throughout Pediatric Life: An
+Analysis of the Different Clearance Contributors with Emphasis on CYP2D6 Maturation. AAPS J. 2015, 17, 1376–1387. [CrossRef]
+79. United States Pharmacopeial Convention. United States Pharmacopeia and National Formulary (USP 29-NF 24). 2006, p. 553.
+Available online: http://www.pharmacopeia.cn/v29240/usp29nf24s0_m18490.html (accessed on 24 August 2021).
+80. Beal, S.L. Ways to ﬁt a PK model with some data below the quantiﬁcation limit. J. Pharmacokinet. Pharmacodyn. 2001, 28, 481–504.
+[CrossRef]

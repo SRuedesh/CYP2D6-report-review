@@ -1,0 +1,2651 @@
+--- Page 1 ---
+Supplementary Materials
+Physiologically Based Pharmacokinetic Modeling of
+Metoprolol Enantiomers and α-Hydroxymetoprolol
+to Describe CYP2D6 Drug-Gene Interactions
+Simeon Rüdesheim1,2, Jan-Georg Wojtyniak1,2, Dominik Selzer1, Nina Hanke1,
+Felix Mahfoud3,4, Matthias Schwab2,5,6, Thorsten Lehr1,∗
+1 Clinical Pharmacy, Saarland University, 66123 Saarbrücken, Germany;
+simeon.ruedesheim@uni-saarland.de (S.R.); jangeorg.wojtyniak@uni-saarland.de (J.-G.W.);
+dominik.selzer@uni-saarland.de (D.S.); n.hanke@mx.uni-saarland.de (N.H.)
+2 Dr. Margarete Fischer-Bosch-Institute of Clinical Pharmacology, 70376 Stuttgart, Germany;
+matthias.schwab@ikp-stuttgart.de
+3 Department of Internal Medicine III, Cardiology, Angiology, Intensive Care Medicine,
+Saarland University Medical Center and Saarland University Faculty of Medicine,
+66421 Homburg/Saar, Germany; felix.mahfoud@uks.eu
+4 Institute for Medical Engineering and Science, Massachusetts Institute of Technology,
+02139 Cambridge, MA, USA
+5 Departments of Clinical Pharmacology, Pharmacy and Biochemistry, University Tübingen,
+72076 Tübingen, Germany
+6 Cluster of Excellence iFIT (EXC2180) "Image-Guided and Functionally Instructed Tumor Therapies",
+University of Tübingen, 72076 Tübingen, Germany
+∗ Correspondence: thorsten.lehr@mx.uni-saarland.de; Tel.: +49-681-302-70255
+Received: 10 November 2020; Accepted: 5 December 2020; Published: 11 December 2020
+Funding: F.M. is supported by Deutsche Gesellschaft für Kardiologie (DGK), and Deutsche
+Forschungsgemeinschaft (SFB TRR219). M.S. was supported by by the Robert Bosch Stiftung
+(Stuttgart, Germany), the European Commission Horizon 2020 UPGx grant 668353, a grant from
+the German Federal Ministry of Education and Research (BMBF 031L0188D), and the Deutsche
+Forschungsgemeinschaft (DFG, German Research Foundation) under Germany’s Excellence
+Strategy-EXC 2180—390900677. T.L. was supported by the German Federal Ministry of Ed-
+ucation and Research (BMBF, Horizon 2020 INSPIRATION grant 643271), under the frame of
+ERACoSysMed The APC was funded by the German Research Foundation (DFG) and Saarland
+University within the funding program “Open Access Publishing”.
+Conﬂict of Interest: J.-G.W. is an employee of Boehringer Ingelheim Pharma GmbH & Co.
+KG. F.M. received scientiﬁc support and speaker honoraria from Bayer, Boehringer Ingelheim,
+Medtronic and ReCor Medical. S.R., N.H., D.S., M.S. and T.L. declare that they have no conﬂict
+of interest. The funders had no role in the design of the study; in the collection, analyses, or
+interpretation of data; in the writing of the manuscript, or in the decision to publish the results.
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 www.mdpi.com/journal/pharmaceutics
+
+--- Page 2 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 2 of 53
+Contents
+S1 Physiologically based pharmacokinetic (PBPK) modeling 4
+S1.1 PBPK model building . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+S1.1.1 PBPK model building . . . . . . . . . . . . . . . . . . . . . . . . . 4
+S1.1.2 Metoprolol formulations . . . . . . . . . . . . . . . . . . . . . . . . 5
+S1.1.3 Virtual individuals . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+S1.1.4 Virtual populations . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+S1.2 PBPK model evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+S1.2.1 PBPK model evaluation . . . . . . . . . . . . . . . . . . . . . . . . 6
+S1.2.2 PBPK model sensitivity analysis . . . . . . . . . . . . . . . . . . . 6
+S1.3 CYP2D6 DGI Modeling . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+S1.3.1 Implementation of CYP2D6 DGI . . . . . . . . . . . . . . . . . . . 7
+S1.3.2 DGI Model Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . 7
+S2 PBPK modeling of metoprolol 9
+S2.1 Metoprolol model development . . . . . . . . . . . . . . . . . . . . . . . . 9
+S2.2 Clinical studies . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+S2.3 Drug-dependent parameters: ( R)- and (S)-metoprolol . . . . . . . . . . . 13
+S2.4 Drug-dependent parameters: α-hydroxymetoprolol . . . . . . . . . . . . 14
+S2.5 Plasma proﬁles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+S2.5.1 Semilogarithmic plots . . . . . . . . . . . . . . . . . . . . . . . . . 15
+S2.5.2 Linear plots . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+S2.6 Model evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+S2.6.1 Plasma concentrations goodness-of-ﬁt plots . . . . . . . . . . . . 23
+S2.6.2 Mean relative deviation of plasma concentration predictions (meto-
+prolol, α-hydroxymetoprolol) . . . . . . . . . . . . . . . . . . . . . 25
+S2.6.3 Mean relative deviation of plasma concentration predictions (( R)-
+metoprolol, (S)-metoprolol) . . . . . . . . . . . . . . . . . . . . . . 27
+S2.6.4 AUC last and Cmax values goodness-of-ﬁt plots . . . . . . . . . . . 28
+S2.6.5 Geometric mean fold error of predicted AUC last and Cmax values
+(metoprolol, α-hydroxymetoprolol) . . . . . . . . . . . . . . . . . 31
+S2.6.6 Geometric mean fold error of predicted AUC last and Cmax values
+((R)-metoprolol, (S)-metoprolol) . . . . . . . . . . . . . . . . . . . 33
+S2.6.7 Sensitivity analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+S3 Metoprolol CYP2D6 DGI model 36
+S3.1 Metoprolol k cat values for the modeled activity scores . . . . . . . . . . . 36
+S3.2 Plasma proﬁles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+S3.2.1 Semilogarithmic plots . . . . . . . . . . . . . . . . . . . . . . . . . 37
+S3.2.2 Linear plots . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+S3.3 Model evaluation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+S3.3.1 Metoprolol CYP2D6 DGI AUC last and Cmax ratio plots . . . . . . 43
+
+--- Page 3 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 3 of 53
+S3.3.2 Geometric mean fold error of predicted metoprolol DGI AUC last
+and Cmax ratios . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+S4 System-dependent parameters 45
+S5 Abbreviations 46
+
+--- Page 4 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 4 of 53
+S1 Physiologically based pharmacokinetic
+(PBPK) modeling
+S1.1 PBPK model building
+S1.1.1 PBPK model building
+Physiologically based pharmacokinetic (PBPK) modeling and model parameter opti-
+mization (Monte Carlo algorithm) were performed using PK-Sim ® and MoBi® (Open
+Systems Pharmacology Suite 9.1). Published clinical study data were digitized with
+GetData Graph Digitizer 2.26.0.20 (©S. Fedorov) according to best practices [56]. For
+calculation of pharmacokinetic parameters and model performance metrics as well as
+generation of ﬁgures Python (version 3.7.4, Python Software Foundation, Wilmington,
+DE, USA) and Visual Studio Code (version 1.49.1, Microsoft Corporation, Redmond,
+WA, USA) were used. PBPK model building was initiated with an extensive litera-
+ture search to gather information on metoprolol absorption, distribution, metabolism
+and excretion (ADME) processes, to obtain physicochemical data and to collect clinical
+studies of intravenous and oral administration of metoprolol, in single- and multiple-
+dose regimens, performed in healthy individuals. Subsequently, plasma concentration-
+time proﬁles from the published clinical studies were digitized and split into a training
+dataset, for model building and a test dataset, for model evaluation (see Table S2.2.1
+for information on all studies). Studies for model training were selected to include dif-
+ferent routes of administration (intravenous and oral), a wide range of administered
+doses, single- and multiple-dose regimens as well as stratiﬁcation for cytochrome P450
+2D6 (CYP2D6) genotype or activity score. The training dataset was used for estima-
+tion of model input parameters which could not be obtained from literature. The ﬁnal
+model parameters for metoprolol enantiomers and α-hydroxymetoprolol are provided
+in Tables S2.3.2 and S2.4.3, respectively. The metoprolol enantiomer PBPK model was
+built in a stepwise approach; ﬁrst, appropriate quantitative structure-activity relation-
+ship (QSAR) methods to estimate the cellular permeabilities and partition coefﬁcients
+were selected by minimizing the residual sum of squares of simulations of intravenous
+metoprolol administration and their observed data. Subsequently, studies of orally ad-
+ministered metoprolol in poor metabolizers (PMs) were used to optimize parameters
+independent of CYP2D6 metabolism. Finally,(R)- and (S)-enantiomer CYP2D6 catalytic
+rate constant (kcat) values were optimized for studies of the training dataset where the
+volunteers were either normal metabolizers (NMs) or not phenotyped.
+
+--- Page 5 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 5 of 53
+S1.1.2 Metoprolol formulations
+The weibull function was implemented according to Equations S1 and S2 [28] to de-
+scribe the dissolution process for different solid metoprolol formulations.
+m = 1− exp
+(
+−(t− Tlag )β
+α
+)
+(S1)
+α = ( Td)β (S2)
+where m = fraction of dissolved drug at time t, Tlag = lag time before the onset of disso-
+lution, α = scale parameter, β = shape parameter, Td = time needed to dissolve 63% of
+the formulation.
+The ﬁnal Weibull shape parameters and Weibull time parameters (50% dissolved) for
+all solid formulations used in the metoprolol PBPK-model are given in Table S2.3.2.
+S1.1.3 Virtual individuals
+The PBPK model was built based on data from healthy individuals, using the reported
+sex, ethnicity and mean values for age, weight and height from each study protocol.
+If no demographic information was provided, the following default values were sub-
+stituted: male, European, 30 years of age, 73 kg body weight and 176 cm body height
+(characteristics from the PK-Sim® population database ([35, 49, 52]). CYP2D6 was im-
+plemented in accordance with literature, using the PK-Sim ® expression database to
+deﬁne their relative expression in the different organs of the body [38]. Details on the
+implementation of CYP2D6 are summarized in Section S4.
+S1.1.4 Virtual populations
+For population simulations, virtual populations of 100 individuals were created based
+on the population characteristics stated in the respective publication. If no informa-
+tion was provided in the publication, populations based on european male individu-
+als aged 20–50 years were assumed. Metrics were generated (depending on ethnicity)
+from one of the following databases; American: Third National Health and Nutrition
+Examination Survey (NHANES) [35] database, Asian: Tanaka model [49], European:
+International Commission on Radiological Protection (ICRP) database [52]. In the gen-
+erated virtual populations, system-dependent parameters such as weight, height, organ
+volumes, blood ﬂow rates, tissue compositions, etc. were varied by the implemented
+algorithm in PK-Sim® within the limits of the databases listed above [35, 49, 52]. Since
+study populations were grouped by their CYP2D6 activity score or phenotype, no vari-
+ability in CYP2D6 reference concentrations was assumed for population simulations.
+Reference concentrations of implemented proteins as well as their relative expression
+are provided in Section S4.
+
+--- Page 6 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 6 of 53
+S1.2 PBPK model evaluation
+S1.2.1 PBPK model evaluation
+Model evaluation was carried out with different methods based on the clinical data
+of the test dataset. The population predicted plasma concentration-time proﬁles were
+compared to the data observed in the clinical studies. Furthermore, predicted plasma
+concentration values of all studies were compared to the observed plasma concen-
+trations in goodness-of-ﬁt plots. In addition, the model performance was evaluated
+by comparison of predicted to observed area under the plasma concentration-time
+curve (AUC) from the time of the ﬁrst concentration measurement to the last time point
+of concentration measurement (AUClast) and peak plasma concentration (Cmax) values.
+As quantitative performance measures, a mean relative deviation (MRD) of the pre-
+dicted plasma concentrations for all observed and the corresponding predicted plasma
+concentrations as well as geometric mean fold errors (GMFEs) of the AUClast and Cmax
+values were calculated according to Equation S3 and Equation S4, respectively.
+MRD = 10x; x =
+√
+∑k
+i=1(log10 ˆci− log10 ci)2
+k (S3)
+where ˆci = ith predicted plasma concentration, ci = ith observed plasma concentration
+and k = number of observed values.
+GMFE = 10x; x =
+∑m
+i=1
+⏐⏐⏐log10
+(
+ˆρi
+ρi
+)⏐⏐⏐
+m (S4)
+where ˆρi = ith predicted plasma AUClast or Cmax value, ρi = ith observed plasma AUClast
+or Cmax value and m = number of studies.
+S1.2.2 PBPK model sensitivity analysis
+Sensitivity of the ﬁnal models to single parameter changes (local sensitivity analysis)
+was calculated as relative change of the AUC 0–24. Sensitivity analysis was carried out
+using a relative perturbation of 1000% (variation range 10.0, maximum number of 9
+steps). Parameters were included into the analysis if they have been optimized, if they
+are associated with optimized parameters or if they might have a strong impact due to
+calculation methods used in the model. Sensitivity to a parameter was calculated as the
+ratio of the relative change of the simulated AUC 0–24 h to the relative variation of the
+parameter according to Equation S5:
+S = ∆AUC0−24 h
+∆p × p
+AUC0−24 h
+(S5)
+where S = sensitivity of the AUC to the examined model parameter, ∆AUC0−24 h =
+change of the AUC0–24 h, AUC0−24 h = simulated AUC0–24 h with the original parameter
+value, ∆p = change of the examined parameter value, p = original parameter value.
+
+--- Page 7 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 7 of 53
+A sensitivity of +1.0 signiﬁes that a 10% increase of the examined parameter value
+causes a 10% increase of the simulated AUC 0–24 h. The results of the sensitivity anal-
+ysis are provided in Section S2.6.7
+S1.3 CYP2D6 DGI Modeling
+S1.3.1 Implementation of CYP2D6 DGI
+The model training dataset included 11 plasma concentration-time proﬁles from studies
+that reported the CYP2D6 activity scores of their study subjects, ranging from 0 (PM)
+to 3 (ultrarapid metabolizer (UM)). These studies were utilized to optimize catalytic
+rate constant relative to CYP2D6 activity score (AS)=2 (k cat, rel) values for the different
+CYP2D6 activity scores. CYP2D6 poor metabolizers (AS=0) were assumed to show
+no CYP2D6 activity (0%), whereas populations with two wildtype alleles (AS=2) were
+used as reference (100%) to calculate relative kcat values according to Equation S6:
+kcat, rel, AS=i = kcat, AS=i
+kcat, AS=2
+· 100% (S6)
+where kcat, rel = k cat relative to AS=2 for the investigated AS, kcat, AS=i = k cat for the
+investigated AS and kcat, AS=2 = kcat for AS = 2.
+The identiﬁed values for both CYP2D6 pathways and both metoprolol enantiomers
+are listed in Table S3.1.1. CYP2D6 Michaelis-Menten constant (K m) values were kept
+constant over the whole range of modeled activity scores. Since study populations
+were grouped by their CYP2D6 activity score or phenotype, no variability in CYP2D6
+reference concentrations was implemented for population simulations (see Section S4
+for details on the implementation of CYP2D6).
+S1.3.2 DGI Model Evaluation
+The drug-gene interaction (DGI) modeling performance was assessed by comparison
+of predicted versus observed plasma concentration-time proﬁles of racemic metoprolol,
+its enantiomers and α-hydroxymetoprolol (see Chapter S3). Furthermore, predicted
+DGI AUClast ratios (Equation S7) and DGI Cmax ratios (Equation S8) were evaluated.
+DGI AUC last ratio = AUClast , DGI
+AUClast , re f erence
+(S7)
+where AUClast , DGI = AUClast of variant activity score or phenotype, AUClast , re f erence =
+AUClast of AS=2 or normal metabolizer phenotype.
+DGI C max ratio = Cmax, DGI
+Cmax, re f erence
+(S8)
+
+--- Page 8 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 8 of 53
+where Cmax, DGI = Cmax of variant activity score or phenotype, Cmax, re f erence = Cmax of
+AS=2 or normal metabolizer phenotype. As a quantitative measure of the prediction
+accuracy, GMFE values of the predicted DGI AUC last ratios and DGI C max ratios were
+calculated according to Equation S4 and are given in Table S3.3.2.
+
+--- Page 9 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 9 of 53
+S2 PBPK modeling of metoprolol
+S2.1 Metoprolol model development
+Metoprolol is the most frequently administered beta-blocker in the U.S. with well over
+50 million total prescriptions per year [10]. It is used in the treatment of hypertension,
+angina pectoris, heart failure, arterial ﬁbrillation as well as acute myocardial infarction
+[36]. Metoprolol is listed by the U. S. Food and Drug Administration (FDA) as a mod-
+erately sensitive substrate for clinical drug-drug interaction (DDI) studies as it is pre-
+dominantly metabolized by CYP2D6 [51]. Metoprolol is a Biopharmaceutics Classiﬁca-
+tion System (BCS) Class I drug, characterized by high permeability and high solubility.
+After its rapid absorption, metoprolol undergoes extensive ﬁrst-pass metabolism, re-
+ducing its bioavailability (BA) to 40% in CYP2D6 NMs, whereas BA approaches 100%
+in PMs [25]. Only 12% of metoprolol are bound to plasma proteins, primarily albu-
+min [40]. O-demethylation, α-hydroxylation and N-dealkylation by CYP2D6 and, to
+lesser extents CYP2B6, CYP2C9, CYP3A4 are described as the pathways of metopro-
+lol metabolism [5, 42]. Of the major metabolites, α-hydroxymetoprolol is of particular
+clinical interest, as it is pharmacologically active, exhibiting 10% of the β1-blocking ac-
+tivity of metoprolol [8], and it is almost exclusively formed via CYP2D6 [29]. Therefore,
+α-hydroxymetoprolol/metoprolol urinary metabolic ratios are employed for CYP2D6
+phenotyping [7]. Overall, CYP2D6 is estimated to be responsible for 80% of metoprolol
+metabolism in normal metabolizers [5]. Depending on the CYP2D6 phenotype, only
+1.5–12% of orally administered metoprolol are excreted unchanged in urine [46]. Meto-
+prolol is a chiral molecule, marketed as racemic mixture of ( R)- and ( S)-metoprolol,
+even though its enantiomers differ in their pharmacodynamic and pharmacokinetic
+properties. The ( S)-enantiomer has been shown to be 33-fold more potent in block-
+ing β1-adrenoceptors in rats than the (R)-enantiomer [34]. Moreover, in UMs and NMs
+but not in PMs, the ( S)-metoprolol AUC is signiﬁcantly higher than the AUC of ( R)-
+metoprolol, showing the enantiopreference of CYP2D6 towards the ( R)-enantiomer
+[46].
+A total of 48 clinical studies of intravenous or oral administration of metoprolol were
+used in the model development process, with doses ranging from 5–200 mg metoprolol
+in single or multiple dose regimens. Of the 48 studies, nine included measurements
+of the metabolite α-hydroxymetoprolol and 16 studies included measurements of the
+metoprolol enantiomers. Details on all studies used for PBPK modeling are given in
+Table S2.2.1. The four α-hydroxymetoprolol diastereomers were modeled as one sin-
+gle compound, due to a lack of enantiomeric differentiation in the published clinical
+data. For both metoprolol enantiomers, enantioselective metabolism via CYP2D6, an
+unspeciﬁc hepatic clearance (CL) process as well as passive glomerular ﬁltration were
+implemented. Each of the metoprolol enantiomers can be metabolized via CYP2D6
+to either produce α-hydroxymetoprolol or to generate other metabolites such as O-
+
+--- Page 10 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 10 of 53
+demethylmetoprolol which were not included as separately modeled compounds. The
+metabolite α-hydroxymetoprolol is eliminated via an unspeciﬁc hepatic CL process.
+The drug-dependent model input parameters of the metoprolol enantiomers are pre-
+sented in Table S2.3.2; the drug-dependent parameters of the α-hydroxymetoprolol
+model are given in S2.4.3.
+The performance of the metoprolol model is demonstrated in semilogarithmic (Section
+S2.5.1) and linear plots (Section S2.5.2) of population simulations compared to observed
+plasma concentration-time proﬁles of all clinical studies. Furthermore, goodness-of-ﬁt
+plots comparing all predicted to their corresponding observed plasma concentrations of
+metoprolol enantiomers, racemic metoprolol and α-hydroxymetoprolol (Figures S2.6.9
+and S2.6.10) as well as MRD values for each study (see Tables S2.6.4 and S2.6.5) are
+presented. Moreover, correlation plots of predicted versus observed AUC last (Figures
+S2.6.11 and S2.6.12) and Cmax (Figures S2.6.13 and S2.6.14) values are shown, including
+calculated model GMFE values (Tables S2.6.6 and S2.6.7). Finally, a sensitivity analysis
+of a simulation of a single oral dose of 100 mg metoprolol tartrate, administered as a
+tablet in the fasted state was performed. The results of the sensitivity analysis are given
+in Section S2.6.7.
+
+--- Page 11 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 11 of 53
+S2.2 Clinical studies
+Table S2.2.1: Metoprolol study table
+Route Dose n Females Age Weight Metabolite Enantiomers CYP2D6 Dataset Reference
+[mg] [%] [years] [kg] measured measured activity
+iv (inf, 150 min, sd) 88.7 6 17 (23–29) - yes no - test Godbillon et al. 1985 [12]
+iv (inf, 10 min, sd) 50 12 0 (19–26) (60–98) no no - training Kelly et al. 1985 [23]
+iv (inf, 10 min, sd) 20 5 0 (23–28) (62–70) no no - test Johnsson et al. 1975 [22]
+iv (inf, 10 min, sd) 15 5 0 (23–28) (62–70) no no - test Johnsson et al. 1975 [22]
+iv (inf, 10 min, sd) 10 5 0 (23–28) (62–70) no no - test Johnsson et al. 1975 [22]
+iv (inf, 5 min, sd) 10 6 0 (23–28) - no no - test Regårdh et al. 1980 [42]
+iv (inf, 10 min, sd) 5 5 0 (23–28) (62–70) no no - training Regårdh et al. 1974 [41]
+iv (inf, 10 min, sd) 5 5 0 (23–28) (62–70) no no - test Johnsson et al. 1975 [22]
+po (tab, CR, daily) 200 15 27 (21–45) - no no - training Damy et al. 2004 [11]
+po (tab, sd) 200 10 0 29 (24–40) 85 no yes p-NM training Johnson et al. 1996 a [20]
+po (tab, sd) 200 10 0 29 (24–36) 82 no yes p-NM training Johnson et al. 1996 b [20]
+po (tab, CR, sd) 200 15 27 (21–45) - no yes AS=1.5* test Parker et al. 2011 [39]
+po (tab, sd) 100 4 0 - - yes no AS=2.0* test Bae et al. 2014 [3]
+po (tab, sd) 100 3 0 - - yes no AS=0.5* test Bae et al. 2014 [3]
+po (-, sd) 100 12 0 28 (21–35) 71 (62–82) no no - test Bennett et al. 1982 [4]
+po (tab, sd) 100 12 50 (22–34) - no no - test Chellingsworth et al. 1988 [9]
+po (tab, bid) 100 12 0 (23–32) - no no - test Chellingsworth et al. 1988 [9]
+po (tab, sd) 100 10 0 26 (20–36) 73 (59–96) no no p-NM test Hamelin et al. 2000 [14]
+po (tab, sd) 100 6 0 26 (20–36) 73 (59–96) no no p-PM test Hamelin et al. 2000 [14]
+po (tab, sd) 100 8 0 (20–29) - no yes g-NM test Hemeryck et al. 2000 [15]
+po (tab, sd) 100 7 43 52 (29–68) - no no - test Houtzagers et al. 1982 [16]
+po (tab, sd) 100 15 0 (19–23) - no no - test Jack et al. 1982 [18]
+*: AS calculated from genotype provided in publication, AS: CYP2D6 activity score, bid: twice daily, CR: controlled release, g-: genotyped, inf: infusion,
+iv: intravenous, NM: normal metabolizer, p-: phenotyped, PM: poor metabolizer, po: oral, sd: single dose, sol: oral solution, tab: tablet
+Values are given as arithmetic means, the range of values are given in parentheses
+
+--- Page 12 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 12 of 53
+Table S2.2.1: Metoprolol study table (continued)
+Route Dose n Females Age Weight Metabolite Enantiomers CYP2D6 Dataset Reference
+[mg] [%] [years] [kg] measured measured activity
+po (tab, sd) 100 5 0 (23–28) (62–70) no no - test Johnsson et al. 1975 [22]
+po (tab, sd) 100 16 0 25 65 no yes AS=2* training Huang et al. 1999 [17]
+po (tab, sd) 100 12 0 24 65 no yes AS=1.25* training Huang et al. 1999 [17]
+po (tab, sd) 100 12 0 24 63 no yes AS=0.5* training Huang et al. 1999 [17]
+po (tab, sd) 100 6 22 23 67 yes no AS=2* training Jin et al. 2008 [19]
+po (tab, sd) 100 7 22 23 67 yes no AS=1.25* training Jin et al. 2008 [19]
+po (tab, sd) 100 15 22 23 67 yes no AS=0.5* training Jin et al. 2008 [19]
+po (-, sd) 100 12 0 (19–26) (60–98) no no - training Kelly et al. 1985 [23]
+po (-, bid) 100 12 0 (19–26) (60–98) no no - training Kelly et al. 1985 [23]
+po (tab, sd) 100 18 0 29 (18–39) 79 (62–100) yes no g-NM test Krösser et al. 2006 [27]
+po (-, sd) 100 12 0 33 (19–55) - yes no g-NM test Krauwinkel et al. 2013 [26]
+po (tab, bid) 100 10 0 26 (20–36) 84 (66–97) no yes p-NM test Luzier et al. 1999 a [30]
+po (tab, bid) 100 10 100 25 (21–35) 62 (54–77) no yes p-NM test Luzier et al. 1999 b [30]
+po (tab, bid) 100 15 27 (21–45) - no yes AS=1.5* test Parker et al. 2011 [39]
+po (tab, CR, sd) 100 15 27 (21–45) - no yes AS=1.5* test Parker et al. 2011 [39]
+po (tab, sd) 100 12 8 28 (25–37) 76 (70–80) no yes AS=3 training Seeringer et al. 2008 [25, 46]
+po (tab, sd) 100 13 0 28 (23–34) 77 (69–81) no yes AS=2 training Seeringer et al. 2008 [25, 46]
+po (tab, sd) 100 4 0 38 (29–40) 90 (77–101) no yes AS=0 training Seeringer et al. 2008 [25, 46]
+po (tab, sd) 100 16 100 27 (18–40) 60 (49–100) no yes AS=1.5* training Sharma et al. 2005 [47]
+po (-, sd) 100 4 100 27 (18–40) 60 (49–100) no yes AS=0 training Sharma et al. 2005 [47]
+po (tab, sd) 50 5 0 (23–28) (62–70) no no - test Johnsson et al. 1975 [22]
+po (-, sd) 50 10 0 28 (18–45) 82 (63–94) no no - test Stout et al. 2011 [48]
+po (tab, CR, sd) 50 10 0 28 (18–45) 82 (63–94) no no - test Stout et al. 2011 [48]
+po (tab, sd) 50 12 0 31 78 yes no AS=1.5* test Werner et al. 2003 [54]
+po (tab, sd) 20 5 0 (23–28) (62–70) no no - test Johnsson et al. 1975 [22]
+po (sol, sd) 5 5 0 (23–28) (62–70) no no - training Regårdh et al. 1974 [41]
+*: AS calculated from genotype provided in publication, AS: CYP2D6 activity score, bid: twice daily, CR: controlled release, g-: genotyped, inf: infusion,
+iv: intravenous, NM: normal metabolizer, p-: phenotyped, PM: poor metabolizer, po: oral, sd: single dose, sol: oral solution, tab: tablet
+Values are given as arithmetic means, the range of values are given in parentheses
+
+--- Page 13 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 13 of 53
+S2.3 Drug-dependent parameters: ( R)- and (S)-metoprolol
+Table S2.3.2: (R)- and (S)-metoprolol drug-dependent parameters
+(R)-Metoprolol ( S)-Metoprolol
+Parameter Unit Value Source Literature Reference Value Source Literature Reference Description
+MW g/mol 267.36 Lit. 267.36 [24] 267.36 Lit. 267.36 [24] Molecular weight
+pKa (base) - 9.70 Lit. 9.70 [24] 9.70 Lit. 9.70 [24] Acid dissociation constant
+Solubility tart. (pH 7.4) g/ml 1.00 Lit. 1.00 [2] 1.00 Lit. 1.00 [2] Solubility
+Solubility succ. (pH 5.5) g/ml 0.16 Lit. 0.16 [6] 0.16 Lit. 0.16 [6] Solubility
+logP - 1.77 Lit. 1.77 [57] 1.77 Lit. 1.77 [57] Lipophilicity
+fu % 88 Lit. 88 [32] 88 Lit. 88 [32] Fraction unbound
+CYP2D6 Km→ αHM µmol/l 10.08 Lit. 10.08 ‡ [33] 10.75 Lit. 10.75 ‡ [33] Michaelis-Menten constant
+CYP2D6 kcatNM→ αHM 1/min 6.02 Optim. † 7.50 [33] 6.55 Optim. † 8.27 [33] Catalytic rate constant
+CYP2D6 kcatAS=2→ αHM 1/min 10.17 Optim. † - - 11.19 Optim. † - - Catalytic rate constant
+CYP2D6 Km→ ODM µmol/l 8.82 Lit. 8.82 ‡ [33] 12.43 Lit. 12.43 ‡ [33] Michaelis-Menten constant
+CYP2D6 kcatNM→ ODM 1/min 9.87 Optim. † 12.30 [33] 8.21 Optim. † 10.37 [33] Catalytic rate constant
+CYP2D6 kcatAS=2→ ODM 1/min 16.69 Optim. † - - 14.02 Optim. † - - Catalytic rate constant
+CLhep, unsp. 1/min 0.08 Optim. - - 0.09 Optim. - - Unspeciﬁc hepatic clearance
+GFR fraction - 1.00 Asm. - - 1.00 Asm. - - Filtered drug in the urine
+EHC continuous fraction - 1.00 Asm. - - 1.00 Asm. - - Bile fraction cont. released
+NR Weibull time parameter min 12.31 Optim. - [20, 23] 12.31 Optim. - [20, 23] Dissolution proﬁle time
+NR Weibull shape parameter - 0.72 Optim. - [20, 23] 0.72 Optim. - [20, 23] Dissolution proﬁle shape
+CR Weibull time parameter min 331.92 Optim. - [11] 331.92 Optim. - [11] Dissolution proﬁle time
+CR Weibull shape parameter - 1.53 Optim. - [11] 1.53 Optim. - [11] Dissolution proﬁle shape
+Partition coefﬁcients - Diverse Calc. R&R [43, 44] Diverse Calc. R&R [43, 44] Cell to plasma partitioning
+Cellular permeability cm/min 4.64E-03 Calc. PK-Sim [37] 4.64E-03 Calc. PK-Sim [37] Perm. into cellular space
+Intestinal permeability cm/min 4.14E-05 Optim. 1.12E-05 Calc. [50] 4.14E-05 Optim. 1.12E-05 Calc. [50] Transcellular intestinal perm.
+-: not available, † : all CYP2D6 kcat values were optimized in a ﬁxed ratio (kcat→ αHM:kcat→ ODM) equivalent to the ratio of reported vmax values [33].
+‡ : in vitro values corrected for binding in the assay using estimated fraction unbound to microsomal protein (fumic, estimated = 84%) [1], αHM: α-hydroxylation,
+asm.: assumed, CR: controlled release release tablet, calc.: calculated, cont.: continously, CYP2D6: cytochrome P450 2D6, EHC: enterohepatic circulation, lit.: literature,
+GFR: glomerular ﬁltration rate, NR: normal release tablet, NM: normal metabolizer, ODM: O-demethylation, optim.: optimized, PK-Sim: PK-Sim calculation method,
+R&R: Rodgers and Rowland calculation method, succ.: metoprolol succinate, tart.: metoprolol tartrate, unsp.: unspeciﬁc
+
+--- Page 14 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 14 of 53
+S2.4 Drug-dependent parameters: α-hydroxymetoprolol
+Table S2.4.3: α-hydroxymetoprolol drug-dependent parameters
+Parameter Unit Value Source Literature Reference Description
+MW g/mol 283.36 Lit. 283.36 [24] Molecular weight
+pKa (strongest basic) - 9.67 Lit. 9.67 [55] Acid dissociation constant
+pKa (strongest acidic) - 13.55 Lit. 13.55 [55] Acid dissociation constant
+Solubility g/ml 1.43 Lit. 1.43 [55] Solubility
+logP - 0.87 Optim. 0.84 [55] Lipophilicity
+fu % 63 Calc. 63 [53] Fraction unbound
+CLhep, unsp. 1/min 0.34 Optim. - - Unspeciﬁc hepatic clearance
+GFR fraction - 1.00 Asm. - - Filtered drug in the urine
+EHC continuous fraction - 1.00 Asm. - - Bile fraction cont. released
+Partition coefﬁcients - Diverse Calc. R&R [43, 44] Cell to plasma partitioning
+Cellular permeability cm/min 4.08E-04 Calc. PK-Sim [37] Perm. into the cellular space
+Intestinal permeability cm/min 1.08E-06 Calc. 1.08E-06 Calc. [50] Transcellular intestinal perm.
+-: not available, calc.: calculated, cont.: continuously, EHC: enterohepatic circulation, intest.: intestinal,
+GFR: glomerular ﬁltration rate, perm.: permeability, PK-Sim: PK-Sim calculation method,
+R&R: Rodgers and Rowland calculation method, unsp.: unspeciﬁc
+
+--- Page 15 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 15 of 53
+S2.5 Plasma proﬁles
+S2.5.1 Semilogarithmic plots
+0 2 4 6 8 10
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(a) Metoprolol tartrate - 
+iv 88.7 mg single dose
+Godbillon  1985, n=6
+metoprolol 
+-hydroxymetoprolol
+0 3 6 9 12
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+iv 50 mg single dose
+Kelly  1985, n=12
+metoprolol 
+0 2 4 6
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+iv 20 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 2 4 6
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+iv 15 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 2 4 6 8
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(e) Metoprolol tartrate - 
+iv 10 mg single dose
+Regardh  1980, n=6
+metoprolol 
+0 2 4 6
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(f) Metoprolol tartrate - 
+iv 10 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 3 6 9 12
+Time [hours]
+100
+101
+102
+Plasma concentration [ng/ml]
+(g) Metoprolol tartrate - 
+iv 5 mg single dose
+Regardh  1974, n=5
+metoprolol 
+0 2 4 6
+Time [hours]
+100
+101
+102
+Plasma concentration [ng/ml]
+(h) Metoprolol tartrate - 
+iv 5 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+Figure S2.5.1: Metoprolol plasma concentrations. Model predictions of metoprolol and
+its metabolite α-hydroxymetoprolol plasma concentration-time proﬁles of intravenous
+studies of the training and test datasets, compared to observed data (semilogarithmic
+representation). Population predictions (n=100) are shown as lines with ribbons (arith-
+metic mean± standard deviation (SD)), symbols represent the corresponding observed
+data± SD. iv: intravenous
+
+--- Page 16 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 16 of 53
+120 180 240 300
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(a) Metoprolol succinate - 
+po 200 mg multiple dose
+Damy  2004, n=13, NM
+metoprolol 
+0 6 12 18 24
+Time [hours]
+100
+101
+102
+Plasma concentration [ng/ml]
+(b) Metoprolol succinate - 
+po 100 mg single dose
+Stout  2011, n=10, NM
+metoprolol 
+0 6 12 18 24
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg single dose
+Krauwinkel  2013, n=12, NM
+metoprolol 
+-hydroxymetoprolol
+0 6 12 18 24
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 100 mg single dose
+Kroesser  2006, n=18, NM
+metoprolol 
+-hydroxymetoprolol
+0 3 6 9 12
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(e) Metoprolol tartrate - 
+po 100 mg single dose
+Kelly  1985, n=12
+metoprolol 
+140 160 180
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(f) Metoprolol tartrate - 
+po 100 mg multiple dose
+Kelly  1985, n=12
+metoprolol 
+0 2 4 6
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(g) Metoprolol tartrate - 
+po 100 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 6 12 18 24
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(h) Metoprolol tartrate - 
+po 100 mg single dose
+Jack  1982, n=15
+metoprolol 
+0 2 4 6 8
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(i) Metoprolol tartrate - 
+po 100 mg single dose
+Houtzagers  1982, n=7
+metoprolol 
+0 3 6 9 12
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(j) Metoprolol tartrate - 
+po 100 mg single dose
+Chellingsworth  1988, n=12
+metoprolol 
+140 160 180
+Time [hours]
+102
+103
+Plasma concentration [ng/ml]
+(k) Metoprolol tartrate - 
+po 100 mg multiple dose
+Chellingsworth  1988, n=12
+metoprolol 
+0 3 6 9 12
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(l) Metoprolol tartrate - 
+po 100 mg single dose
+Bennett  1982, n=12
+metoprolol 
+Figure S2.5.2: Metoprolol plasma concentrations. Model predictions of metoprolol and
+its metabolite α-hydroxymetoprolol plasma concentration-time proﬁles of oral studies
+of the training and test datasets, compared to observed data (semilogarithmic repre-
+sentation). Population predictions (n=100) are shown as lines with ribbons (arithmetic
+mean± standard deviation (SD)), symbols represent the corresponding observed data
+± SD. NM: normal metabolizer, po: oral
+
+--- Page 17 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 17 of 53
+0 6 12 18 24
+Time [hours]
+100
+101
+102
+Plasma concentration [ng/ml]
+(a) Metoprolol tartrate - 
+po 50 mg single dose
+Werner  2003, n=12, NM
+metoprolol 
+-hydroxymetoprolol
+0 3 6 9 12
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 50 mg single dose
+Stout  2011, n=10, NM
+metoprolol 
+0 3 6 9 12
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 50 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 2 4 6
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 20 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 2 4 6 8
+Time [hours]
+100
+101
+Plasma concentration [ng/ml]
+(e) Metoprolol tartrate - 
+po 5 mg single dose
+Regardh  1974, n=5
+metoprolol 
+Figure S2.5.3: Metoprolol plasma concentrations. Model predictions of metoprolol and
+its metabolite α-hydroxymetoprolol plasma concentration-time proﬁles of oral studies
+of the training and test datasets, compared to observed data (semilogarithmic repre-
+sentation). Population predictions (n=100) are shown as lines with ribbons (arithmetic
+mean± standard deviation (SD)), symbols represent the corresponding observed data
+± SD. NM: normal metabolizer, po: oral
+
+--- Page 18 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 18 of 53
+0 6 12 18 24
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(a) Metoprolol succinate - 
+po 200 mg single dose
+Parker  2011, n=15, NM
+(S)-metoprolol
+(R)-metoprolol
+0 3 6 9 12
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 200 mg single dose
+Johnson  1996 a, n=10, NM
+(S)-metoprolol
+(R)-metoprolol
+0 3 6 9 12
+Time [hours]
+101
+102
+103
+Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 200 mg single dose
+Johnson  1996 b, n=10, NM
+(S)-metoprolol
+(R)-metoprolol
+0 6 12 18 24
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 100 mg multiple dose
+Parker  2011, n=15, NM
+(S)-metoprolol
+(R)-metoprolol
+0 6 12 18 24
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(e) Metoprolol succinate - 
+po 100 mg single dose
+Parker  2011, n=15, NM
+(S)-metoprolol
+(R)-metoprolol
+80 90 100 110 120 130
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(f) Metoprolol tartrate - 
+po 100 mg multiple dose
+Luzier  1999 b, n=10, NM
+(S)-metoprolol
+(R)-metoprolol
+80 90 100 110 120 130
+Time [hours]
+100
+101
+102
+Plasma concentration [ng/ml]
+(g) Metoprolol tartrate - 
+po 100 mg multiple dose
+Luzier  1999 a, n=10, NM
+(S)-metoprolol
+(R)-metoprolol
+0 2 4 6
+Time [hours]
+101
+102
+Plasma concentration [ng/ml]
+(h) Metoprolol tartrate - 
+po 100 mg single dose
+Hemeryck  2000, n=8, NM
+(S)-metoprolol
+(R)-metoprolol
+Figure S2.5.4: Metoprolol enantiomers plasma concentrations. Model predictions of
+(R)-metoprolol and (S)-metoprolol plasma concentration-time proﬁles of oral studies of
+the training and test datasets, compared to observed data (semilogarithmic representa-
+tion). Population predictions (n=100) are shown as lines with ribbons (arithmetic mean
+± standard deviation (SD)), symbols represent the corresponding observed data± SD.
+NM: normal metabolizer, po: oral
+
+--- Page 19 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 19 of 53
+S2.5.2 Linear plots
+0 2 4 6 8 10
+Time [hours]
+0
+100
+200
+300
+400Plasma concentration [ng/ml]
+(a) Metoprolol tartrate - 
+iv 88.7 mg single dose
+Godbillon  1985, n=6
+metoprolol 
+-hydroxymetoprolol
+0 3 6 9 12
+Time [hours]
+0
+200
+400
+600
+800Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+iv 50 mg single dose
+Kelly  1985, n=12
+metoprolol 
+0 2 4 6
+Time [hours]
+0
+100
+200
+300Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+iv 20 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 2 4 6
+Time [hours]
+0
+100
+200Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+iv 15 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 2 4 6 8
+Time [hours]
+0
+50
+100
+150
+200Plasma concentration [ng/ml]
+(e) Metoprolol tartrate - 
+iv 10 mg single dose
+Regardh  1980, n=6
+metoprolol 
+0 2 4 6
+Time [hours]
+0
+50
+100
+150Plasma concentration [ng/ml]
+(f) Metoprolol tartrate - 
+iv 10 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 3 6 9 12
+Time [hours]
+0
+20
+40
+60
+80Plasma concentration [ng/ml]
+(g) Metoprolol tartrate - 
+iv 5 mg single dose
+Regardh  1974, n=5
+metoprolol 
+0 2 4 6
+Time [hours]
+0
+20
+40
+60
+80Plasma concentration [ng/ml]
+(h) Metoprolol tartrate - 
+iv 5 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+Figure S2.5.5: Metoprolol plasma concentrations. Model predictions of metoprolol and
+its metabolite α-hydroxymetoprolol plasma concentration-time proﬁles of intravenous
+studies of the training and test datasets, compared to observed data (linear representa-
+tion). Population predictions (n=100) are shown as lines with ribbons (arithmetic mean
+± standard deviation (SD)), symbols represent the corresponding observed data± SD.
+iv: intravenous
+
+--- Page 20 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 20 of 53
+120 180 240 300
+Time [hours]
+0
+50
+100
+150
+200Plasma concentration [ng/ml]
+(a) Metoprolol succinate - 
+po 200 mg multiple dose
+Damy  2004, n=13, NM
+metoprolol 
+0 6 12 18 24
+Time [hours]
+0
+20
+40Plasma concentration [ng/ml]
+(b) Metoprolol succinate - 
+po 100 mg single dose
+Stout  2011, n=10, NM
+metoprolol 
+0 6 12 18 24
+Time [hours]
+0
+50
+100
+150
+200Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg single dose
+Krauwinkel  2013, n=12, NM
+metoprolol 
+-hydroxymetoprolol
+0 6 12 18 24
+Time [hours]
+0
+50
+100
+150
+200Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 100 mg single dose
+Kroesser  2006, n=18, NM
+metoprolol 
+-hydroxymetoprolol
+0 3 6 9 12
+Time [hours]
+0
+100
+200Plasma concentration [ng/ml]
+(e) Metoprolol tartrate - 
+po 100 mg single dose
+Kelly  1985, n=12
+metoprolol 
+140 160 180
+Time [hours]
+0
+100
+200
+300Plasma concentration [ng/ml]
+(f) Metoprolol tartrate - 
+po 100 mg multiple dose
+Kelly  1985, n=12
+metoprolol 
+0 2 4 6
+Time [hours]
+0
+50
+100
+150
+200Plasma concentration [ng/ml]
+(g) Metoprolol tartrate - 
+po 100 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 6 12 18 24
+Time [hours]
+0
+100
+200Plasma concentration [ng/ml]
+(h) Metoprolol tartrate - 
+po 100 mg single dose
+Jack  1982, n=15
+metoprolol 
+0 2 4 6 8
+Time [hours]
+0
+100
+200Plasma concentration [ng/ml]
+(i) Metoprolol tartrate - 
+po 100 mg single dose
+Houtzagers  1982, n=7
+metoprolol 
+0 3 6 9 12
+Time [hours]
+0
+100
+200
+300Plasma concentration [ng/ml]
+(j) Metoprolol tartrate - 
+po 100 mg single dose
+Chellingsworth  1988, n=12
+metoprolol 
+140 160 180
+Time [hours]
+0
+100
+200
+300Plasma concentration [ng/ml]
+(k) Metoprolol tartrate - 
+po 100 mg multiple dose
+Chellingsworth  1988, n=12
+metoprolol 
+0 3 6 9 12
+Time [hours]
+0
+50
+100
+150
+200Plasma concentration [ng/ml]
+(l) Metoprolol tartrate - 
+po 100 mg single dose
+Bennett  1982, n=12
+metoprolol 
+Figure S2.5.6: Metoprolol plasma concentrations. Model predictions of metoprolol and
+its metabolite α-hydroxymetoprolol plasma concentration-time proﬁles of oral studies
+of the training and test datasets, compared to observed data (linear representation).
+Population predictions (n=100) are shown as lines with ribbons (arithmetic mean ±
+standard deviation (SD)), symbols represent the corresponding observed data ± SD.
+NM: normal metabolizer, po: oral
+
+--- Page 21 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 21 of 53
+0 6 12 18 24
+Time [hours]
+0
+25
+50
+75
+100Plasma concentration [ng/ml]
+(a) Metoprolol tartrate - 
+po 50 mg single dose
+Werner  2003, n=12, NM
+metoprolol 
+-hydroxymetoprolol
+0 3 6 9 12
+Time [hours]
+0
+25
+50
+75
+100Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 50 mg single dose
+Stout  2011, n=10, NM
+metoprolol 
+0 3 6 9 12
+Time [hours]
+0
+25
+50
+75
+100Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 50 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 2 4 6
+Time [hours]
+0
+10
+20
+30Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 20 mg single dose
+Johnsson  1975, n=5
+metoprolol 
+0 2 4 6 8
+Time [hours]
+0
+5
+10Plasma concentration [ng/ml]
+(e) Metoprolol tartrate - 
+po 5 mg single dose
+Regardh  1974, n=5
+metoprolol 
+Figure S2.5.7: Metoprolol plasma concentrations. Model predictions of metoprolol and
+its metabolite α-hydroxymetoprolol plasma concentration-time proﬁles of oral studies
+of the training and test datasets, compared to observed data (linear representation).
+Population predictions (n=100) are shown as lines with ribbons (arithmetic mean ±
+standard deviation (SD)), symbols represent the corresponding observed data ± SD.
+NM: normal metabolizer, po: oral
+
+--- Page 22 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 22 of 53
+0 6 12 18 24
+Time [hours]
+0
+20
+40
+60
+80Plasma concentration [ng/ml]
+(a) Metoprolol succinate - 
+po 200 mg single dose
+Parker  2011, n=15, NM
+(S)-metoprolol
+(R)-metoprolol
+0 3 6 9 12
+Time [hours]
+0
+50
+100
+150
+200Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 200 mg single dose
+Johnson  1996 a, n=10, NM
+(S)-metoprolol
+(R)-metoprolol
+0 3 6 9 12
+Time [hours]
+0
+50
+100
+150
+200Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 200 mg single dose
+Johnson  1996 b, n=10, NM
+(S)-metoprolol
+(R)-metoprolol
+0 6 12 18 24
+Time [hours]
+0
+50
+100
+150
+200Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 100 mg multiple dose
+Parker  2011, n=15, NM
+(S)-metoprolol
+(R)-metoprolol
+0 6 12 18 24
+Time [hours]
+0
+10
+20
+30Plasma concentration [ng/ml]
+(e) Metoprolol succinate - 
+po 100 mg single dose
+Parker  2011, n=15, NM
+(S)-metoprolol
+(R)-metoprolol
+80 90 100 110 120 130
+Time [hours]
+0
+50
+100
+150
+200Plasma concentration [ng/ml]
+(f) Metoprolol tartrate - 
+po 100 mg multiple dose
+Luzier  1999 b, n=10, NM
+(S)-metoprolol
+(R)-metoprolol
+80 90 100 110 120 130
+Time [hours]
+0
+50
+100
+150Plasma concentration [ng/ml]
+(g) Metoprolol tartrate - 
+po 100 mg multiple dose
+Luzier  1999 a, n=10, NM
+(S)-metoprolol
+(R)-metoprolol
+0 2 4 6
+Time [hours]
+0
+50
+100
+150Plasma concentration [ng/ml]
+(h) Metoprolol tartrate - 
+po 100 mg single dose
+Hemeryck  2000, n=8, NM
+(S)-metoprolol
+(R)-metoprolol
+Figure S2.5.8: Metoprolol enantiomers plasma concentrations. Model predictions of
+(R)-metoprolol and (S)-metoprolol plasma concentration-time proﬁles of oral studies
+of the training and test datasets, compared to observed data (linear representation).
+Population predictions (n=100) are shown as lines with ribbons (arithmetic mean ±
+standard deviation (SD)), symbols represent the corresponding observed data ± SD.
+NM: normal metabolizer, po: oral
+
+--- Page 23 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 23 of 53
+S2.6 Model evaluation
+S2.6.1 Plasma concentrations goodness-of-ﬁt plots
+100 101 102
+Observed plasma concentrations [ng/ml]
+100
+101
+102
+Predicted plasma concentrations [ng/ml]
+(a) GOF plot - plasma concentrations 
+ metoprolol 
+Kelly 1985, 50 mg
+Kelly 1985, 100 mg
+Kelly 1985, 100 mg
+Regardh 1974, 5 mg
+Regardh 1974, 5 mg
+Regardh 1980, 10 mg
+Godbillon 1985, 88.7 mg
+Johnsson 1975, 5 mg
+Johnsson 1975, 10 mg
+Johnsson 1975, 15 mg
+Johnsson 1975, 20 mg
+Johnsson 1975, 20 mg
+Johnsson 1975, 50 mg
+Johnsson 1975, 100 mg
+Chellingsworth 1988, 100 mg
+Chellingsworth 1988, 100 mg
+Hamelin 2000, 100 mg, NM
+Hamelin 2000, 100 mg, PM
+Werner 2003, 50 mg, AS=1.5
+Jin 2008, 100 mg, AS=2.0
+Jin 2008, 100 mg, AS=1.25
+Jin 2008, 100 mg, AS=0.5
+Stout 2011, 50 mg, NM
+Stout 2011, 100 mg, NM
+Jack 1982, 100 mg
+Sharma 2005, 100 mg, AS=1.5
+Sharma 2005, 100 mg, AS=0.0
+Kroesser 2006, 100 mg, NM
+Bennett 1982, 100 mg
+Houtzagers 1982, 100 mg
+Krauwinkel 2013, 100 mg, NM
+Bae 2014, 100 mg, AS=2.0
+Bae 2014, 100 mg, AS=0.5
+Damy 2004, 200 mg, NM
+100 101 102
+Observed plasma concentrations [ng/ml]
+100
+101
+102
+Predicted plasma concentrations [ng/ml]
+(b) GOF plot - plasma concentrations 
+ -hydroxymetoprolol
+Godbillon 1985, 88.7 mg
+Werner 2003, 50 mg, AS=1.5
+Jin 2008, 100 mg, AS=2.0
+Jin 2008, 100 mg, AS=1.25
+Jin 2008, 100 mg, AS=0.5
+Kroesser 2006, 100 mg, NM
+Krauwinkel 2013, 100 mg, NM
+Bae 2014, 100 mg, AS=2.0
+Bae 2014, 100 mg, AS=0.5
+Figure S2.6.9: Plasma concentrations goodness-of-ﬁt plots of the ﬁnal metoprolol
+model. Predicted versus observed plasma concentrations for (a) metoprolol and (b)
+α-hydroxymetoprolol for all studies. The solid black line indicates the line of identity,
+solid grey lines show 2-fold deviation, dashed grey lines indicate 1.25-fold deviation.
+AS: CYP2D6 activity score, gof: goodness-of-ﬁt, NM: normal metabolizer, PM: poor
+metabolizer, vs: versus
+
+--- Page 24 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 24 of 53
+100 101 102
+Observed plasma concentrations [ng/ml]
+100
+101
+102
+Predicted plasma concentrations [ng/ml]
+(a) GOF plot - plasma concentrations 
+ (R)-metoprolol
+Huang 1999, 100 mg, AS=2.0
+Huang 1999, 100 mg, AS=1.25
+Huang 1999, 100 mg, AS=0.5
+Seeringer 2008, 100 mg, AS=2.0
+Seeringer 2008, 100 mg, AS=0.0
+Seeringer 2008, 100 mg, AS=3.0
+Hemeryck 2000, 100 mg, NM
+Sharma 2005, 100 mg, AS=1.5
+Sharma 2005, 100 mg, AS=0.0
+Parker 2011, 100 mg, NM
+Parker 2011, 200 mg, NM
+Johnson 1996a, 200 mg, NM
+Johnson 1996b, 200 mg, NM
+Luzier 1999a, 100 mg, NM
+Luzier 1999b, 100 mg, NM
+Parker 2011, 100 mg, NM
+100 101 102
+Observed plasma concentrations [ng/ml]
+100
+101
+102
+Predicted plasma concentrations [ng/ml]
+(b) GOF plot - plasma concentrations 
+ (S)-metoprolol
+Huang 1999, 100 mg, AS=2.0
+Huang 1999, 100 mg, AS=1.25
+Huang 1999, 100 mg, AS=0.5
+Seeringer 2008, 100 mg, AS=2.0
+Seeringer 2008, 100 mg, AS=0.0
+Seeringer 2008, 100 mg, AS=3.0
+Hemeryck 2000, 100 mg, NM
+Sharma 2005, 100 mg, AS=1.5
+Sharma 2005, 100 mg, AS=0.0
+Parker 2011, 100 mg, NM
+Parker 2011, 200 mg, NM
+Johnson 1996a, 200 mg, NM
+Johnson 1996b, 200 mg, NM
+Luzier 1999a, 100 mg, NM
+Luzier 1999b, 100 mg, NM
+Parker 2011, 100 mg, NM
+Figure S2.6.10: Plasma concentrations goodness-of-ﬁt plots of the ﬁnal metoprolol
+model. Predicted versus observed plasma concentrations for (a) (R)-metoprolol and
+(b) (S)-metoprolol for all studies. The solid black line indicates the line of identity, solid
+grey lines show 2-fold deviation, dashed grey lines indicate 1.25-fold deviation. AS:
+CYP2D6 activity score, gof: goodness-of-ﬁt, NM: normal metabolizer, vs: versus
+
+--- Page 25 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 25 of 53
+S2.6.2 Mean relative deviation of plasma concentration predictions
+(metoprolol, α-hydroxymetoprolol)
+Table S2.6.4: Mean relative deviation of plasma concentration predictions (metoprolol, α-
+hydroxymetoprolol)
+CYP2D6
+Dosing Molecule status MRD Reference
+iv, inf, 88.7 mg α-hydroxymetoprolol - 3.12 Godbillon et al. 1985 [12]
+po, tab, 100 mg α-hydroxymetoprolol AS=2.0 1.99 Bae et al. 2014 [3]
+po, tab, 100 mg α-hydroxymetoprolol AS=0.5 3.25 Bae et al. 2014 [3]
+po, tab, 100 mg α-hydroxymetoprolol AS=2.0 1.79 Jin et al. 2008 [19]
+po, tab, 100 mg α-hydroxymetoprolol AS=1.25 1.85 Jin et al. 2008 [19]
+po, tab, 100 mg α-hydroxymetoprolol AS=0.5 2.02 Jin et al. 2008 [19]
+po, -, 100 mg α-hydroxymetoprolol NM 1.62 Krauwinkel et al. 2013 [26]
+po, tab, 100 mg α-hydroxymetoprolol NM 1.54 Kroesser et al. 2006 [27]
+po, tab, 50 mg α-hydroxymetoprolol AS=1.5 1.46 Werner et al. 2003 [54]
+iv, inf, 88.7 mg metoprolol - 1.11 Godbillon et al. 1985 [12]
+iv, inf, 50 mg metoprolol - 1.51 Kelly et al. 1985 [23]
+iv, inf, 20 mg metoprolol - 1.11 Johnsson et al. 1975 [22]
+iv, inf, 15 mg metoprolol - 1.11 Johnsson et al. 1975 [22]
+iv, inf, 10 mg metoprolol - 1.13 Johnsson et al. 1975 [22]
+iv, inf, 10 mg metoprolol - 1.31 Regardh et al. 1980 [42]
+iv, inf, 5 mg metoprolol - 1.23 Johnsson et al. 1975 [22]
+iv, inf, 5 mg metoprolol - 1.20 Regardh et al. 1974 [41]
+po, CR, tab, 200 mg, daily metoprolol NM 1.25 Damy et al. 2004 [11]
+po, tab, 100 mg metoprolol AS=2.0 1.53 Bae et al. 2014 [3]
+po, tab, 100 mg metoprolol AS=0.5 1.77 Bae et al. 2014 [3]
+po, -, 100 mg metoprolol - 1.29 Bennett et al. 1982 [4]
+po, tab, 100 mg metoprolol - 1.67 Chellingsworth et al. 1988 [9]
+po, tab, 100 mg, bid metoprolol - 1.99 Chellingsworth et al. 1988 [9]
+po, tab, 100 mg metoprolol NM 1.95 Hamelin et al. 2000 [14]
+po, tab, 100 mg metoprolol PM 1.90 Hamelin et al. 2000 [14]
+po, tab, 100 mg metoprolol - 1.09 Houtzagers et al. 1982 [16]
+po, tab, 100 mg metoprolol - 1.51 Jack et al. 1982 [18]
+po, tab, 100 mg metoprolol AS=2.0 1.24 Jin et al. 2008 [19]
+po, tab, 100 mg metoprolol AS=1.25 1.24 Jin et al. 2008 [19]
+po, tab, 100 mg metoprolol AS=0.5 1.34 Jin et al. 2008 [19]
+po, tab, 100 mg metoprolol - 1.50 Johnsson et al. 1975 [22]
+po, -, 100 mg, bid metoprolol - 1.33 Kelly et al. 1985 [23]
+po, -, 100 mg metoprolol - 2.13 Kelly et al. 1985 [23]
+po, -, 100 mg metoprolol NM 2.06 Krauwinkel et al. 2013 [26]
+po, tab, 100 mg metoprolol NM 1.68 Kroesser et al. 2006 [27]
+po, -, 100 mg metoprolol AS=1.5 1.26 Sharma et al. 2005 [47]
+po, -, 100 mg metoprolol AS=0.0 1.67 Sharma et al. 2005 [47]
+po, CR, tab, 100 mg metoprolol NM 1.66 Stout et al. 2011 [48]
+-: not available, AS: CYP2D6 activity score, bid: twice daily, CR: controlled release, inf: infusion, iv: intravenous
+NM: normal metabolizer, PM: poor metabolizer, po: oral,sol: oral solution, tab: tablet
+
+--- Page 26 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 26 of 53
+Table S2.6.4: Mean relative deviation of plasma concentration predictions (metoprolol, α-
+hydroxymetoprolol)
+CYP2D6
+Dosing Molecule status MRD Reference
+po, tab, 50 mg metoprolol - 1.37 Johnsson et al. 1975 [22]
+po, tab, 50 mg metoprolol NM 1.52 Stout et al. 2011 [48]
+po, tab, 50 mg metoprolol AS=1.5 2.06 Werner et al. 2003 [54]
+po, tab, 20 mg metoprolol - 1.55 Johnsson et al. 1975 [22]
+po, sol, 5 mg metoprolol - 1.29 Regardh et al. 1974 [41]
+MRD 1.61 (1.09–3.25)
+37/43 with MRD≤ 2
+-: not available, AS: CYP2D6 activity score, bid: twice daily, CR: controlled release, inf: infusion, iv: intravenous
+NM: normal metabolizer, PM: poor metabolizer, po: oral,sol: oral solution, tab: tablet
+
+--- Page 27 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 27 of 53
+S2.6.3 Mean relative deviation of plasma concentration predictions
+((R)-metoprolol, (S)-metoprolol)
+Table S2.6.5: Mean relative deviation of plasma concentration predictions (( R)-
+metoprolol, (S)-metoprolol)
+CYP2D6
+Dosing Molecule status MRD Reference
+po, tab, 200 mg ( R)-metoprolol NM 1.13 Johnson et al. 1996 a [20]
+po, tab, 200 mg ( R)-metoprolol NM 1.13 Johnson et al. 1996 b [21]
+po, CR, tab, 200 mg ( R)-metoprolol NM 1.50 Parker et al. 2011 [39]
+po, tab, 100 mg ( R)-metoprolol NM 1.93 Hemeryck et al. 2000 [15]
+po, tab, 100 mg ( R)-metoprolol AS=2.0 1.34 Huang et al. 1999 [17]
+po, tab, 100 mg ( R)-metoprolol AS=1.25 1.39 Huang et al. 1999 [17]
+po, tab, 100 mg ( R)-metoprolol AS=0.5 1.24 Huang et al. 1999 [17]
+po, tab, 100 mg, bid ( R)-metoprolol NM 1.36 Luzier et al. 1999 a [30]
+po, tab, 100 mg, bid ( R)-metoprolol NM 1.55 Luzier et al. 1999 b [31]
+po, tab, 100 mg, bid ( R)-metoprolol NM 1.52 Parker et al. 2011 [39]
+po, CR, tab, 100 mg ( R)-metoprolol NM 1.24 Parker et al. 2011 [39]
+po, tab, 100 mg ( R)-metoprolol AS=3.0 1.41 Seeringer et al. 2008 [46]
+po, tab, 100 mg ( R)-metoprolol AS=2.0 1.62 Seeringer et al. 2008 [46]
+po, tab, 100 mg ( R)-metoprolol AS=0.0 1.37 Seeringer et al. 2008 [46]
+po, -, 100 mg ( R)-metoprolol AS=1.5 1.28 Sharma et al. 2005 [47]
+po, -, 100 mg ( R)-metoprolol AS=0.0 1.55 Sharma et al. 2005 [47]
+po, tab, 200 mg ( S)-metoprolol NM 1.14 Johnson et al. 1996 a [20]
+po, tab, 200 mg ( S)-metoprolol NM 1.09 Johnson et al. 1996 b [21]
+po, CR, tab, 200 mg ( S)-metoprolol NM 1.42 Parker et al. 2011 [39]
+po, tab, 100 mg ( S)-metoprolol NM 1.56 Hemeryck et al. 2000 [15]
+po, tab, 100 mg ( S)-metoprolol AS=2.0 1.20 Huang et al. 1999 [17]
+po, tab, 100 mg ( S)-metoprolol AS=1.25 1.20 Huang et al. 1999 [17]
+po, tab, 100 mg ( S)-metoprolol AS=0.5 1.17 Huang et al. 1999 [17]
+po, tab, 100 mg, bid ( S)-metoprolol NM 1.35 Luzier et al. 1999 a [30]
+po, tab, 100 mg, bid ( S)-metoprolol NM 1.44 Luzier et al. 1999 b [31]
+po, tab, 100 mg, bid ( S)-metoprolol NM 1.46 Parker et al. 2011 [39]
+po, CR, tab, 100 mg ( S)-metoprolol NM 1.29 Parker et al. 2011 [39]
+po, tab, 100 mg ( S)-metoprolol AS=3.0 1.31 Seeringer et al. 2008 [46]
+po, tab, 100 mg ( S)-metoprolol AS=2.0 1.29 Seeringer et al. 2008 [46]
+po, tab, 100 mg ( S)-metoprolol AS=0.0 1.43 Seeringer et al. 2008 [46]
+po, -, 100 mg ( S)-metoprolol AS=1.5 1.31 Sharma et al. 2005 [47]
+po, -, 100 mg ( S)-metoprolol AS=0.0 1.64 Sharma et al. 2005 [47]
+MRD 1.37 (1.09–1.93)
+32/32 with MRD≤ 2
+Overall MRD (all four compounds) 1.51 (1.09–3.25)
+69/75 with MRD≤ 2
+-: not available, AS: CYP2D6 activity score, bid: twice daily, CR: controlled release, po: oral, tab: tablet.
+
+--- Page 28 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 28 of 53
+S2.6.4 AUC last and Cmax values goodness-of-ﬁt plots
+102 103 104
+Observed AUClast [ng h/ml]
+102
+103
+104
+Predicted AUClast [ng h/ml]
+(a) GOF plot - AUClast 
+ metoprolol 
+Kelly 1985, 50 mg
+Kelly 1985, 100 mg
+Kelly 1985, 100 mg
+Regardh 1974, 5 mg
+Regardh 1974, 5 mg
+Regardh 1980, 10 mg
+Godbillon 1985, 88.7 mg
+Johnsson 1975, 5 mg
+Johnsson 1975, 10 mg
+Johnsson 1975, 15 mg
+Johnsson 1975, 20 mg
+Johnsson 1975, 20 mg
+Johnsson 1975, 50 mg
+Johnsson 1975, 100 mg
+Chellingsworth 1988, 100 mg
+Chellingsworth 1988, 100 mg
+Hamelin 2000, 100 mg, NM
+Hamelin 2000, 100 mg, PM
+Werner 2003, 50 mg, AS=1.5
+Jin 2008, 100 mg, AS=2.0
+Jin 2008, 100 mg, AS=1.25
+Jin 2008, 100 mg, AS=0.5
+Stout 2011, 50 mg, NM
+Stout 2011, 100 mg, NM
+Jack 1982, 100 mg
+Sharma 2005, 100 mg, AS=1.5
+Sharma 2005, 100 mg, AS=0.0
+Kroesser 2006, 100 mg, NM
+Bennett 1982, 100 mg
+Houtzagers 1982, 100 mg
+Krauwinkel 2013, 100 mg, NM
+Bae 2014, 100 mg, AS=2.0
+Bae 2014, 100 mg, AS=0.5
+Damy 2004, 200 mg, NM
+103
+Observed AUClast [ng h/ml]
+103
+Predicted AUClast [ng h/ml]
+(b) GOF plot - AUClast 
+ -hydroxymetoprolol
+Godbillon 1985, 88.7 mg
+Werner 2003, 50 mg, AS=1.5
+Jin 2008, 100 mg, AS=2.0
+Jin 2008, 100 mg, AS=1.25
+Jin 2008, 100 mg, AS=0.5
+Kroesser 2006, 100 mg, NM
+Krauwinkel 2013, 100 mg, NM
+Bae 2014, 100 mg, AS=2.0
+Bae 2014, 100 mg, AS=0.5
+Figure S2.6.11: AUClast values goodness-of-ﬁt plots for the ﬁnal metoprolol model.
+Predicted versus observed AUC last values for racemic (a) metoprolol and (b) α-
+hydroxymetoprolol for all studies. The solid black line marks the line of identity, the
+dotted grey lines mark the 0.8- to 1.25-fold range, the dashed black lines indicate the
+0.5- to 2-fold range. AS: CYP2D6 activity score, gof: goodness-of-ﬁt, NM: normal me-
+tabolizer, PM: poor metabolizer, vs: versus
+
+--- Page 29 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 29 of 53
+102 103
+Observed AUClast [ng h/ml]
+102
+103
+Predicted AUClast [ng h/ml]
+(a) GOF plot - AUClast 
+ (R)-metoprolol
+Huang 1999, 100 mg, AS=2.0
+Huang 1999, 100 mg, AS=1.25
+Huang 1999, 100 mg, AS=0.5
+Seeringer 2008, 100 mg, AS=2.0
+Seeringer 2008, 100 mg, AS=0.0
+Seeringer 2008, 100 mg, AS=3.0
+Hemeryck 2000, 100 mg, NM
+Sharma 2005, 100 mg, AS=1.5
+Sharma 2005, 100 mg, AS=0.0
+Parker 2011, 100 mg, NM
+Parker 2011, 200 mg, NM
+Johnson 1996a, 200 mg, NM
+Johnson 1996b, 200 mg, NM
+Luzier 1999a, 100 mg, NM
+Luzier 1999b, 100 mg, NM
+Parker 2011, 100 mg, NM
+102 103
+Observed AUClast [ng h/ml]
+102
+103
+Predicted AUClast [ng h/ml]
+(b) GOF plot - AUClast 
+ (S)-metoprolol
+Huang 1999, 100 mg, AS=2.0
+Huang 1999, 100 mg, AS=1.25
+Huang 1999, 100 mg, AS=0.5
+Seeringer 2008, 100 mg, AS=2.0
+Seeringer 2008, 100 mg, AS=0.0
+Seeringer 2008, 100 mg, AS=3.0
+Hemeryck 2000, 100 mg, NM
+Sharma 2005, 100 mg, AS=1.5
+Sharma 2005, 100 mg, AS=0.0
+Parker 2011, 100 mg, NM
+Parker 2011, 200 mg, NM
+Johnson 1996a, 200 mg, NM
+Johnson 1996b, 200 mg, NM
+Luzier 1999a, 100 mg, NM
+Luzier 1999b, 100 mg, NM
+Parker 2011, 100 mg, NM
+Figure S2.6.12: AUClast goodness-of-ﬁt plots for the ﬁnal metoprolol model. Predicted
+versus observed AUC last values for (a) ( S)-metoprolol and (b) ( R)-metoprolol for all
+studies. The solid black line marks the line of identity, the dotted grey lines mark the
+0.8- to 1.25-fold range, the dashed black lines indicate the 0.5- to 2-fold range. AS:
+CYP2D6 activity score, gof: goodness-of-ﬁt, NM: normal metabolizer, vs: versus
+101 102
+Observed Cmax [ng/ml]
+101
+102
+Predicted Cmax [ng/ml]
+(a) GOF plot - Cmax 
+ metoprolol 
+Kelly 1985, 50 mg
+Kelly 1985, 100 mg
+Kelly 1985, 100 mg
+Regardh 1974, 5 mg
+Regardh 1974, 5 mg
+Regardh 1980, 10 mg
+Godbillon 1985, 88.7 mg
+Johnsson 1975, 5 mg
+Johnsson 1975, 10 mg
+Johnsson 1975, 15 mg
+Johnsson 1975, 20 mg
+Johnsson 1975, 20 mg
+Johnsson 1975, 50 mg
+Johnsson 1975, 100 mg
+Chellingsworth 1988, 100 mg
+Chellingsworth 1988, 100 mg
+Hamelin 2000, 100 mg, NM
+Hamelin 2000, 100 mg, PM
+Werner 2003, 50 mg, AS=1.5
+Jin 2008, 100 mg, AS=2.0
+Jin 2008, 100 mg, AS=1.25
+Jin 2008, 100 mg, AS=0.5
+Stout 2011, 50 mg, NM
+Stout 2011, 100 mg, NM
+Jack 1982, 100 mg
+Sharma 2005, 100 mg, AS=1.5
+Sharma 2005, 100 mg, AS=0.0
+Kroesser 2006, 100 mg, NM
+Bennett 1982, 100 mg
+Houtzagers 1982, 100 mg
+Krauwinkel 2013, 100 mg, NM
+Bae 2014, 100 mg, AS=2.0
+Bae 2014, 100 mg, AS=0.5
+Damy 2004, 200 mg, NM
+101 102
+Observed Cmax [ng/ml]
+101
+102
+Predicted Cmax [ng/ml]
+(b) GOF plot - Cmax 
+ -hydroxymetoprolol
+Godbillon 1985, 88.7 mg
+Werner 2003, 50 mg, AS=1.5
+Jin 2008, 100 mg, AS=2.0
+Jin 2008, 100 mg, AS=1.25
+Jin 2008, 100 mg, AS=0.5
+Kroesser 2006, 100 mg, NM
+Krauwinkel 2013, 100 mg, NM
+Bae 2014, 100 mg, AS=2.0
+Bae 2014, 100 mg, AS=0.5
+Figure S2.6.13: Cmax values goodness-of-ﬁt plots for the ﬁnal metoprolol model.
+Predicted versus observed C max values for racemic (a) metoprolol and (b) α-
+hydroxymetoprolol for all studies. The solid black line marks the line of identity, the
+dotted grey lines mark the 0.8- to 1.25-fold range, the dashed black lines indicate the
+0.5- to 2-fold range. AS: CYP2D6 activity score, gof: goodness-of-ﬁt, NM: normal me-
+tabolizer, PM: poor metabolizer, vs: versus
+
+--- Page 30 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 30 of 53
+101 102
+Observed Cmax [ng/ml]
+101
+102
+Predicted Cmax [ng/ml]
+(a) GOF plot - Cmax 
+ (R)-metoprolol
+Huang 1999, 100 mg, AS=2.0
+Huang 1999, 100 mg, AS=1.25
+Huang 1999, 100 mg, AS=0.5
+Seeringer 2008, 100 mg, AS=2.0
+Seeringer 2008, 100 mg, AS=0.0
+Seeringer 2008, 100 mg, AS=3.0
+Hemeryck 2000, 100 mg, NM
+Sharma 2005, 100 mg, AS=1.5
+Sharma 2005, 100 mg, AS=0.0
+Parker 2011, 100 mg, NM
+Parker 2011, 200 mg, NM
+Johnson 1996a, 200 mg, NM
+Johnson 1996b, 200 mg, NM
+Luzier 1999a, 100 mg, NM
+Luzier 1999b, 100 mg, NM
+Parker 2011, 100 mg, NM
+101 102
+Observed Cmax [ng/ml]
+101
+102
+Predicted Cmax [ng/ml]
+(b) GOF plot - Cmax 
+ (S)-metoprolol
+Huang 1999, 100 mg, AS=2.0
+Huang 1999, 100 mg, AS=1.25
+Huang 1999, 100 mg, AS=0.5
+Seeringer 2008, 100 mg, AS=2.0
+Seeringer 2008, 100 mg, AS=0.0
+Seeringer 2008, 100 mg, AS=3.0
+Hemeryck 2000, 100 mg, NM
+Sharma 2005, 100 mg, AS=1.5
+Sharma 2005, 100 mg, AS=0.0
+Parker 2011, 100 mg, NM
+Parker 2011, 200 mg, NM
+Johnson 1996a, 200 mg, NM
+Johnson 1996b, 200 mg, NM
+Luzier 1999a, 100 mg, NM
+Luzier 1999b, 100 mg, NM
+Parker 2011, 100 mg, NM
+Figure S2.6.14: AUClast goodness-of-ﬁt plots for the ﬁnal metoprolol model. Predicted
+versus observed AUC last values for (a) ( S)-metoprolol and (b) ( R)-metoprolol for all
+studies. The solid black line marks the line of identity, the dotted grey lines mark the
+0.8- to 1.25-fold range, the dashed black lines indicate the 0.5- to 2-fold range. AS:
+CYP2D6 activity score, gof: goodness-of-ﬁt, NM: normal metabolizer, vs: versus
+
+--- Page 31 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 31 of 53
+S2.6.5 Geometric mean fold error of predicted AUC last and Cmax values (metoprolol, α-hydroxymetoprolol)
+Table S2.6.6: Predicted and observed AUClast and Cmax values (metoprolol, α-hydroxymetoprolol)
+CYP2D6 AUC last Cmax
+Dosing Molecule status Pred [h ·ng/ml] Obs [h ·ng/ml] Pred/Obs Pred [ng/ml] Obs [ng/ml] Pred/Obs Reference
+iv, inf, 88.7 mg α-hydroxymetoprolol - 617.20 265.13 2.33 - - - Godbillon et al. 1985 [12]
+po, tab, 100 mg α-hydroxymetoprolol AS=2.0 1028.84 501.89 2.05 152.15 80.13 1.90 Bae et al. 2014 [3]
+po, tab, 100 mg α-hydroxymetoprolol AS=0.5 607.99 206.78 2.94 55.34 18.64 2.97 Bae et al. 2014 [3]
+po, tab, 100 mg α-hydroxymetoprolol AS=2.0 886.17 1131.93 0.78 148.83 149.04 1.00 Jin et al. 2008 [19]
+po, tab, 100 mg α-hydroxymetoprolol AS=1.25 843.16 1212.70 0.70 123.06 108.88 1.13 Jin et al. 2008 [19]
+po, tab, 100 mg α-hydroxymetoprolol AS=0.5 542.62 662.97 0.82 54.84 51.41 1.07 Jin et al. 2008 [19]
+po, -, 100 mg α-hydroxymetoprolol NM 775.17 564.03 1.37 100.67 78.25 1.29 Krauwinkel et al. 2013 [26]
+po, tab, 100 mg α-hydroxymetoprolol NM 765.96 534.92 1.43 96.50 65.12 1.48 Kroesser et al. 2006 [27]
+po, tab, 50 mg α-hydroxymetoprolol AS=1.5 421.10 429.62 0.98 56.25 46.25 1.22 Werner et al. 2003 [54]
+iv, inf, 88.7 mg metoprolol - 1251.70 1310.03 0.96 - - - Godbillon et al. 1985 [12]
+iv, inf, 50 mg metoprolol - 692.12 501.71 1.38 - - - Kelly et al. 1985 [23]
+iv, inf, 20 mg metoprolol - 179.84 192.31 0.94 - - - Johnsson et al. 1975 [22]
+iv, inf, 15 mg metoprolol - 136.42 145.74 0.94 - - - Johnsson et al. 1975 [22]
+iv, inf, 10 mg metoprolol - 90.64 100.45 0.90 - - - Johnsson et al. 1975 [22]
+iv, inf, 10 mg metoprolol - 109.25 82.28 1.33 - - - Regardh et al. 1980 [42]
+iv, inf, 5 mg metoprolol - 44.91 38.63 1.16 - - - Johnsson et al. 1975 [22]
+iv, inf, 5 mg metoprolol - 63.61 59.56 1.07 - - - Regardh et al. 1974 [41]
+po, CR, tab, 200 mg, daily metoprolol NM 10470.95 10087.41 1.04 104.92 130.54 0.80 Damy et al. 2004 [11]
+po, tab, 100 mg metoprolol AS=2.0 580.39 535.59 1.08 126.63 179.95 0.70 Bae et al. 2014 [3]
+po, tab, 100 mg metoprolol AS=0.5 2410.05 3570.91 0.67 259.49 499.36 0.52 Bae et al. 2014 [3]
+po, -, 100 mg metoprolol - 682.28 580.40 1.18 133.15 130.30 1.02 Bennett et al. 1982 [4]
+po, tab, 100 mg bid metoprolol - 936.86 1401.85 0.67 166.91 221.75 0.75 Chellingsworth et al. 1988 [9]
+po, tab, 100 mg metoprolol - 792.38 1250.28 0.63 171.58 157.08 1.09 Chellingsworth et al. 1988 [9]
+po, tab, 100 mg metoprolol NM 812.74 798.21 1.02 132.33 134.26 0.99 Hamelin et al. 2000 [14]
+po, tab, 100 mg metoprolol PM 4569.86 3861.13 1.18 266.39 384.09 0.69 Hamelin et al. 2000 [14]
+po, tab, 100 mg metoprolol - 620.28 640.42 0.97 145.05 154.54 0.94 Houtzagers et al. 1982 [16]
+po, tab, 100 mg metoprolol - 968.18 1213.24 0.80 161.20 163.49 0.99 Jack et al. 1982 [18]
+po, tab, 100 mg metoprolol AS=2.0 514.07 423.56 1.21 122.15 104.49 1.17 Jin et al. 2008 [19]
+po, tab, 100 mg metoprolol AS=1.25 934.51 1009.15 0.93 164.11 177.83 0.92 Jin et al. 2008 [19]
+po, tab, 100 mg metoprolol AS=0.5 2095.14 2367.57 0.88 254.16 332.72 0.76 Jin et al. 2008 [19]
+po, tab, 100 mg metoprolol - 444.47 437.96 1.01 121.90 117.92 1.03 Johnsson et al. 1975 [22]
+po, -, 100 mg bid metoprolol - 980.20 1208.41 0.81 174.50 207.73 0.84 Kelly et al. 1985 [23]
+po, -, 100 mg metoprolol - 737.05 416.18 1.77 146.25 69.54 2.10 Kelly et al. 1985 [23]
+po, -, 100 mg metoprolol NM 681.74 408.75 1.67 129.35 121.20 1.07 Krauwinkel et al. 2013 [26]
+po, tab, 100 mg metoprolol NM 835.96 594.21 1.41 126.23 121.97 1.03 Kroesser et al. 2006 [27]
+po, -, 100 mg metoprolol AS=1.5 795.72 965.96 0.82 177.69 183.30 0.97 Sharma et al. 2005 [47]
+po, -, 100 mg metoprolol AS=0.0 5585.63 4612.83 1.21 368.73 447.28 0.82 Sharma et al. 2005 [47]
+po, CR, tab, 100 mg metoprolol NM 439.65 323.13 1.36 25.96 17.62 1.47 Stout et al. 2011 [48]
+po, tab, 50 mg metoprolol - 323.70 289.99 1.12 59.99 49.54 1.21 Johnsson et al. 1975 [22]
+po, tab, 50 mg metoprolol NM 319.14 225.06 1.42 65.57 52.93 1.24 Stout et al. 2011 [48]
+po, tab, 50 mg metoprolol AS=1.5 421.32 240.97 1.75 66.95 47.34 1.41 Werner et al. 2003 [54]
+po, tab, 20 mg metoprolol - 87.44 56.33 1.55 23.74 15.96 1.49 Johnsson et al. 1975 [22]
+po, sol, 5 mg metoprolol - 28.19 24.18 1.17 7.23 7.35 0.98 Regardh et al. 1974 [41]
+Overall GMFE 1.31 (1.01–2.94) 1.27 (1.00–2.97)
+-: not available, AUClast: AUC from the time of the ﬁrst concentration measurement to the last time point of concentration measurement, bid: twice daily, CR: controlled release, GMFE: geometric mean fold error,
+inf: infusion, iv: intravenous, po: oral, Pred: predicted, Obs: observed, sol: oral solution, tab: tablet
+
+--- Page 32 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 32 of 53
+Table S2.6.6: Predicted and observed AUClast and Cmax values (metoprolol, α-hydroxymetoprolol) (continued)
+CYP2D6 AUC last Cmax
+Dosing Molecule status Pred [h ·ng/ml] Obs [h ·ng/ml] Pred/Obs Pred [ng/ml] Obs [ng/ml] Pred/Obs Reference
+40/43 with GMFE≤ 2 32/34 with GMFE ≤ 2
+-: not available, AUClast: AUC from the time of the ﬁrst concentration measurement to the last time point of concentration measurement, bid: twice daily, CR: controlled release, GMFE: geometric mean fold error,
+inf: infusion, iv: intravenous, po: oral, Pred: predicted, Obs: observed, sol: oral solution, tab: tablet
+
+--- Page 33 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 33 of 53
+S2.6.6 Geometric mean fold error of predicted AUC last and Cmax values ((R)-metoprolol, (S)-metoprolol)
+Table S2.6.7: Predicted and observed AUClast and Cmax values ((R)-metoprolol, (S)-metoprolol)
+CYP2D6 AUC last Cmax
+Dosing Molecule status Pred [h ·ng/ml] Obs [h ·ng/ml] Pred/Obs Pred [ng/ml] Obs [ng/ml] Pred/Obs Reference
+po, tab, 200 mg ( R)-metoprolol NM 598.16 669.28 0.89 113.26 130.14 0.87 Johnson et al. 1996 a [20]
+po, tab, 200 mg ( R)-metoprolol NM 610.43 569.08 1.07 120.72 113.42 1.06 Johnson et al. 1996 b [21]
+po, CR, tab, 200 mg ( R)-metoprolol NM 584.15 378.38 1.54 34.06 20.67 1.65 Parker et al. 2011 [39]
+po, tab, 100 mg ( R)-metoprolol NM 230.19 124.91 1.84 76.01 46.90 1.62 Hemeryck et al. 2000 [15]
+po, tab, 100 mg ( R)-metoprolol AS=2.0 232.98 210.57 1.11 52.48 44.64 1.18 Huang et al. 1999 [17]
+po, tab, 100 mg ( R)-metoprolol AS=1.25 385.55 286.63 1.35 79.93 53.02 1.51 Huang et al. 1999 [17]
+po, tab, 100 mg ( R)-metoprolol AS=0.5 656.06 593.93 1.10 101.14 98.46 1.03 Huang et al. 1999 [17]
+po, tab, 100 mg, bid ( R)-metoprolol NM 461.34 366.57 1.26 72.56 64.46 1.13 Luzier et al. 1999 a [30]
+po, tab, 100 mg, bid ( R)-metoprolol NM 557.74 865.88 0.64 92.11 112.25 0.82 Luzier et al. 1999 b [31]
+po, tab, 100 mg, bid ( R)-metoprolol NM 418.97 453.99 0.92 79.58 67.56 1.18 Parker et al. 2011 [39]
+po, CR, tab, 100 mg ( R)-metoprolol NM 284.50 256.35 1.11 16.90 14.36 1.18 Parker et al. 2011 [39]
+po, tab, 100 mg ( R)-metoprolol AS=3.0 68.78 63.90 1.08 27.15 21.16 1.28 Seeringer et al. 2008 [46]
+po, tab, 100 mg ( R)-metoprolol AS=2.0 167.96 162.85 1.03 41.22 40.60 1.02 Seeringer et al. 2008 [46]
+po, tab, 100 mg ( R)-metoprolol AS=0.0 1471.47 1248.95 1.18 115.72 136.60 0.85 Seeringer et al. 2008 [46]
+po, -, 100 mg ( R)-metoprolol AS=1.5 360.85 385.76 0.94 82.29 72.24 1.14 Sharma et al. 2005 [47]
+po, -, 100 mg ( R)-metoprolol AS=0.0 2701.57 2291.56 1.18 182.75 215.01 0.85 Sharma et al. 2005 [47]
+po, tab, 200 mg ( S)-metoprolol NM 742.75 832.00 0.89 131.15 156.19 0.84 Johnson et al. 1996 a [20]
+po, tab, 200 mg ( S)-metoprolol NM 758.90 730.46 1.04 139.53 142.40 0.98 Johnson et al. 1996 b [21]
+po, CR, tab, 200 mg ( S)-metoprolol NM 739.36 512.79 1.44 42.03 28.11 1.50 Parker et al. 2011 [39]
+po, tab, 100 mg ( S)-metoprolol NM 280.28 191.91 1.46 87.63 76.15 1.15 Hemeryck et al. 2000 [15]
+po, tab, 100 mg ( S)-metoprolol AS=2.0 309.70 328.25 0.94 65.03 64.97 1.00 Huang et al. 1999 [17]
+po, tab, 100 mg ( S)-metoprolol AS=1.25 476.96 416.56 1.14 92.01 68.17 1.35 Huang et al. 1999 [17]
+po, tab, 100 mg ( S)-metoprolol AS=0.5 749.80 712.83 1.05 108.67 111.98 0.97 Huang et al. 1999 [17]
+po, tab, 100 mg, bid ( S)-metoprolol NM 602.11 446.50 1.35 86.88 81.12 1.07 Luzier et al. 1999 a[30]
+po, tab, 100 mg, bid ( S)-metoprolol NM 727.77 991.69 0.73 109.92 130.35 0.84 Luzier et al. 1999 b[31]
+po, tab, 100 mg, bid ( S)-metoprolol NM 541.62 581.77 1.29 93.65 79.62 1.34 Parker et al. 2011 [39]
+po, CR, tab, 100 mg ( S)-metoprolol NM 360.97 279.26 0.93 20.88 15.58 1.18 Parker et al. 2011 [39]
+po, tab, 100 mg ( S)-metoprolol AS=3.0 89.57 101.02 0.89 33.56 36.43 0.92 Seeringer et al. 2008 [46]
+po, tab, 100 mg ( S)-metoprolol AS=2.0 232.74 245.02 0.95 51.27 61.24 0.84 Seeringer et al. 2008 [46]
+po, tab, 100 mg ( S)-metoprolol AS=0.0 1552.77 1280.16 1.21 117.90 142.52 0.83 Seeringer et al. 2008 [46]
+po, -, 100 mg ( S)-metoprolol AS=1.5 452.28 580.03 0.78 95.42 97.80 0.98 Sharma et al. 2005 [47]
+po, -, 100 mg ( S)-metoprolol AS=0.0 2885.08 2387.00 1.21 186.00 232.43 0.80 Sharma et al. 2005 [47]
+GMFE 1.21 (1.03–1.84) 1.19 (1.00–1.65)
+32/32 with GMFE≤ 2 32/32 with GMFE ≤ 2
+Overall GMFE (all four compounds) 1.27 (1.01–2.94) 1.23 (1.00–2.97)
+72/75 with GMFE≤ 2 64/66 with GMFE ≤ 2
+-: not available, AS: CYP2D6 activity score, AUClast: AUC from the time of the ﬁrst concentration measurement to the last time point of concentration measurement, bid: twice daily, CR: controlled release,
+GMFE: geometric mean fold error, NM: normal metabolizer, po: oral, Pred: predicted, Obs: observed, tab: tablet.
+
+--- Page 34 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 34 of 53
+S2.6.7 Sensitivity analysis
+Sensitivity of the ﬁnal metoprolol model to single parameters (local sensitivity anal-
+ysis) was calculated as the relative change of the AUC 0–24 h of a 100 mg single dose
+of metoprolol tartrate administered as tablet in the fasted state. Sensitivity analysis
+was carried out using a relative parameter perturbation of 1000% (variation range 10.0,
+maximum number of 9 steps). Parameters were included into the analysis if they were
+optimized (CYP2D6 kcat, unspeciﬁc clearance, weibull shape and dissolution time (50%
+dissolved), intestinal permeability), if they were associated with optimized parameters
+(CYP2D6 K m) or if they might have had a strong impact due to calculation methods
+used in the model (solubility, lipophilicity, fraction unbound).
+
+--- Page 35 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 35 of 53
+0 1 2 3 4 5 6
+Sensitivity, ranked by absolute value
+fu
+CYP2D6 kcat (ODM)
+CYP2D6 Km (ODM)
+Lipophilicity
+CYP2D6 kcat ( HM)
+Intestinal permeability
+CYP2D6 Km ( HM)
+Dissolution shape
+pKa
+CLhep. , unsp.
+GFR fraction
+Dissolution time (50%)
+Solubility at reference pH
+6.56
+0.54
+0.49
+0.44
+0.41
+0.37
+0.33
+0.25
+0.15
+0.09
+0.07
+0.01
+0.00
+Sensitivity analysis - (R)-metoprolol
+0 1 2 3 4 5 6
+Sensitivity, ranked by absolute value
+fu
+CYP2D6 Km (ODM)
+Lipophilicity
+CYP2D6 Km ( HM)
+CYP2D6 kcat (ODM)
+Intestinal permeability
+CYP2D6 kcat ( HM)
+Dissolution shape
+pKa
+CLhep. , unsp.
+GFR fraction
+Dissolution time (50%)
+Solubility at reference pH
+6.62
+0.43
+0.37
+0.37
+0.37
+0.36
+0.34
+0.25
+0.15
+0.10
+0.08
+0.01
+0.00
+Sensitivity analysis - (S)-metoprolol
+Figure S2.6.15: Sensitivity analysis of the ( R)-metoprolol (upper panel) and ( S)-
+metoprolol (lower panel) model. A sensitivity of +1.0 signiﬁes that a 10% increase
+of the examined parameter value causes a 10% increase of the simulated AUC 0–24 h.
+αHM: α-hydroxymetoprolol, CYP2D6: cytochrome P450 2D6, f u: fraction unbound,
+GFR: glomerular ﬁltration rate, kcat: catalytic rate constant, Km: Michaelis-Menten con-
+stant, ODM: O-desmethylmetoprolol.
+
+--- Page 36 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 36 of 53
+S3 Metoprolol CYP2D6 DGI model
+S3.1 Metoprolol k cat values for the modeled activity scores
+Table S3.1.1: kcat, rel values for the different CYP2D6 activity scores
+(R)-metoprolol ( S)-metoprolol
+Activity score k cat→ αHM k cat→ ODM k cat→ αHM k cat→ ODM k cat, rel
+0 0.00 1/min 0.00 1/min 0.00 1/min 0.00 1/min 0%
+0.5 1.65 1/min 2.70 1/min 1.82 1/min 2.27 1/min 19%
+1.25 5.73 1/min 9.40 1/min 6.30 1/min 7.89 1/min 64%
+1.5 6.38 1/min 10.48 1/min 7.03 1/min 8.81 1/min 72%
+2 10.17 1/min 16.69 1/min 11.19 1/min 14.02 1/min 100%
+3 19.03 1/min 31.22 1/min 20.93 1/min 26.23 1/min 213%
+αHM: α-hydroxylation, kcat: catalytic rate constant, kcat, rel: kcat relative to AS=2,
+ODM: O-demethylation
+
+--- Page 37 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 37 of 53
+S3.2 Plasma proﬁles
+S3.2.1 Semilogarithmic plots
+0 6 12 18 24
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Bae  2014, n=3, AS=0.5
+metoprolol 
+-hydroxymetoprolol
+0 6 12 18 24
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Bae  2014, n=4, AS=2.0
+metoprolol 
+-hydroxymetoprolol
+Figure S3.2.1: Metoprolol plasma concentrations of the modeled CYP2D6 drug-
+gene interaction. Model predictions of metoprolol and α-hydroxymetoprolol plasma
+concentration-time proﬁles of the CYP2D6 DGI study, compared to observed data [3]
+(semilogarithmic representation). Population predictions (n=100) are shown as lines
+with ribbons (arithmetic mean± standard deviation (SD)), symbols represent the cor-
+responding observed data± SD. AS: activity score, oral (po): oral
+0 10 20 30 40 50
+Time [hours]
+10 1
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Hamelin  2000, n=10, NM
+metoprolol 
+0 10 20 30 40 50
+Time [hours]
+10 1
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Hamelin  2000, n=6, PM
+metoprolol 
+Figure S3.2.2: Metoprolol plasma concentrations of the modeled CYP2D6 drug-gene
+interaction. Model predictions of metoprolol plasma concentration-time proﬁles of the
+CYP2D6 DGI study, compared to observed data [14] (semilogarithmic representation).
+Population predictions (n=100) are shown as lines with ribbons (arithmetic mean ±
+standard deviation (SD)), symbols represent the corresponding observed data ± SD.
+NM: normal metabolizer, PM: poor metabolizer, po: oral
+
+--- Page 38 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 38 of 53
+0 3 6 9 12
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Huang  1999, n=12, AS=0.5
+(S)-metoprolol
+(R)-metoprolol
+0 3 6 9 12
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Huang  1999, n=12, AS=1.25
+(S)-metoprolol
+(R)-metoprolol
+0 3 6 9 12
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 100 mg, single dose
+Huang  1999, n=16, AS=2.0
+(S)-metoprolol
+(R)-metoprolol
+Figure S3.2.3: Metoprolol plasma concentrations of the modeled CYP2D6 drug-
+gene interaction. Model predictions of ( S)-metoprolol and ( R)-metoprolol plasma
+concentration-time proﬁles of the CYP2D6 DGI study, compared to observed data [17]
+(semilogarithmic representation). Population predictions (n=100) are shown as lines
+with ribbons (arithmetic mean± standard deviation (SD)), symbols represent the cor-
+responding observed data± SD. AS: activity score, po: oral
+0 6 12 18 24
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Jin  2008, n=5, AS=0.5
+metoprolol 
+-hydroxymetoprolol
+0 6 12 18 24
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Jin  2008, n=7, AS=1.25
+metoprolol 
+-hydroxymetoprolol
+0 6 12 18 24
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 100 mg, single dose
+Jin  2008, n=6, AS=2.0
+metoprolol 
+-hydroxymetoprolol
+Figure S3.2.4: Metoprolol plasma concentrations of the modeled CYP2D6 drug-
+gene interaction. Model predictions of metoprolol and α-hydroxymetoprolol plasma
+concentration-time proﬁles of the CYP2D6 DGI study, compared to observed data [19]
+(semilogarithmic representation). Population predictions (n=100) are shown as lines
+with ribbons (arithmetic mean± standard deviation (SD)), symbols represent the cor-
+responding observed data± SD. AS: activity score, po: oral
+
+--- Page 39 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 39 of 53
+0 6 12 18 24
+Time [hours]
+10 1
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Seeringer  2008, n=4, AS=0.0
+(S)-metoprolol
+(R)-metoprolol
+0 6 12 18 24
+Time [hours]
+10 1
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Seeringer  2008, n=13, AS=2.0
+(S)-metoprolol
+(R)-metoprolol
+0 6 12 18 24
+Time [hours]
+10 1
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 100 mg, single dose
+Seeringer  2008, n=12, AS=3.0
+(S)-metoprolol
+(R)-metoprolol
+Figure S3.2.5: Metoprolol plasma concentrations of the modeled CYP2D6 drug-
+gene interaction. Model predictions of ( S)-metoprolol and ( R)-metoprolol plasma
+concentration-time proﬁles of the CYP2D6 DGI study, compared to observed data [46]
+(semilogarithmic representation). Population predictions (n=100) are shown as lines
+with ribbons (arithmetic mean± standard deviation (SD)), symbols represent the cor-
+responding observed data± SD. AS: activity score, po: oral
+0 10 20 30 40 50
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Sharma  2005, n=4, AS=0.0
+(S)-metoprolol
+(R)-metoprolol
+0 10 20 30 40 50
+Time [hours]
+100
+101
+102
+103
+Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Sharma  2005, n=16, AS=1.5
+(S)-metoprolol
+(R)-metoprolol
+Figure S3.2.6: Metoprolol plasma concentrations of the modeled CYP2D6 drug-gene in-
+teraction. Model predictions of metoprolol, ( S)-metoprolol and (R)-metoprolol plasma
+concentration-time proﬁles of the CYP2D6 DGI study, compared to observed data [47]
+(semilogarithmic representation). Population predictions (n=100) are shown as lines
+with ribbons (arithmetic mean± standard deviation (SD)), symbols represent the cor-
+responding observed data± SD. AS: activity score, po: oral
+
+--- Page 40 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 40 of 53
+S3.2.2 Linear plots
+0 10 20
+Time [hours]
+0
+200
+400
+600Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Bae  2014, n=3, AS=0.5
+metoprolol 
+-hydroxymetoprolol
+0 10 20
+Time [hours]
+0
+200
+400
+600Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Bae  2014, n=4, AS=2.0
+metoprolol 
+-hydroxymetoprolol
+Figure S3.2.7: Metoprolol plasma concentrations of the modeled CYP2D6 drug-
+gene interaction. Model predictions of metoprolol and α-hydroxymetoprolol plasma
+concentration-time proﬁles of the CYP2D6 DGI study, compared to observed data [3]
+(linear representation). Population predictions (n=100) are shown as lines with ribbons
+(arithmetic mean± standard deviation (SD)), symbols represent the corresponding ob-
+served data± SD. AS: activity score, po: oral
+0 20 40
+Time [hours]
+0
+200
+400Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Hamelin  2000, n=10, NM
+metoprolol 
+0 20 40
+Time [hours]
+0
+200
+400Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Hamelin  2000, n=6, PM
+metoprolol 
+Figure S3.2.8: Metoprolol plasma concentrations of the modeled CYP2D6 drug-gene
+interaction. Model predictions of metoprolol plasma concentration-time proﬁles of the
+CYP2D6 DGI study, compared to observed data [14] (linear representation). Population
+predictions (n=100) are shown as lines with ribbons (arithmetic mean ± standard de-
+viation (SD)), symbols represent the corresponding observed data ± SD. NM: normal
+metabolizer, PM: poor metabolizer, po: oral
+
+--- Page 41 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 41 of 53
+0 5 10
+Time [hours]
+0
+50
+100
+150Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Huang  1999, n=12, AS=0.5
+(S)-metoprolol
+(R)-metoprolol
+0 5 10
+Time [hours]
+0
+50
+100
+150Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Huang  1999, n=12, AS=1.25
+(S)-metoprolol
+(R)-metoprolol
+0 5 10
+Time [hours]
+0
+50
+100
+150Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 100 mg, single dose
+Huang  1999, n=16, AS=2.0
+(S)-metoprolol
+(R)-metoprolol
+Figure S3.2.9: Metoprolol plasma concentrations of the modeled CYP2D6 drug-
+gene interaction. Model predictions of ( S)-metoprolol and ( R)-metoprolol plasma
+concentration-time proﬁles of the CYP2D6 DGI study, compared to observed data [17]
+(linear representation). Population predictions (n=100) are shown as lines with ribbons
+(arithmetic mean± standard deviation (SD)), symbols represent the corresponding ob-
+served data± SD. AS: activity score, po: oral
+0 10 20
+Time [hours]
+0
+200
+400Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Jin  2008, n=5, AS=0.5
+metoprolol 
+-hydroxymetoprolol
+0 10 20
+Time [hours]
+0
+200
+400Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Jin  2008, n=7, AS=1.25
+metoprolol 
+-hydroxymetoprolol
+0 10 20
+Time [hours]
+0
+200
+400Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 100 mg, single dose
+Jin  2008, n=6, AS=2.0
+metoprolol 
+-hydroxymetoprolol
+Figure S3.2.10: Metoprolol plasma concentrations of the modeled CYP2D6 drug-
+gene interaction. Model predictions of metoprolol and α-hydroxymetoprolol plasma
+concentration-time proﬁles of the CYP2D6 DGI study, compared to observed data [19]
+(linear representation). Population predictions (n=100) are shown as lines with ribbons
+(arithmetic mean± standard deviation (SD)), symbols represent the corresponding ob-
+served data± SD. AS: activity score, po: oral
+
+--- Page 42 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 42 of 53
+0 10 20
+Time [hours]
+0
+50
+100
+150Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Seeringer  2008, n=4, AS=0.0
+(S)-metoprolol
+(R)-metoprolol
+0 10 20
+Time [hours]
+0
+50
+100
+150Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Seeringer  2008, n=13, AS=2.0
+(S)-metoprolol
+(R)-metoprolol
+0 10 20
+Time [hours]
+0
+50
+100
+150Plasma concentration [ng/ml]
+(d) Metoprolol tartrate - 
+po 100 mg, single dose
+Seeringer  2008, n=12, AS=3.0
+(S)-metoprolol
+(R)-metoprolol
+Figure S3.2.11: Metoprolol plasma concentrations of the modeled CYP2D6 drug-
+gene interaction. Model predictions of ( S)-metoprolol and ( R)-metoprolol plasma
+concentration-time proﬁles of the CYP2D6 DGI study, compared to observed data [46]
+(linear representation). Population predictions (n=100) are shown as lines with ribbons
+(arithmetic mean± standard deviation (SD)), symbols represent the corresponding ob-
+served data± SD. AS: activity score, po: oral
+0 20 40
+Time [hours]
+0
+100
+200
+300Plasma concentration [ng/ml]
+(b) Metoprolol tartrate - 
+po 100 mg, single dose
+Sharma  2005, n=4, AS=0.0
+(S)-metoprolol
+(R)-metoprolol
+0 20 40
+Time [hours]
+0
+100
+200
+300Plasma concentration [ng/ml]
+(c) Metoprolol tartrate - 
+po 100 mg, single dose
+Sharma  2005, n=16, AS=1.5
+(S)-metoprolol
+(R)-metoprolol
+Figure S3.2.12: Metoprolol plasma concentrations of the modeled CYP2D6 drug-
+gene interaction. Model predictions of metoprolol, ( S)-metoprolol and (R)-metoprolol
+plasma concentration-time proﬁles of the CYP2D6 DGI study, compared to observed
+data [47] (linear representation). Population predictions (n=100) are shown as lines
+with ribbons (arithmetic mean± standard deviation (SD)), symbols represent the cor-
+responding observed data± SD. AS: activity score, po: oral
+
+--- Page 43 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 43 of 53
+S3.3 Model evaluation
+S3.3.1 Metoprolol CYP2D6 DGI AUC last and Cmax ratio plots
+100 101
+Observed DGI AUClast ratio
+100
+101
+Predicted DGI AUClast ratio
+(a) Predicted vs observed - 
+ DGI AUClast ratios
+metoprolol 
+(S)-metoprolol
+(R)-metoprolol
+-hydroxymetoprolol
+100 101
+Observed DGI Cmax ratio
+100
+101
+Predicted DGI Cmax ratio
+(b) Predicted vs observed - 
+ DGI Cmax ratios
+metoprolol 
+(S)-metoprolol
+(R)-metoprolol
+-hydroxymetoprolol
+Figure S3.3.13: Predicted versus observed metoprolol DGI ratios. Comparison of pre-
+dicted versus observed AUC last ratios (a) and C max ratios (b) for metoprolol CYP2D6
+DGI-studies. The straight black line indicates the line of identity, curved black lines
+show prediction success limits proposed by Guest et al. including 1.25-fold variability
+[13]. Solid light grey lines indicate 2-fold deviation, dashed light grey lines show 1.25-
+fold deviation. AUC last: AUC from the time of the ﬁrst concentration measurement to
+the last time point of concentration measurement, C max: peak plasma concentration,
+DGI: drug-gene interaction
+
+--- Page 44 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 44 of 53
+S3.3.2 Geometric mean fold error of predicted metoprolol DGI AUC last and Cmax ratios
+Table S3.3.2: Geometric mean fold error of predicted metoprolol DGI AUClast and Cmax ratios
+Activity CYP2D6 CYP2D6 DGI AUC last ratio DGI C max ratio
+Molecule Dosing score Genotype Phenotype Pred Obs Pred/Obs Pred Obs Pred/Obs Reference
+α-hydroxymetoprolol 100 mg, tab, sd 0.5 *10/*10 IM 0.46 0.31 1.46 0.36 0.23 1.56 Bae et al. 2014 [3]
+α-hydroxymetoprolol 100 mg, tab, sd 1.25 *1/*10 NM 0.93 1.00 0.92 0.83 0.73 1.14 Jin et al. 2008 [19]
+α-hydroxymetoprolol 100 mg, tab, sd 0.5 *10/*10 IM 0.54 0.49 1.09 0.37 0.34 1.06 Jin et al. 2008 [19]
+metoprolol 100 mg, tab, sd 0.5 *10/*10 IM 3.30 5.58 1.69 2.08 2.77 0.75 Bae et al. 2014 [3]
+metoprolol 100 mg, tab, sd - - PM 3.66 3.36 1.09 2.17 2.86 0.76 Hamelin et al. 2000 [14]
+metoprolol 100 mg, tab, sd 1.25 *1/*10 NM 1.50 2.08 0.72 1.33 1.70 0.78 Jin et al. 2008 [19]
+metoprolol 100 mg, tab, sd 0.5 *10/*10 IM 3.07 4.49 0.68 2.09 3.18 0.66 Jin et al. 2008 [19]
+metoprolol 100 mg, -, sd 0 † PM 3.79 3.12 1.22 2.14 2.44 0.88 Sharma et al. 2005 [47]
+(R)-metoprolol 100 mg, tab, sd 1.25 *1/*10 NM 1.65 1.36 1.22 1.52 1.19 1.28 Huang et al. 1999 [17]
+(R)-metoprolol 100 mg, tab, sd 0.5 *10/*10 IM 2.82 2.82 1.00 1.95 2.21 0.89 Huang et al. 1999 [17]
+(R)-metoprolol 100 mg, tab, sd 3 † UM 0.41 0.39 1.04 0.62 0.52 1.18 Seeringer et al. 2008 [46]
+(R)-metoprolol 100 mg, tab, sd 0 † PM 8.76 7.67 1.14 3.37 3.36 1.00 Seeringer et al. 2008 [46]
+(R)-metoprolol 100 mg, -, sd 0 † PM 4.09 3.79 1.08 2.33 2.98 0.78 Sharma et al. 2005 [47]
+(S)-metoprolol 100 mg, tab, sd 1.25 *1/*10 NM 1.54 1.27 1.21 1.41 1.05 1.34 Huang et al. 1999 [17]
+(S)-metoprolol 100 mg, tab, sd 0.5 *10/*10 IM 2.42 2.17 1.11 1.71 1.72 0.99 Huang et al. 1999 [17]
+(S)-metoprolol 100 mg, tab, sd 3 † UM 0.38 0.41 0.93 0.61 0.59 1.02 Seeringer et al. 2008 [46]
+(S)-metoprolol 100 mg, tab, sd 0 † PM 6.67 5.22 1.28 2.68 2.33 1.15 Seeringer et al. 2008 [46]
+(S)-metoprolol 100 mg, -, sd 0 † PM 3.38 2.72 1.25 2.07 2.38 0.87 Sharma et al. 2005 [47]
+Overall GMFE 1.21 (1.00–1.69) 1.21 (1.00–1.56)
+18/18 with GMFE≤ 2 18/18 with GMFE ≤ 2
+Ratios within the limits of Guest et al. [13] (including 1.25-fold deviation) 18/18 17/18
+-: not available, † : mixed genotype (given in publication), AUClast: AUC from the time of the ﬁrst concentration measurement to the last time point of concentration measurement,
+Cmax: peak plasma concentration, CYP2D6: cytochrome P450 2D6, IM: intermediate metabolizer, NM: normal metabolizer, Obs: observed, PM: poor metabolizer, Pred: predicted,
+sd: single dose, tab: tablet, UM: ultrarapid metabolizer
+
+--- Page 45 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 45 of 53
+S4 System-dependent parameters
+Details on the implementation of CYP2D6 are summarized in Table S4.0.1.
+Table S4.0.1: System-dependent parameters
+Enyzme Reference concentration Localization Half-life
+Meana Relative expressionb Liver [h] Intestine [h]
+CYP2D6 0.40 [45] RT-PCR [38] intracellular 51 [38] 23 [38]
+EHC fraction: Fraction of biliary secreted compound directly entering the duodenum = 1
+a: µmol protein/l in the tissue of highest expression
+b: In the different organs (PK-Sim expression database proﬁle)
+CYP2D6: cytochrome P450 2D6, EHC: enterohepatic circulation, RT-PCR: reverse transcription-
+polymerase chain reaction proﬁle
+
+--- Page 46 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 46 of 53
+S5 Abbreviations
+ρi ith observed plasma AUClast or Cmax value
+ˆρi ith predicted plasma AUClast or Cmax value
+ADME Absorption, distribution, metabolism and excretion
+AS CYP2D6 activity score
+AUC Area under the plasma concentration-time curve
+AUClast AUC from the time of the ﬁrst concentration measurement to the last time
+point of concentration measurement
+BA Bioavailability
+bid Twice daily
+BCS Biopharmaceutics Classiﬁcation System
+ci ith observed plasma concentration
+ˆci ith predicted plasma concentration
+CL Clearance
+CLhep, unsp. Unspeciﬁc hepatic clearance
+Cmax Peak plasma concentration
+CR Controlled release
+
+--- Page 47 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 47 of 53
+CYP2B6 Cytochrome P450 2B6
+CYP2C9 Cytochrome P450 2C9
+CYP2D6 Cytochrome P450 2D6
+CYP3A4 Cytochrome P450 3A4
+DDI Drug-drug interaction
+DGI Drug-gene interaction
+EHC Enterohepatic circulation
+FDA U. S. Food and Drug Administration
+fu Fraction unbound
+g- Genotyped
+GFR Glomerular ﬁltration rate
+GMFE Geometric mean fold error
+ICRP International Commission on Radiological Protection
+IM Intermediate metabolizer
+inf Infusion
+iv Intravenous
+kcat Catalytic rate constant
+
+--- Page 48 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 48 of 53
+kcat, rel Catalytic rate constant relative to AS=2
+Km Michaelis-Menten constant
+MRD Mean relative deviation
+MW Molecular weight
+NHANES Third National Health and Nutrition Examination Survey
+NM Normal metabolizer
+NR Normal release
+p- Phenotyped
+PBPK Physiologically based pharmacokinetic
+pKa Acid dissociation constant
+PM Poor metabolizer
+po Oral
+QSAR Quantitative structure-activity relationship
+sd Single dose
+sol Oral solution
+tab Tablet
+UM Ultrarapid metabolizer
+
+--- Page 49 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 49 of 53
+vmax Maximum reaction velocity
+Bibliography
+1. Austin, R. P ., Barton, P ., Cockroft, S. L., Wenlock, M. C. & Riley, R. J. The inﬂuence
+of nonspeciﬁc microsomal binding on apparent intrinsic clearance, and its predic-
+tion from physicochemical properties. Drug Metabolism and Disposition 30, 1497–
+1503 (2002).
+2. Avdeef, A. & Berger, C. M. pH-metric solubility.: 3. Dissolution titration template
+method for solubility determination. European Journal of Pharmaceutical Sciences 14,
+281–291 (2001).
+3. Bae, S. H., Lee, J. K., Cho, D.-Y. & Bae, S. K. Simultaneous determination of meto-
+prolol and its metabolites, α-hydroxymetoprolol and O-desmethylmetoprolol, in
+human plasma by liquid chromatography with tandem mass spectrometry: Appli-
+cation to the pharmacokinetics of metoprolol associated with CYP2D6 g.Journal of
+separation science 37, 1256–64 (June 2014).
+4. Bennett, P . N., John, V . A. & Whitmarsh, V . B. Effect of rifampicin on metopro-
+lol and antipyrine kinetics. British journal of clinical pharmacology 13, 387–91 (Mar.
+1982).
+5. Berger, B., Bachmann, F., Duthaler, U., Krähenbühl, S. & Haschke, M. Cytochrome
+P450 enzymes involved in metoprolol metabolism and use of metoprolol as a
+CYP2D6 phenotyping probe drug. Frontiers in Pharmacology 9, 1–11 (2018).
+6. Boldhane, S. & Kuchekar, B. Development and optimization of metoprolol succi-
+nate gastroretentive drug delivery system. Acta Pharmaceutica 60, 415–425 (2010).
+7. Bozkurt, A., Ba¸ sçi, N. B., I¸ simer, A., Sayal, A. & Kayaalp, S. O. Metabolic ratios of
+four probes of CYP2D6 in Turkish subjects: A cross-over study.European Journal of
+Drug Metabolism and Pharmacokinetics 21, 309–314 (1996).
+8. Cerqueira, P . M. et al. Enantioselectivity in the steady-state pharmacokinetics of
+metoprolol in hypertensive patients. Chirality 11, 591–597.
+9. Chellingsworth, M. C., Laugher, S., Akhlaghi, S., Jack, D. B. & Kendall, M. J. The
+effects of ranitidine and cimetidine on the pharmacokinetics and pharmacody-
+namics of metoprolol. Alimentary pharmacology & therapeutics 2, 521–7 (Dec. 1988).
+10. ClinCalc LLC. ClinCalc DrugStats Database https://clincalc.com/Drugstats/
+(2020).
+11. Damy, T., Pousset, F., Caplain, H., Hulot, J.-S. S. & Lechat, P . Pharmacokinetic and
+pharmacodynamic interactions between metoprolol and dronedarone in extensive
+and poor CYP2D6 metabolizers healthy subjects. Fundamental and Clinical Pharma-
+cology 18, 113–123 (Feb. 2004).
+
+--- Page 50 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 50 of 53
+12. Godbillon, J. et al. Investigation of drug absorption from the gastrointestinal tract
+of man. III. Metoprolol in the colon.British journal of clinical pharmacology 19 Suppl
+2, 113S–118S (Apr. 1985).
+13. Guest, E. J., Aarons, L., Houston, J. B., Rostami-Hodjegan, A. & Galetin, A. Cri-
+tique of the two-fold measure of prediction success for ratios: application for the
+assessment of drug-drug interactions. Drug metabolism and disposition: the biological
+fate of chemicals 39, 170–3 (Feb. 2011).
+14. Hamelin, B. A. et al. Signiﬁcant interaction between the nonprescription antihis-
+tamine diphenhydramine and the CYP2D6 substrate metoprolol in healthy men
+with high or low CYP2D6 activity.Clinical pharmacology and therapeutics 67, 466–77
+(May 2000).
+15. Hemeryck, A., Lefebvre, R. A., De Vriendt, C. & Belpaire, F. M. Paroxetine affects
+metoprolol pharmacokinetics and pharmacodynamics in healthy volunteers.Clin-
+ical pharmacology and therapeutics 67, 283–91 (Mar. 2000).
+16. Houtzagers, J. J., Streurman, O. & Regårdh, C. G. The effect of pretreatment with
+cimetidine on the bioavailability and disposition of atenolol and metoprolol.British
+journal of clinical pharmacology 14, 67–72 (July 1982).
+17. Huang, J., Chuang, S. K., Cheng, C. L. & Lai, M. L. Pharmacokinetics of metoprolol
+enantiomers in Chinese subjects of major CYP2D6 genotypes.Clinical pharmacology
+and therapeutics 65, 402–7 (Apr. 1999).
+18. Jack, D. B. et al. The effect of hydralazine on the pharmacokinetics of three different
+beta adrenoceptor antagonists: Metoprolol, nadolol, and acebutolol.Biopharmaceu-
+tics & drug disposition 3, 47–54.
+19. Jin, S. K. et al. Inﬂuence of CYP2D6*10 on the pharmacokinetics of metoprolol in
+healthy Korean volunteers. Journal of clinical pharmacy and therapeutics 33, 567–73.
+20. Johnson, J. A. & Burlew, B. S. Metoprolol metabolism via cytochrome P4502D6 in
+ethnic populations. Drug metabolism and disposition: the biological fate of chemicals 24,
+350–5 (Mar. 1996).
+21. Johnson, J. A. & Burlew, B. S. Metoprolol metabolism via cytochrome P4502D6 in
+ethnic populations. Drug metabolism and disposition: the biological fate of chemicals 24,
+350–5 (Mar. 1996).
+22. Johnsson, G., Regärdh, C.-G. & Sölvell, L. Combined pharmacokinetic and phar-
+macodynamic studies in man of the adrenergicβ1-receptor antagonist metoprolol.
+Acta Pharmacologica et T oxicologica36, 31–44 (Mar. 1975).
+23. Kelly, J. G., Salem, S. A., Kinney, C. D., Shanks, R. G. & McDevitt, D. G. Effects of
+ranitidine on the disposition of metoprolol. British Journal of Clinical Pharmacology
+19, 219–224 (Feb. 1985).
+24. Kim, S. et al. PubChem 2019 update: Improved access to chemical data. Nucleic
+Acids Research 47, D1102–D1109 (2019).
+
+--- Page 51 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 51 of 53
+25. Kirchheiner, J. et al. Impact of the ultrarapid metabolizer genotype of cytochrome
+P450 2D6 on metoprolol pharmacokinetics and pharmacodynamics. Clinical phar-
+macology and therapeutics 76, 302–12 (Oct. 2004).
+26. Krauwinkel, W. et al. The effect of mirabegron, a potent and selectiveβ3-adrenoceptor
+agonist, on the pharmacokinetics of CYP2D6 substrates desipramine and meto-
+prolol. European journal of drug metabolism and pharmacokinetics39, 43–52 (Mar. 2014).
+27. Krösser, S. et al. Investigation of sarizotan’s impact on the pharmacokinetics of
+probe drugs for major cytochrome P450 isoenzymes: a combined cocktail trial.
+European Journal of Clinical Pharmacology 62, 277–84.
+28. Langenbucher, F. Linearization of dissolution rate curves by the Weibull distribu-
+tion. The Journal of pharmacy and pharmacology 24, 979–81. http://www.ncbi.nlm.
+nih.gov/pubmed/4146531 (Dec. 1972).
+29. Lennard, M. S., Tucker, G. T., Silas, J. H. & Woods, H. F. Debrisoquine polymor-
+phism and the metabolism and action of metoprolol, timolol, propranolol and
+atenolol. Xenobiotica 16, 435–447.
+30. Luzier, A. B. et al. Gender-related effects on metoprolol pharmacokinetics and
+pharmacodynamics in healthy volunteers.Clinical pharmacology and therapeutics 66,
+594–601 (Dec. 1999).
+31. Luzier, A. B. et al. Gender-related effects on metoprolol pharmacokinetics and
+pharmacodynamics in healthy volunteers.Clinical pharmacology and therapeutics 66,
+594–601 (Dec. 1999).
+32. Mateus, A., Matsson, P . & Artursson, P . A high-throughput cell-based method to
+predict the unbound drug fraction in the brain. Journal of Medicinal Chemistry 57,
+3005–3010.
+33. Mautz, D. S., Nelson, W. L. & Shen, D. D. Regioselective and stereoselective oxi-
+dation of metoprolol and bufuralol catalyzed by microsomes containing cDNA-
+expressed human P4502D6. Drug metabolism and disposition: the biological fate of
+chemicals 23, 513–7 (Apr. 1995).
+34. Nathanson, J. A. Stereospeciﬁcity of beta adrenergic antagonists: R-enantiomers
+show increased selectivity for beta-2 receptors in ciliary process. The Journal of
+pharmacology and experimental therapeutics 245, 94–101 (Apr. 1988).
+35. National Center for Health Statistics Hyattsville MD 20782. Third National Health
+and Nutrition Examination Survey, (NHANES III) tech. rep. (1997).
+36. Novartis Pharmaceuticals Corporation. Lopressor® tablet and injection - Prescribing
+information https : / / www . accessdata . fda . gov / drugsatfda % 7B % 5C _ %7Ddocs /
+label/2008/017963s062,018704s021lbl.pdf (2020).
+37. Open Systems Pharmacology Suite Community. Open Systems Pharmacology Suite
+Manual, Version 7.4.https://github.com/Open-Systems-Pharmacology/OSPSuite.
+Documentation/ blob /master/ Open %20Systems% 20Pharmacology% 20Suite . pdf
+(2018).
+
+--- Page 52 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 52 of 53
+38. Open Systems Pharmacology Suite Community. PK-Sim ® Ontogeny Database Doc-
+umentation, Version 7.3. https : / / github . com / Open - Systems - Pharmacology /
+OSPSuite . Documentation / blob / master / PK - Sim % 20Ontogeny % 20Database %
+20Version%207.3.pdf (2018).
+39. Parker, R. B. & Soberman, J. E. Effects of paroxetine on the pharmacokinetics and
+pharmacodynamics of immediate-release and extended-release metoprolol. Phar-
+macotherapy 31, 630–641 (2011).
+40. Plosker, G. L. & Clissold, S. P . Controlled Release Metoprolol Formulations. Drugs
+43, 382–414 (Mar. 1992).
+41. Regårdh, C. G., Borg, K. O., Johansson, R., Johnsson, G. & Palmer, L. Pharmacoki-
+netic studies on the selective beta1-receptor antagonist metoprolol in man. Journal
+of pharmacokinetics and biopharmaceutics 2, 347–64 (Aug. 1974).
+42. Regårdh, C. G. & Johnsson, G. Clinical Pharmacokinetics of Metoprolol. Clinical
+Pharmacokinetics 5, 557–569 (1980).
+43. Rodgers, T., Leahy, D. & Rowland, M. Physiologically based pharmacokinetic mod-
+eling 1: predicting the tissue distribution of moderate-to-strong bases. Journal of
+pharmaceutical sciences 94, 1259–76. http : / / www . ncbi . nlm . nih . gov / pubmed /
+15858854 (June 2005).
+44. Rodgers, T. & Rowland, M. Physiologically based pharmacokinetic modelling 2:
+predicting the tissue distribution of acids, very weak bases, neutrals and zwitteri-
+ons. Journal of pharmaceutical sciences 95, 1238–57. arXiv: z0024 (June 2006).
+45. Rodrigues, A. D. Integrated cytochrome P450 reaction phenotyping: attempting
+to bridge the gap between cDNA-expressed cytochromes P450 and native human
+liver microsomes. Biochemical pharmacology 57, 465–80 (1999).
+46. Seeringer, A., Brockmöller, J., Bauer, S. & Kirchheiner, J. Enantiospeciﬁc pharma-
+cokinetics of metoprolol in CYP2D6 ultra-rapid metabolizers and correlation with
+exercise-induced heart rate.European journal of clinical pharmacology 64, 883–8 (Sept.
+2008).
+47. Sharma, A. et al. Modulation of Metoprolol Pharmacokinetics and Hemodynam-
+ics by Diphenhydramine Coadministration during Exercise Testing in Healthy
+Premenopausal Women. Journal of Pharmacology and Experimental Therapeutics 313,
+1172–1181 (June 2005).
+48. Stout, S. M. et al. Inﬂuence of metoprolol dosage release formulation on the phar-
+macokinetic drug interaction with paroxetine. Journal of clinical pharmacology 51,
+389–96 (Mar. 2011).
+49. Tanaka, G. & Kawamura, H. Anatomical and physiological characteristics for Asian
+reference man: male and female of different ages: Tanaka model. Division of Ra-
+dioecology, National Institute of Radiological Sciences. Hitachinaka 311-12 Japan.
+NIRS-M-115 (1996).
+
+--- Page 53 ---
+Pharmaceutics 2020, 12, 1200; doi.org/10.3390/pharmaceutics12121200 53 of 53
+50. Thelen, K. et al. Evolution of a detailed physiological model to simulate the gas-
+trointestinal transit and absorption process in humans, Part 1: Oral solutions.Jour-
+nal of Pharmaceutical Sciences 100, 5324–5345 (Dec. 2011).
+51. U.S. Food and Drug Administration. Drug Development and Drug Interactions: T able
+of Substrates, Inhibitors and Inducers | FDA https://www.fda.gov/drugs/drug-
+interactions- labeling/drug- development- and- drug- interactions- table-
+substrates-inhibitors-and-inducers (2020).
+52. Valentin, J. Basic anatomical and physiological data for use in radiological pro-
+tection: reference values. A report of age- and gender-related differences in the
+anatomical and physiological characteristics of reference individuals. ICRP Publi-
+cation 89. Annals of the ICRP 32, 5–265 (2002).
+53. Watanabe, R. et al. Predicting Fraction Unbound in Human Plasma from Chemical
+Structure: Improved Accuracy in the Low Value Ranges. Molecular Pharmaceutics
+15, 5302–5311 (2018).
+54. Werner, U. et al. Celecoxib inhibits metabolism of cytochrome P450 2D6 substrate
+metoprolol in humans. Clinical pharmacology and therapeutics 74, 130–137.
+55. Wishart, D. S. et al. HMDB 4.0: the human metabolome database for 2018. Nucleic
+Acids Research 46, D608–D617 (Jan. 2018).
+56. Wojtyniak, J. G., Britz, H., Selzer, D., Schwab, M. & Lehr, T. Data Digitizing: Ac-
+curate and Precise Data Extraction for Quantitative Systems Pharmacology and
+Physiologically-Based Pharmacokinetic Modeling. CPT: Pharmacometrics and Sys-
+tems Pharmacology 9, 322–331 (2020).
+57. Zhao, Y. et al. High-throughput logP measurement using parallel liquid chromatog-
+raphy/ultraviolet/mass spectrometry and sample-pooling. Rapid communications
+in mass spectrometry : RCM 16, 1548–55 (2002).
