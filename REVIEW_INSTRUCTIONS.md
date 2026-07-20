@@ -47,14 +47,19 @@ Review the following as one linked package:
 2. Validate observed-data files for parseable numeric values, non-negative concentrations, non-negative times, duplicate time points, time ordering, units, and available sample-size metadata. A literal `NaN` is permitted only in an auxiliary uncertainty column when it is the documented snapshot representation of an unavailable value. It is not permitted in time or concentration data, and missing uncertainty must not be imputed.
 3. Require every observed-data file to be mapped exactly once or explicitly excluded with a documented rationale.
 4. Compare every narrative GMFE, ratio, prediction-success rate, and other numerical performance statement with the generated table or machine-readable diagnostic output from the same render.
-5. Compare the current snapshot with the reviewed baseline. Require a source citation and a documented rationale for every changed parameter, output selection, observed-data mapping, or simulation label, except a parameter explicitly classified as optimized. For an optimized parameter, confirm the `ParameterIdentification` classification only.
-6. Validate simulation outputs for finite, non-negative concentrations, expected analytes, monotonic time grids, and explicit simulation completion. Do not accept partial or failed outputs as qualification evidence.
-7. Reconcile study metadata across observed-data name, simulation, mapping, figure caption, and report text. Check route, formulation, dose regimen, analyte, population, CYP2D6 phenotype or activity score, sex, and fed state where applicable.
-8. The review pipeline must record a cryptographic hash for each local manuscript and supplement used as a source. Its local provenance records must link every observed-data study and key parameter group to a stable source location, such as a table, figure, page, or section. Do not add these review records to qualification reports.
-9. The review pipeline must produce a qualification-coverage summary that counts studies and stratifies them by analyte, route, formulation, dose regimen, population, and CYP2D6 phenotype or activity score. Flag strata with no qualifying observed data or simulations. Do not add this review summary to qualification reports.
-10. Perform a granular comparison of in-scope parameters before approval. The scope is limited to drug-dependent parameters, formulation parameters, and parameters of active metabolism or transport pathways. Preserve every active in-scope profile-specific override. Do not treat a parameter class as reviewed when only one relevant analyte, metabolite, phenotype, activity-score, formulation, or population-specific value was checked.
 
-## 4.2 Local Review Pipeline Records
+## 4.2 Local Render Required Checks
+
+The following checks require a local render of the repository and access to raw simulation outputs, not just the final PDF and online repo files.
+
+1. Compare the current snapshot with the reviewed baseline. Require a source citation and a documented rationale for every changed parameter, output selection, observed-data mapping, or simulation label, except a parameter explicitly classified as optimized. For an optimized parameter, confirm the `ParameterIdentification` classification only.
+2. Validate simulation outputs for finite, non-negative concentrations, expected analytes, monotonic time grids, and explicit simulation completion. Do not accept partial or failed outputs as qualification evidence.
+3. Reconcile study metadata across observed-data name, simulation, mapping, figure caption, and report text. Check route, formulation, dose regimen, analyte, population, CYP2D6 phenotype or activity score, sex, and fed state where applicable.
+4. The review pipeline must record a cryptographic hash for each local manuscript and supplement used as a source. Its local provenance records must link every observed-data study and key parameter group to a stable source location, such as a table, figure, page, or section. Do not add these review records to qualification reports.
+5. The review pipeline must produce a qualification-coverage summary that counts studies and stratifies them by analyte, route, formulation, dose regimen, population, and CYP2D6 phenotype or activity score. Flag strata with no qualifying observed data or simulations. Do not add this review summary to qualification reports.
+6. Perform a granular comparison of in-scope parameters before approval. The scope is limited to drug-dependent parameters, formulation parameters, and parameters of active metabolism or transport pathways. Preserve every active in-scope profile-specific override. Do not treat a parameter class as reviewed when only one relevant analyte, metabolite, phenotype, activity-score, formulation, or population-specific value was checked.
+
+## 4.3 Local Review Pipeline Records
 
 Store generated review records only in the ignored `Evaluation/review/` folder of each model repository:
 
