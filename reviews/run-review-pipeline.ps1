@@ -9,6 +9,7 @@ $workspaceRoot = Split-Path $PSScriptRoot -Parent
 $literatureRoot = Join-Path $workspaceRoot 'literature'
 $pdfExtractor = Join-Path $PSScriptRoot 'extract-pdf-text.py'
 $parameterMappingFile = Join-Path $PSScriptRoot 'source-parameter-table-mappings.csv'
+$residualClassificationFile = Join-Path $PSScriptRoot 'snapshot-residual-classifications.csv'
 $sourceTextRoot = Join-Path (Join-Path $workspaceRoot 'tmp') 'review-source-text'
 if ([string]::IsNullOrWhiteSpace($PythonExecutable)) {
   $python = Get-Command python -ErrorAction SilentlyContinue
@@ -20,38 +21,11 @@ if ([string]::IsNullOrWhiteSpace($PythonExecutable)) {
 function Write-Utf8Lf {
   param(
     [Parameter(Mandatory)] [string]$Path,
-    [Parameter(Mandatory)] [AllowEmptyString()] [string[]]$Lines
+    [AllowNull()] [AllowEmptyString()] [string[]]$Lines = @()
   )
 
-  $content = ($Lines -join "`n") + "`n"
+  $content = (@($Lines) -join "`n") + "`n"
   [System.IO.File]::WriteAllText($Path, $content, [System.Text.UTF8Encoding]::new($false))
-}
-
-function Get-Route {
-  param([string]$Label)
-
-  if ($Label -match '(?i)(^|[\s,])-?iv([\s,]|$)') { return 'IV' }
-  if ($Label -match '(?i)(^|[\s,])po([\s,]|$)|\boral\b') { return 'PO' }
-  return 'Not declared'
-}
-
-function Get-Formulation {
-  param([string]$Label)
-
-  if ($Label -match '(?i)\bIR\b') { return 'IR' }
-  if ($Label -match '(?i)\bCR\b') { return 'CR' }
-  if ($Label -match '(?i)\btablet\b') { return 'Tablet' }
-  if ($Label -match '(?i)\bcapsule\b') { return 'Capsule' }
-  if ($Label -match '(?i)\bsolution\b') { return 'Solution' }
-  return 'Not declared'
-}
-
-function Get-Phenotype {
-  param([string]$Label)
-
-  if ($Label -match '(?i)AS\s*=\s*([^,\s)]+)') { return "AS=$($Matches[1])" }
-  if ($Label -match '(?i)(^|[\s,(])(PM|IM|NM|UM|EM)([\s,)]|$)') { return $Matches[2].ToUpperInvariant() }
-  return 'Not declared'
 }
 
 function Get-SourceHint {
@@ -69,11 +43,33 @@ function Get-SourceHint {
   }) -join '; '
 }
 
+function Get-OriginClassification {
+  param([string]$SourceHint)
+
+  if ($SourceHint -match '(?i)Source:\s*ParameterIdentification|Description:\s*Optimized') {
+    return 'Optimized'
+  }
+  if ($SourceHint -match '(?i)Source:\s*Publication') {
+    return 'Publication-derived'
+  }
+  if ($SourceHint -match '(?i)Source:\s*Database') {
+    return 'Database-derived'
+  }
+  if ($SourceHint -match '(?i)Source:\s*Assumption|DataSource=ASSUMED') {
+    return 'Assumed or implementation decision'
+  }
+  if ([string]::IsNullOrWhiteSpace($SourceHint)) {
+    return 'No explicit origin'
+  }
+  return 'Other recorded origin'
+}
+
 function Get-ScopedNamedParameters {
   param(
     [object]$Node,
     [Parameter(Mandatory)] [string]$Scope,
-    [Parameter(Mandatory)] [string]$Context
+    [Parameter(Mandatory)] [string]$Context,
+    [string]$ProfileStatus = 'Default or unspecified'
   )
 
   if ($null -eq $Node -or $Node -is [string] -or $Node -is [ValueType]) {
@@ -97,6 +93,9 @@ function Get-ScopedNamedParameters {
     ''
   }
   $nodeContext = if ([string]::IsNullOrWhiteSpace($label)) { $Context } else { "$Context|$label" }
+  if ('IsDefault' -in $names) {
+    $ProfileStatus = if ([bool]$Node.IsDefault) { 'Default profile' } else { 'Non-default override' }
+  }
   foreach ($qualifierName in @('Molecule', 'DataSource')) {
     if ($qualifierName -in $names) {
       $qualifierValue = [string]$Node.$qualifierName
@@ -116,6 +115,8 @@ function Get-ScopedNamedParameters {
           SnapshotValue = [string]$parameter.Value
           SnapshotUnit = if ('Unit' -in $parameterNames) { [string]$parameter.Unit } else { '' }
           SnapshotSourceHint = Get-SourceHint -Parameter $parameter
+          OriginClassification = Get-OriginClassification -SourceHint (Get-SourceHint -Parameter $parameter)
+          ProfileStatus = $ProfileStatus
         }
       }
     }
@@ -126,7 +127,7 @@ function Get-ScopedNamedParameters {
       continue
     }
     $childScope = if ($property.Name -eq 'Processes') { 'Metabolism/transport pathway' } else { $Scope }
-    Get-ScopedNamedParameters -Node $property.Value -Scope $childScope -Context "$nodeContext|$($property.Name)"
+    Get-ScopedNamedParameters -Node $property.Value -Scope $childScope -Context "$nodeContext|$($property.Name)" -ProfileStatus $ProfileStatus
   }
 }
 
@@ -186,6 +187,20 @@ if (Test-Path -LiteralPath $parameterMappingFile) {
   }
 }
 
+$residualClassifications = @{}
+if (Test-Path -LiteralPath $residualClassificationFile) {
+  Import-Csv -LiteralPath $residualClassificationFile | ForEach-Object {
+    if ([string]::IsNullOrWhiteSpace($_.Repository) -or [string]::IsNullOrWhiteSpace($_.ParameterPath) -or [string]::IsNullOrWhiteSpace($_.Classification)) {
+      throw "Snapshot residual classification has no repository, parameter path, or classification: $residualClassificationFile"
+    }
+    $key = "$($_.Repository)`n$($_.ParameterPath)"
+    if ($residualClassifications.ContainsKey($key)) {
+      throw "Duplicate snapshot residual classification: $($_.Repository) | $($_.ParameterPath)"
+    }
+    $residualClassifications[$key] = $_
+  }
+}
+
 foreach ($repository in $repositories) {
   $reviewRoot = Join-Path $repository.FullName 'Evaluation/review'
   New-Item -ItemType Directory -Force -Path $reviewRoot | Out-Null
@@ -198,32 +213,6 @@ foreach ($repository in $repositories) {
   }
 
   $mapping = Get-Content -LiteralPath $mappingFile.FullName -Raw | ConvertFrom-Json
-  $provenanceFile = Join-Path $reviewRoot 'observed-data-provenance.csv'
-  if (-not (Test-Path -LiteralPath $provenanceFile)) {
-    $provenanceRows = foreach ($entry in $mapping.ObservedDataMappings) {
-      $label = $entry.Id
-      [pscustomobject]@{
-        ObservedDataFile = Split-Path $entry.Path -Leaf
-        ObservedDataId = $label
-        StudyLabel = ($label -split ',')[0].Trim()
-        SourceFile = ''
-        SourceSHA256 = ''
-        SourceLocation = ''
-        Analyte = ''
-        Route = Get-Route $label
-        Formulation = Get-Formulation $label
-        DoseRegimen = ''
-        Population = ''
-        Sex = ''
-        FedState = ''
-        CYP2D6Group = Get-Phenotype $label
-        MappingIdentifier = $entry.Path
-        ReviewStatus = 'Needs source and metadata confirmation'
-      }
-    }
-    Write-Utf8Lf -Path $provenanceFile -Lines ($provenanceRows | ConvertTo-Csv -NoTypeInformation)
-  }
-
   Write-Utf8Lf -Path (Join-Path $reviewRoot 'source-hashes.csv') -Lines ($hashRecords | ConvertTo-Csv -NoTypeInformation)
 
   $snapshotFile = Get-ChildItem -LiteralPath $repository.FullName -Filter '*.json' -File |
@@ -235,133 +224,108 @@ foreach ($repository in $repositories) {
   $snapshot = Get-Content -LiteralPath $snapshotFile.FullName -Raw | ConvertFrom-Json
   $snapshotParameters = @(Get-InScopeParameters -Snapshot $snapshot |
     Sort-Object ParameterScope, ParameterPath, SnapshotValue, SnapshotUnit)
-  Write-Utf8Lf -Path (Join-Path $reviewRoot 'snapshot-parameters.csv') -Lines ($snapshotParameters | ConvertTo-Csv -NoTypeInformation)
-
-  $snapshotPaths = @{}
+  $snapshotParametersByPath = @{}
   foreach ($snapshotParameter in $snapshotParameters) {
-    $snapshotPaths[$snapshotParameter.ParameterPath] = $true
-  }
-  foreach ($sourceKey in @($sourceComparisons.Keys | Where-Object { $_.StartsWith("$($repository.Name)`n") })) {
-    $sourceParameterPath = $sourceKey.Substring($repository.Name.Length + 1)
-    if (-not $snapshotPaths.ContainsKey($sourceParameterPath)) {
-      throw "$($repository.Name): source parameter mapping does not match a snapshot parameter: $sourceParameterPath"
-    }
-  }
-
-  $comparisonFile = Join-Path $reviewRoot 'parameter-comparison.csv'
-  $existingComparisons = @{}
-  if (Test-Path -LiteralPath $comparisonFile) {
-    Import-Csv -LiteralPath $comparisonFile | ForEach-Object {
-      $existingComparisons[$_.ParameterPath] = $_
-    }
+    $snapshotParametersByPath[$snapshotParameter.ParameterPath] = $snapshotParameter
   }
   $hashByFile = @{}
   foreach ($hashRecord in $hashRecords) {
     $hashByFile[$hashRecord.SourceFile] = $hashRecord.SHA256
   }
-  $comparisonRows = foreach ($parameter in $snapshotParameters) {
-    $sourceKey = "$($repository.Name)`n$($parameter.ParameterPath)"
-    $hasSourceComparison = $sourceComparisons.ContainsKey($sourceKey)
-    $existing = if ($hasSourceComparison) {
-      $sourceComparisons[$sourceKey]
-    } else {
-      $existingComparisons[$parameter.ParameterPath]
+  $tableRows = foreach ($sourceKey in @($sourceComparisons.Keys | Where-Object { $_.StartsWith("$($repository.Name)`n") } | Sort-Object)) {
+    $source = $sourceComparisons[$sourceKey]
+    $parameter = $snapshotParametersByPath[[string]$source.ParameterPath]
+    $sourceFile = [string]$source.SourceFile
+    $sourceHash = if ($hashByFile.ContainsKey($sourceFile)) { $hashByFile[$sourceFile] } else { '' }
+    [pscustomobject]@{
+      SourceParameterPath = [string]$source.ParameterPath
+      SourceValue = [string]$source.SourceValue
+      SourceUnit = [string]$source.SourceUnit
+      SourceFile = $sourceFile
+      SourceSHA256 = $sourceHash
+      SourceLocation = [string]$source.SourceLocation
+      SnapshotParameterPath = if ($parameter) { $parameter.ParameterPath } else { '' }
+      SnapshotValue = if ($parameter) { $parameter.SnapshotValue } else { '' }
+      SnapshotUnit = if ($parameter) { $parameter.SnapshotUnit } else { '' }
+      ProfileStatus = if ($parameter) { $parameter.ProfileStatus } else { '' }
+      SnapshotSourceHint = if ($parameter) { $parameter.SnapshotSourceHint } else { '' }
+      ComparisonStatus = if ($parameter) { [string]$source.ComparisonStatus } else { 'Missing from snapshot' }
+      Comment = [string]$source.Comment
     }
-    $sourceFile = if ($existing) { [string]$existing.SourceFile } else { '' }
-    $sourceHash = if ($existing) { [string]$existing.SourceSHA256 } else { '' }
-    if (-not [string]::IsNullOrWhiteSpace($sourceFile) -and $hashByFile.ContainsKey($sourceFile)) {
-      $sourceHash = $hashByFile[$sourceFile]
+  }
+  Write-Utf8Lf -Path (Join-Path $reviewRoot 'table-to-snapshot-comparison.csv') -Lines ($tableRows | ConvertTo-Csv -NoTypeInformation)
+  $mappedSnapshotPaths = @{}
+  foreach ($tableRow in $tableRows | Where-Object { -not [string]::IsNullOrWhiteSpace($_.SnapshotParameterPath) }) {
+    $mappedSnapshotPaths[$tableRow.SnapshotParameterPath] = $true
+  }
+  $inactiveReferenceRows = foreach ($classificationKey in @($residualClassifications.Keys | Where-Object { $_.StartsWith("$($repository.Name)`n") } | Sort-Object)) {
+    $classification = $residualClassifications[$classificationKey]
+    $parameter = $snapshotParametersByPath[[string]$classification.ParameterPath]
+    if (-not $parameter) {
+      throw "$($repository.Name): snapshot residual classification does not match a snapshot parameter: $($classification.ParameterPath)"
+    }
+    [pscustomobject]@{
+      ParameterPath = $parameter.ParameterPath
+      ProfileStatus = $parameter.ProfileStatus
+      SnapshotValue = $parameter.SnapshotValue
+      SnapshotUnit = $parameter.SnapshotUnit
+      Classification = [string]$classification.Classification
+      Rationale = [string]$classification.Rationale
+    }
+  }
+  Write-Utf8Lf -Path (Join-Path $reviewRoot 'snapshot-residual-classifications.csv') -Lines ($inactiveReferenceRows | ConvertTo-Csv -NoTypeInformation)
+  $residualRows = foreach ($parameter in $snapshotParameters) {
+    $classificationKey = "$($repository.Name)`n$($parameter.ParameterPath)"
+    $isExplicitlyClassified = $parameter.OriginClassification -in @('Optimized', 'Database-derived', 'Assumed or implementation decision', 'Other recorded origin')
+    if ($parameter.ProfileStatus -ne 'Non-default override' -or $mappedSnapshotPaths.ContainsKey($parameter.ParameterPath) -or $isExplicitlyClassified -or $residualClassifications.ContainsKey($classificationKey)) {
+      continue
     }
     [pscustomobject]@{
       ParameterScope = $parameter.ParameterScope
       ParameterPath = $parameter.ParameterPath
-      SourceValue = if ($existing) { [string]$existing.SourceValue } else { '' }
-      SourceUnit = if ($existing) { [string]$existing.SourceUnit } else { '' }
-      SourceFile = $sourceFile
-      SourceSHA256 = $sourceHash
-      SourceLocation = if ($existing) { [string]$existing.SourceLocation } else { '' }
+      ProfileStatus = $parameter.ProfileStatus
       SnapshotValue = $parameter.SnapshotValue
       SnapshotUnit = $parameter.SnapshotUnit
       SnapshotSourceHint = $parameter.SnapshotSourceHint
-      ComparisonStatus = if ($hasSourceComparison) {
-        [string]$existing.ComparisonStatus
-      } elseif ($parameter.SnapshotSourceHint -match 'Source: ParameterIdentification') {
-        'Optimized'
-      } elseif ($existing) {
-        [string]$existing.ComparisonStatus
-      } else {
-        'Needs source extraction'
-      }
-      Comment = if ($existing) { [string]$existing.Comment } else { '' }
+      OriginClassification = $parameter.OriginClassification
+      ResidualStatus = if ($parameter.OriginClassification -eq 'Publication-derived') { 'Publication-derived override not mapped from source table' } else { 'Override has no explicit origin or source-table mapping' }
     }
   }
-  Write-Utf8Lf -Path $comparisonFile -Lines ($comparisonRows | ConvertTo-Csv -NoTypeInformation)
+  Write-Utf8Lf -Path (Join-Path $reviewRoot 'snapshot-residuals.csv') -Lines ($residualRows | ConvertTo-Csv -NoTypeInformation)
+  foreach ($obsoleteFile in @('snapshot-parameters.csv', 'parameter-comparison.csv', 'parameter-issues.md', 'table-mapping-candidates.csv', 'observed-data-provenance.csv', 'coverage.md')) {
+    $obsoletePath = Join-Path $reviewRoot $obsoleteFile
+    if (Test-Path -LiteralPath $obsoletePath) {
+      Remove-Item -LiteralPath $obsoletePath -Force
+    }
+  }
 
-  $provenance = Import-Csv -LiteralPath $provenanceFile
-  $resultFiles = Get-ChildItem -LiteralPath (Join-Path $repository.FullName 'Evaluation/re_output/SimulationResults') -Filter '*.csv' -File
-  $coverageLines = @(
-    "# $($repository.Name) Review Coverage",
-    '',
-    "1. Observed-data files: $($provenance.Count)",
-    "2. Simulation mappings: $($mapping.SimulationMappings.Count)",
-    "3. Simulation result files: $($resultFiles.Count)",
-    "4. Distinct study labels: $(@($provenance.StudyLabel | Sort-Object -Unique).Count)",
-    "5. Snapshot parameters: $($snapshotParameters.Count)",
-    "6. Parameters requiring source extraction: $(@($comparisonRows | Where-Object { $_.ComparisonStatus -eq 'Needs source extraction' }).Count)",
-    '',
-    '## Route coverage',
-    '',
-    '| Route | Observed-data files |',
-    '| --- | ---: |'
-  )
-  $coverageLines += $provenance | Group-Object Route | Sort-Object Name | ForEach-Object { "| $($_.Name) | $($_.Count) |" }
-  $coverageLines += @('', '## Formulation coverage', '', '| Formulation | Observed-data files |', '| --- | ---: |')
-  $coverageLines += $provenance | Group-Object Formulation | Sort-Object Name | ForEach-Object { "| $($_.Name) | $($_.Count) |" }
-  $coverageLines += @('', '## CYP2D6 coverage', '', '| Group | Observed-data files |', '| --- | ---: |')
-  $coverageLines += $provenance | Group-Object CYP2D6Group | Sort-Object Name | ForEach-Object { "| $($_.Name) | $($_.Count) |" }
-  $unresolved = @($provenance | Where-Object { $_.ReviewStatus -ne 'Complete' }).Count
-  $coverageLines += @('', '## Provenance completion', '', "Rows still requiring source or metadata confirmation: $unresolved")
-  Write-Utf8Lf -Path (Join-Path $reviewRoot 'coverage.md') -Lines $coverageLines
-
-  $exactMatches = @($comparisonRows | Where-Object { $_.ComparisonStatus -eq 'Exact match' }).Count
-  $unitConvertedMatches = @($comparisonRows | Where-Object { $_.ComparisonStatus -eq 'Unit-converted match' }).Count
-  $documentedOptimizations = @($comparisonRows | Where-Object { $_.ComparisonStatus -eq 'Documented optimization' })
-  $optimizedParameters = @($comparisonRows | Where-Object { $_.ComparisonStatus -in @('Optimized', 'Documented optimization') })
-  $unexplainedMismatches = @($comparisonRows | Where-Object { $_.ComparisonStatus -eq 'Unexplained mismatch' })
-  $parameterUnresolved = @($comparisonRows | Where-Object { $_.ComparisonStatus -eq 'Needs source extraction' }).Count
+  $exactMatches = @($tableRows | Where-Object { $_.ComparisonStatus -eq 'Exact match' }).Count
+  $unitConvertedMatches = @($tableRows | Where-Object { $_.ComparisonStatus -eq 'Unit-converted match' }).Count
+  $documentedOptimizations = @($tableRows | Where-Object { $_.ComparisonStatus -eq 'Documented optimization' })
+  $unexplainedMismatches = @($tableRows | Where-Object { $_.ComparisonStatus -eq 'Unexplained mismatch' })
+  $missingFromSnapshot = @($tableRows | Where-Object { $_.ComparisonStatus -eq 'Missing from snapshot' })
   $parameterIssueLines = @(
-    "# Local Review Issues: $($repository.BaseName -replace '-Model$', '')",
+    "# Local Review: $($repository.BaseName -replace '-Model$', '')",
     '',
-    'GitHub posting is not permitted for this review. These are local issue drafts only.',
+    'This is a source-table-first comparison. Snapshot-wide parameter enumeration is not an approval gate.',
     '',
-    '## Parameter-comparison status',
+    '## Source-table comparison',
     '',
-    "1. In-scope parameters: $($comparisonRows.Count)",
+    "1. Source-table rows: $($tableRows.Count)",
     "2. Exact matches: $exactMatches",
     "3. Unit-converted matches: $unitConvertedMatches",
-    "4. Optimized parameters: $($optimizedParameters.Count)",
+    "4. Documented optimizations: $($documentedOptimizations.Count)",
     "5. Unexplained mismatches: $($unexplainedMismatches.Count)",
-    "6. Still needing source extraction: $parameterUnresolved"
+    "6. Source-table rows missing from snapshot: $($missingFromSnapshot.Count)",
+    "7. Non-default snapshot residuals: $($residualRows.Count)",
+    "8. Classified inactive reference values: $($inactiveReferenceRows.Count)"
   )
-  if ($documentedOptimizations.Count -gt 0) {
-    $parameterIssueLines += @('', '## Optimized parameters with a literature comparison', '')
-    $issueNumber = 1
-    foreach ($optimization in $documentedOptimizations) {
-      $parameterIssueLines += @(
-        "$issueNumber. ``$($optimization.ParameterPath)``",
-        "   - Literature starting value: $($optimization.SourceValue) $($optimization.SourceUnit) at $($optimization.SourceLocation) in $($optimization.SourceFile)",
-        "   - Optimized snapshot value: $($optimization.SnapshotValue) $($optimization.SnapshotUnit)",
-        "   - $($optimization.Comment)"
-      )
-      $issueNumber++
-    }
-  }
   if ($unexplainedMismatches.Count -gt 0) {
     $parameterIssueLines += @('', '## [Review] Parameter issues: source discrepancies', '')
     $issueNumber = 1
     foreach ($mismatch in $unexplainedMismatches) {
       $parameterIssueLines += @(
-        "$issueNumber. ``$($mismatch.ParameterPath)``",
+        "$issueNumber. ``$($mismatch.SourceParameterPath)``",
         "   - Source: $($mismatch.SourceValue) $($mismatch.SourceUnit) at $($mismatch.SourceLocation) in $($mismatch.SourceFile)",
         "   - Snapshot: $($mismatch.SnapshotValue) $($mismatch.SnapshotUnit)",
         "   - $($mismatch.Comment)"
@@ -369,27 +333,12 @@ foreach ($repository in $repositories) {
       $issueNumber++
     }
   }
-  if ($parameterUnresolved -gt 0) {
-    $parameterIssueLines += @(
-      '',
-      '## [Review] Traceability: remaining source extraction',
-      '',
-      "1. $parameterUnresolved in-scope values are not yet linked to a table or other stable publication location.",
-      '2. This is a traceability gap. It is not, by itself, evidence of a numerical discrepancy.',
-      '3. Issue route: Local review record.'
-    )
+  if ($missingFromSnapshot.Count -gt 0 -or $residualRows.Count -gt 0) {
+    $parameterIssueLines += @('', '## [Review] Snapshot residuals', '', '1. See `snapshot-residuals.csv` for non-default active values that are neither source-table mapped nor explicitly classified.', '2. Issue route: Local review record.')
   }
-  if ($unresolved -gt 0) {
-    $parameterIssueLines += @(
-      '',
-      '## [Review] Traceability: observed-data provenance',
-      '',
-      "1. $unresolved observed-data records still need source locations or structured study metadata.",
-      '2. Issue route: Local review record.'
-    )
-  }
-  $parameterIssueLines += @('', '## Passed parameter checks', '', "1. $($exactMatches + $unitConvertedMatches) table-backed parameter values match after permitted publication rounding or explicit unit conversion.", "2. $($optimizedParameters.Count) parameter value(s) are labelled as optimized. A literature source comparison is included only when one is available.")
-  Write-Utf8Lf -Path (Join-Path $reviewRoot 'parameter-issues.md') -Lines $parameterIssueLines
+  $parameterIssueLines += @('', '## Passed parameter checks', '', "1. $($exactMatches + $unitConvertedMatches) source-table rows match after permitted publication rounding or explicit unit conversion.")
+  Write-Utf8Lf -Path (Join-Path $reviewRoot 'parameter-review.md') -Lines $parameterIssueLines
 }
 
 & (Join-Path $PSScriptRoot 'strict-cross-repo-comparison.ps1') -RepositoryRoot $RepositoryRoot
+& (Join-Path $PSScriptRoot 'check-rendered-plots.ps1') -RepositoryRoot $RepositoryRoot
