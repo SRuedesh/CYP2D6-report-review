@@ -4,6 +4,8 @@
 cross-repository-expression-profile-comparison.csv
 source-parameter-table-mappings.csv
 literature_source_hashes_round3.md
+literature/CU07_PO_40_ATO_SD_PVB_IM_184*.csv
+literature/CU07_PO_80_ATO_MD_PVB_IM_184*.csv
 __pycache__/
 
 # Temporary files
