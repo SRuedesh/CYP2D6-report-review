@@ -83,6 +83,7 @@ Before a review starts, update `repository_links.md` with one active review-targ
 8. Verify bidirectional reference integrity. Every in-text citation must resolve to one reference-list entry, and every reference-list entry must be cited or explicitly labelled background-only. Citation author-year keys must match the bibliographic entry.
 9. Validate all table-of-contents, cross-section, citation, figure, and internal Markdown links. Require unique, consistent anchor identifiers and a valid target for every link.
 10. Require consistent scientific notation, unit spacing, compound and metabolite names, and defined abbreviations. Treat these as automated lint findings unless they change scientific interpretation.
+11. Spell-check human-readable snapshot fields. Check `Name`, `Description`, `Title`, `Caption`, `Label`, and `Comment` with the shared OSP wordlists. Exclude identifiers, paths, URLs, units, and numerical values. Do not treat a technical spelling as an error without checking the compound-specific and global wordlists.
 
 ## 4.3 Local Render Required Checks
 
@@ -104,6 +105,7 @@ Store generated review records only in the ignored `Evaluation/review/` folder o
 5. `parameter-review.md` contains grouped local issue drafts when the review instructions do not permit GitHub posting.
 6. `tmp/review-source-text/` contains page-marked local text extracts used to locate manuscript and supplement evidence.
 7. `rendered-plot-check.md` records mapping, Markdown, and available-PDF plot checks.
+8. `snapshot-spelling.md` records the extracted human-readable snapshot fields checked by the shared spell checker.
 
 Generate or refresh these records with `reviews/run-review-pipeline.ps1`. They are review evidence and must not be copied into report inputs or artifacts.
 

@@ -342,3 +342,4 @@ foreach ($repository in $repositories) {
 
 & (Join-Path $PSScriptRoot 'strict-cross-repo-comparison.ps1') -RepositoryRoot $RepositoryRoot
 & (Join-Path $PSScriptRoot 'check-rendered-plots.ps1') -RepositoryRoot $RepositoryRoot
+& (Join-Path $PSScriptRoot 'check-snapshot-spelling.ps1') -RepositoryRoot $RepositoryRoot
