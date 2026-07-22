@@ -14,6 +14,7 @@ The parent-model table below is a source catalogue. Before reviewing a repositor
 | Ketoconazole-Model | [evaluation](https://github.com/SRuedesh/Ketoconazole-Model/tree/evaluation) | `91d24c1075a17d122039fe37dadc893d9e1af987` | `Ketoconazole-Model.json` | [Markdown](https://github.com/SRuedesh/Create-Qualification-Reports/blob/SRuedeshKetoconazole-Model-26/Ketoconazole/Ketoconazole_evaluation_report.md) · [PDF](https://github.com/SRuedesh/Create-Qualification-Reports/blob/SRuedeshKetoconazole-Model-26/Ketoconazole/Ketoconazole_evaluation_report.pdf) | Online | 2026-07-22 |
 | Paroxetine-Model | [evaluation](https://github.com/SRuedesh/Paroxetine-Model/tree/evaluation) | `42e7f0eeb22588afbff74fdf1b5c27f744aabb0c` | `Paroxetine-Model.json` | [Markdown](https://github.com/SRuedesh/Create-Qualification-Reports/blob/SRuedeshParoxetine-Model-24/Paroxetine/Paroxetine_evaluation_report.md) · [PDF](https://github.com/SRuedesh/Create-Qualification-Reports/blob/SRuedeshParoxetine-Model-24/Paroxetine/Paroxetine_evaluation_report.pdf) | Online | 2026-07-22 |
 | Metoprolol-Model | [evaluation2](https://github.com/SRuedesh/Metoprolol-Model/tree/evaluation2) | `c16fb746829e4e38707947bedbfe489048c2bc38` | `Metoprolol-Model.json` | [Markdown](https://github.com/SRuedesh/Create-Qualification-Reports/blob/SRuedeshMetoprolol-Model-24/Metoprolol/Metoprolol_evaluation_report.md) · [PDF](https://github.com/SRuedesh/Create-Qualification-Reports/blob/SRuedeshMetoprolol-Model-24/Metoprolol/Metoprolol_evaluation_report.pdf) | Online | 2026-07-22 |
+| DDGI-CYP2D6 | [qualification-cyp2d6-split](https://github.com/SRuedesh/DDGI-CYP2D6/tree/qualification-cyp2d6-split) | `093b04991ab744d5b46c920d248a7c8663441b4d` | `Qualification/Input/qualification_plan.json` | [Markdown](https://github.com/SRuedesh/Create-Qualification-Reports/blob/14e02ed6863a1601a972edce0a1942dcf34eecac/CYP2D6/report.md) · [PDF](https://github.com/SRuedesh/Create-Qualification-Reports/blob/14e02ed6863a1601a972edce0a1942dcf34eecac/CYP2D6/report.pdf) | Online | 2026-07-22 |
 
 ### Maintaining active mappings
 
@@ -39,9 +40,9 @@ The parent-model table below is a source catalogue. Before reviewing a repositor
 
 ## Qualification
 
-| Repository | Source | Fork | Current branch |
-| --- | --- | --- | --- |
-| DDGI-CYP2D6 | https://github.com/Open-Systems-Pharmacology/DDGI-CYP2D6 | — | `qualification-cyp2d6-split` |
+| Repository | Source | Fork | Current branch | Rendered artifacts |
+| --- | --- | --- | --- | --- |
+| DDGI-CYP2D6 | https://github.com/Open-Systems-Pharmacology/DDGI-CYP2D6 | https://github.com/SRuedesh/DDGI-CYP2D6 | [`qualification-cyp2d6-split`](https://github.com/SRuedesh/DDGI-CYP2D6/tree/qualification-cyp2d6-split) | [Markdown](https://github.com/SRuedesh/Create-Qualification-Reports/blob/14e02ed6863a1601a972edce0a1942dcf34eecac/CYP2D6/report.md) · [PDF](https://github.com/SRuedesh/Create-Qualification-Reports/blob/14e02ed6863a1601a972edce0a1942dcf34eecac/CYP2D6/report.pdf) |
 
 ## DDI and DDGI scenarios
 
