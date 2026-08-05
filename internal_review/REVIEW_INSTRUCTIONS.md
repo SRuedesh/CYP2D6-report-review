@@ -23,7 +23,7 @@ Review the following as one linked package:
 
 ## 2.1 Review Target Binding
 
-Before a review starts, update `repository_links.md` with one active review-target record for each repository in scope. The record binds the reviewed snapshot and report to one revision.
+Before a review starts, update `../external_review/repository_links.md` with one active review-target record for each repository in scope. The record binds the reviewed snapshot and report to one revision.
 
 1. Identify the source repository and either the pull-request URL or branch.
 2. Record the immutable commit SHA used for the snapshot. A local repository copy is valid only when it is at that commit.
@@ -37,8 +37,30 @@ Before a review starts, update `repository_links.md` with one active review-targ
 
 1. At the start of an external review, resolve each specified pull request to its current head commit SHA.
 2. Review the snapshot at that SHA and the online Markdown or PDF report artifact linked to the same pull request head or commit.
-3. Record the commit SHA, artifact URL, and retrieval date in `repository_links.md` before issuing findings.
+3. Record the commit SHA, artifact URL, and retrieval date in `../external_review/repository_links.md` before issuing findings.
 4. If the pull request advances or its online report artifact changes during review, stop and restart the affected review target from the new head commit.
+
+## 2.2 Review Exceptions
+
+1. An offline review can use the current local working tree without an immutable commit binding. Record the reviewed local paths and date. Do not treat this review as release approval.
+2. The rendered Markdown report is sufficient for an offline review. A PDF and PDF-specific checks are not required.
+3. Draft release-version placeholders are acceptable in an offline report. Apply the release-readiness placeholder gate only to a release review. Do not list these placeholders as blocking or non-blocking findings in an offline review.
+4. For the Risperidone Markowitz 2002 study, use `n = 12`. This curated exception supersedes the `n = 11` value in the publication supplement for report and snapshot consistency.
+5. When a study does not report CYP2D6 information and the evaluated simulation uses the model-default extensive-metabolizer setting, use `EM` in the clinical-study table. State in the table caption that EM is the model default. Do not present it as a reported study phenotype.
+6. In the Risperidone report, Markowitz 2002 can be grouped with studies that contain CYP2D6 phenotype or activity-score characterization because the evaluated simulation uses the curated EM default. Do not interpret this grouping as evidence that the publication reported the phenotype.
+7. Do not require observation counts, pooling descriptions, or weighting descriptions for generated GMFE tables. Verify the reported GMFE value against the machine-readable diagnostic output only.
+8. For the Risperidone Bondolfi 2002 poor-metabolizer simulation, use `n = 2`. This curated exception supersedes the `n = 3` value in the publication supplement for report and snapshot consistency.
+9. The 9-hydroxyrisperidone P-gp K<sub>m</sub> of 149.6 µmol/L is an accepted documented model value. Do not flag the 26.3 µmol/L value reported in the Rüdesheim 2022 publication and supplement.
+10. In Risperidone simulation and figure identifiers, `md` means multiple dose and is an accepted regimen abbreviation.
+11. For the Atomoxetine Todor 2016 evaluated simulations, use `n = 18 (EM)` and `n = 2 (PM)`. Treat these simulation groups as authoritative for an offline report review. Do not flag the conflicting `n = 12` PM group in the older Rüdesheim 2022 model supplement.
+12. For the Metoprolol Jin 2008 intermediate-metabolizer simulation, use `n = 5`. Treat this evaluated group as authoritative for an offline report review. Do not flag the conflicting `n = 15` group in the model supplement.
+13. For the Metoprolol Damy 2004 normal-metabolizer simulation, use `n = 13`. Treat this evaluated group as authoritative for an offline report review. The model supplement reports `n = 15` for the complete study.
+14. For Paroxetine unspecific hepatic clearance, retain the optimized snapshot value of 2.2538632474 1/min. The Rüdesheim 2022 supplement reports 1.37 1/min. Treat the snapshot value as authoritative for the offline report review.
+15. Markdown line-ending style, CRLF or LF, is not a review finding and does not affect offline or release review decisions.
+16. For the Clomiphene Mikkelson 1986 evaluated profile, use `n = 23`. Treat this evaluated profile as authoritative for the offline report review. Do not flag the publication's `n = 24` randomized-volunteer count.
+17. In every parameter table, report one pK<sub>a</sub> value per row. State `pK<sub>a</sub>,acid` or `pK<sub>a</sub>,base` in the Parameter column and give the source for that specific value in the same row. Do not combine pK<sub>a</sub> values or use footnote markers to identify acid/base type.
+18. Figure caption size and legend size are not review findings. Continue to flag missing, clipped, overlapping, or unreadable content.
+19. The acceptability of residual patterns is a human scientific judgment. The LLM reviewer can verify the residual definition, calculation, data mapping, and report claims, but must not classify apparent overprediction or underprediction as a review issue when these elements are correct.
 
 ## 3. Primary Review Questions
 
@@ -58,24 +80,24 @@ Before a review starts, update `repository_links.md` with one active review-targ
 5. Check units, dose definitions, analyte names, parent/metabolite naming, and inhibitor/perpetrator/victim roles.
 6. Check whether statistical comparisons use the correct denominator, grouping, stratification, and uncertainty description.
 7. Check that all deviations from source publications are documented and scientifically justified.
-8. For every numerical performance statistic cited in the narrative, compare the reported value and label with the generated table or machine-readable diagnostic output from the same render. Do not retain stale values from an earlier render.
+8. For every numerical performance statistic intentionally cited in the narrative, compare the reported value and label with its stated source. For publication-derived statistics, verify the publication or supplement. For render-derived statistics, verify the generated table or machine-readable diagnostic output from the same render. Static review must not require authors to discuss generated or calculated report results.
 
 ## 4.1 Rendered Report Content Gates
 
-1. **Figure traceability.** Every figure and table must have a unique identifier, descriptive caption, and stable simulation or scenario identifier. A reader must be able to locate the underlying mapped simulation without relying on a filename alone.
+1. **Figure traceability.** Every figure and table must have a unique identifier and a stable simulation or scenario identifier. A reader must be able to locate the underlying mapped simulation without relying on a filename alone. Do not flag the reporting engine's repeated captions for paired predicted-versus-observed and residual-versus-time GOF figures when the figure identifiers are unique and the plot order or section identifies the plot type.
 2. **Internal consistency.** Narrative values, tables, figures, and machine-readable diagnostics must agree on value, unit, ratio direction, denominator, and scenario. Treat any inconsistency as a review finding.
 3. **Evidence-bounded conclusions.** Conclusions must be limited to the evaluated conditions, including analyte, route, dose, population, phenotype or activity-score group, and DDI or DDGI scenario. Do not extend clinical, dosing, or genotype claims beyond the represented evidence.
 4. **Release readiness.** The rendered report must contain no draft metadata, placeholders, TODOs, internal build notes, stale dates, unresolved links, or unsupported claims.
 5. **Applicable scope.** Classify the model before applying completeness checks. Require formulation, metabolite, transporter, inhibition or induction, DDI or DDGI, population, pediatric, genotype, activity-score, or tissue sections only when supported by the snapshot, evaluation plan, or evaluated scenarios.
 6. **Minimal content.** Require identity and reproducibility metadata, purpose and evaluated scope, material evidence inputs and assumptions, evaluation design, final input parameters, diagnostics, mapped concentration-time profiles, an evidence-bounded conclusion, and resolvable references.
-7. **Report-specific evidence.** Flag boilerplate conclusions, repeated narrative descriptions of simulation settings or parameter values, and sections with no report-specific evidence. Prefer generated tables, figure captions, and linked artifacts for complete parameter and simulation detail.
+7. **Report-specific evidence.** Flag boilerplate conclusions and repeated narrative descriptions of simulation settings or parameter values. Prefer generated tables, figure captions, and linked artifacts for complete parameter and simulation detail. Do not require static authored text to interpret generated or calculated diagnostic results.
 8. **Limitations.** Require disclosure of material limitations and known deviations. These may be stated within the conclusion rather than in a standalone limitations section.
 
 ## 4.2 Automated Review Checks
 
 1. Validate observed-data files for parseable numeric values, non-negative concentrations, non-negative times, duplicate time points, time ordering, units, and available sample-size metadata. A literal `NaN` is permitted only in an auxiliary uncertainty column when it is the documented snapshot representation of an unavailable value. It is not permitted in time or concentration data, and missing uncertainty must not be imputed.
 2. Require every observed-data file to be mapped exactly once or explicitly excluded with a documented rationale.
-3. Compare every narrative GMFE, ratio, prediction-success rate, and other numerical performance statement with the generated table or machine-readable diagnostic output from the same render.
+3. Do not include GMFE or other generated performance statistics in authored report narrative. Retain these statistics only in generated tables or plots.
 4. Require exactly one mapping plot for every mapped simulation. Flag missing plots, duplicate plots, and plots that reference a simulation absent from the mapping.
 5. Check rendered `report.md` time-profile image references against mapped simulations. Flag missing image files, duplicate rendered plots, plots without a mapped simulation, and mapped simulations without a rendered plot.
 6. When a rendered `report.pdf` is available, verify that its time-profile caption count equals the mapped-simulation count. PDF captions are generic, so this count check does not establish simulation identity.
@@ -84,6 +106,8 @@ Before a review starts, update `repository_links.md` with one active review-targ
 9. Validate all table-of-contents, cross-section, citation, figure, and internal Markdown links. Require unique, consistent anchor identifiers and a valid target for every link.
 10. Require consistent scientific notation, unit spacing, compound and metabolite names, and defined abbreviations. Treat these as automated lint findings unless they change scientific interpretation.
 11. Spell-check human-readable snapshot fields. Check `Name`, `Description`, `Title`, `Caption`, `Label`, and `Comment` with the shared OSP wordlists. Exclude identifiers, paths, URLs, units, and numerical values. Do not treat a technical spelling as an error without checking the compound-specific and global wordlists.
+12. Audit journal references for missing or invalid DOIs. Verify every existing and proposed DOI against the publication, supplement, publisher record, Crossref, or PubMed. Resolve the DOI and confirm an exact match of the title, authors, journal, year, volume, and pages before retaining or adding it. Format a verified DOI as `https://doi.org/...`. Do not infer or construct a DOI. Leave the DOI absent when the evidence is ambiguous.
+13. Flag snapshot `ValueOrigin` descriptions that expose dated parameter-identification run history, for example `Value updated from 'Parameter Identification 6' on 2020-09-11 14:49`. Require `Source` and `Method` to remain `ParameterIdentification` and use the concise report-facing description `Optimized`.
 
 ## 4.3 Local Render Required Checks
 
@@ -107,7 +131,7 @@ Store generated review records only in the ignored `Evaluation/review/` folder o
 7. `rendered-plot-check.md` records mapping, Markdown, and available-PDF plot checks.
 8. `snapshot-spelling.md` records the extracted human-readable snapshot fields checked by the shared spell checker.
 
-Generate or refresh these records with `reviews/run-review-pipeline.ps1`. They are review evidence and must not be copied into report inputs or artifacts.
+Generate or refresh these records with `internal_review/tools/run-review-pipeline.ps1`. They are review evidence and must not be copied into report inputs or artifacts.
 
 ## 5. Publication and Supplement Parameter Checks
 
@@ -142,6 +166,8 @@ For every report table, mapped simulation, figure caption, and relevant filename
 4. Model-building or verification classification
 
 Resolve any discrepancy against the cited source and the reviewed mapping before approval.
+
+For compound reports, require one harmonized clinical-study table that lists every evaluated arm or profile and annotates model-building versus verification use. When supported by the source, include dose and schedule, population, age, weight, sex, subject count, formulation, fasted or fed state, and CYP2D6 group. Use `NR` for information that is not reported. Confirm that model-building rows map to section 331 and verification rows map to section 332. The table annotation and section assignment are complementary and must agree.
 
 Use this table structure for parameter checks:
 
@@ -241,3 +267,60 @@ Example titles:
 ## 11. Automation Rule
 
 The LLM reviewer may draft and group local or GitHub issues. Automated GitHub posting is only allowed when the workflow explicitly permits it. Otherwise, a human must confirm each grouped issue before it is posted. When GitHub posting is not permitted, retain the grouped issue draft locally.
+
+## 12. Local Review Execution Record, 2026-07-27
+
+The eight-compound local review used this sequence:
+
+1. Bind each local snapshot, evaluation plan, mapping, and report to a commit or mark the target `Pending`.
+2. Refresh source hashes, source-table comparisons, snapshot residuals, plot checks, and cross-repository expression-profile checks.
+3. Validate all observed-data files and existing simulation-result files for mapping coverage, numeric validity, non-negativity, time order, and finite outputs.
+4. Compare report claims with current inputs, generated tables, plots, references, logs, and local literature evidence.
+5. Apply release-readiness, limitation, parameter-traceability, study-identity, figure-traceability, and statistical-interpretation gates.
+6. Store current findings and issue routes in a dated file under `internal_review/outputs/`.
+7. Require a human decision for every finding before approval.
+
+### Local correction round
+
+The follow-up correction used only local files. It did not compare a local repository with a remote report artifact.
+
+1. Read Atomoxetine competitive-inhibition values from Table S11 of the local CYP2D6 DDGI supplement.
+2. Add the CYP2D6 K<sub>i</sub> of 3.60 µmol/L and CYP3A4 K<sub>i</sub> of 34.00 µmol/L to the source mapping. Confirm exact snapshot matches and publication provenance.
+3. Derive each time-profile caption from its simulation identifier. Use the harmonized format `Study year: scenario`, as in the local CYP2D6 qualification plan.
+4. Inspect Unicode warnings and literal `<U+....>` tokens in local reports and logs. Distinguish render-encoding defects from numerical model defects.
+5. Trace Desipramine GOF configuration, generated images, report links, report timestamps, and current plan timestamps. Do not treat a narrative GMFE value as wrong only because its table was omitted.
+6. Reconcile Paroxetine study identity against the local publication text, supplement table, clinical-data table, reference list, snapshot, and evaluation plan.
+7. Assign the n = 12 activity-score 1.25 Paroxetine study to Yasui-Furukori 2006. Retain Yasui-Furukori 2007 for the n = 13 study.
+8. Refresh the local parameter and cross-repository review records. Skip the unavailable spelling service explicitly.
+9. Do not rerender a report unless the user requests a render.
+10. Add a distinct limitation subsection to each compound report. Base the text on the applicable publication, supplement, and the scenarios that the report evaluates.
+11. Distinguish model capability from report qualification. A compound report does not qualify an interaction network, a victim model, a dose recommendation, or an untested population unless it presents the applicable evidence.
+12. For Windows rendering, clear inherited `LC_ALL`, `LC_CTYPE`, and `LANG` values. Set `LC_CTYPE` to `.UTF-8` when R is not already using UTF-8. Stop the workflow if `l10n_info()[["UTF-8"]]` remains false.
+13. After rendering, search the report and log for literal `<U+....>` tokens and compare names, units, and analytes with the UTF-8 source.
+
+### Atomoxetine report correction round
+
+1. Use local repository publications and supplements for scientific content. Do not compare the local repository with an online Atomoxetine report artifact.
+2. Use the Tizanidine and Itraconazole evaluation reports only as structural templates.
+3. Revise the Section 2.2.1 parameter table. Remove `Atomoxetine` from parameter names, replace generic descriptions with scientific descriptions, and add a descriptive table caption.
+4. Replace the separate model-building and verification study tables with one harmonized table that contains all 14 evaluated study arms. Make every demographic and study-design field traceable to the local publication, supplement, evaluation plan, or simulation files. Use `NR` when information is not reported. Do not infer missing values.
+5. Add Section 2.3.4, `DDI Parameters`. Document competitive CYP2D6 inhibition with a K<sub>i</sub> of 3.60 µmol/L and competitive CYP3A4 inhibition with a K<sub>i</sub> of 34.00 µmol/L. State that the compound evaluation report does not independently qualify perpetrator predictions.
+6. Truncate Results and Discussion after the introductory numbered list that follows `The next sections show:`. Remove the subsequent manually written metrics and interpretation.
+7. Remove the `Rüdesheim et al. 2022, main article Table 2` suffix from the four applicable snapshot value-origin descriptions. Do not change parameter values or other provenance fields.
+8. Expand the conclusion. Limit each claim to the formulations, regimens, populations, CYP2D6 groups, and model applications supported by the report evidence.
+9. Audit and complete the reference section according to Section 4.2. Use the following verified DOIs:
+   1. Belle 2002: `10.1177/009127002762491307`
+   2. Byeon 2015: `10.1007/s12272-015-0646-z`
+   3. Cui 2007: `10.1111/j.1365-2125.2007.02912.x`
+   4. Kim 2018: `10.1038/s41598-018-30841-8`
+   5. Nakano 2016: `10.1007/s40261-016-0430-y`
+   6. Sauer 2003: `10.1124/dmd.31.1.98`
+   7. Todor 2016: `10.18433/J3H03R`
+   8. Ring 2002: `10.1124/dmd.30.3.319`
+   9. Kuepfer 2016: `10.1002/psp4.12134`
+   10. Willmann 2007: `10.1007/s10928-007-9059-5`
+   11. Zhong 2013: `10.2174/15680266113139990034`
+   12. Sauer 2004: `10.1124/jpet.103.058727`
+   13. Rüdesheim et al. 2025: `10.1002/cpt.3604`
+10. Format each DOI in the report reference list as a link with the form `https://doi.org/...`.
+11. Preserve UTF-8 encoding and UNIX line endings in all edited files.

@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-  [string]$RepositoryRoot = (Join-Path (Split-Path $PSScriptRoot -Parent) 'repos'),
+  [string]$RepositoryRoot = (Join-Path (Split-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) -Parent) 'repos'),
   [string]$OutputFile = (Join-Path $PSScriptRoot 'cross-repository-expression-profile-comparison.csv')
 )
 
