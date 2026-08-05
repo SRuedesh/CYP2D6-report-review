@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-  [string]$RepositoryRoot = (Join-Path $PSScriptRoot '..\..\repos')
+  [string]$RepositoryRoot = (Join-Path $PSScriptRoot '..\..\..\repos')
 )
 
 Set-StrictMode -Version Latest
@@ -39,7 +39,12 @@ $failedRepositories = [Collections.Generic.List[string]]::new()
 
 foreach ($repository in $repositories) {
   $reviewRoot = Join-Path $repository.FullName 'Evaluation\review'
-  $mappingFile = Get-ChildItem -LiteralPath (Join-Path $repository.FullName 'Evaluation\re_input\temp') -Recurse -Filter 'mapping.json' -File |
+  $tempRoot = Join-Path $repository.FullName 'Evaluation\re_input\temp'
+  if (-not (Test-Path -LiteralPath $tempRoot)) {
+    Write-Warning "$($repository.Name): generated input directory is unavailable"
+    continue
+  }
+  $mappingFile = Get-ChildItem -LiteralPath $tempRoot -Recurse -Filter 'mapping.json' -File |
     Select-Object -First 1
   if (-not $mappingFile) {
     Write-Warning "$($repository.Name): no generated mapping.json found"

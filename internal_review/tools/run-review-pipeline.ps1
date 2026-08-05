@@ -1,11 +1,12 @@
 [CmdletBinding()]
 param(
-  [string]$RepositoryRoot = (Join-Path (Split-Path $PSScriptRoot -Parent) 'repos'),
-  [string]$PythonExecutable = $env:REVIEW_PYTHON
+  [string]$RepositoryRoot = (Join-Path (Split-Path (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent) -Parent) 'repos'),
+  [string]$PythonExecutable = $env:REVIEW_PYTHON,
+  [switch]$SkipSpellingCheck
 )
 
 $ErrorActionPreference = 'Stop'
-$workspaceRoot = Split-Path $PSScriptRoot -Parent
+$workspaceRoot = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 $literatureRoot = Join-Path $workspaceRoot 'literature'
 $pdfExtractor = Join-Path $PSScriptRoot 'extract-pdf-text.py'
 $parameterMappingFile = Join-Path $PSScriptRoot 'source-parameter-table-mappings.csv'
@@ -205,14 +206,6 @@ foreach ($repository in $repositories) {
   $reviewRoot = Join-Path $repository.FullName 'Evaluation/review'
   New-Item -ItemType Directory -Force -Path $reviewRoot | Out-Null
 
-  $mappingFile = Get-ChildItem -LiteralPath (Join-Path $repository.FullName 'Evaluation/re_input/temp') -Recurse -Filter 'mapping.json' -File |
-    Select-Object -First 1
-  if (-not $mappingFile) {
-    Write-Warning "$($repository.Name): no generated mapping.json found"
-    continue
-  }
-
-  $mapping = Get-Content -LiteralPath $mappingFile.FullName -Raw | ConvertFrom-Json
   Write-Utf8Lf -Path (Join-Path $reviewRoot 'source-hashes.csv') -Lines ($hashRecords | ConvertTo-Csv -NoTypeInformation)
 
   $snapshotFile = Get-ChildItem -LiteralPath $repository.FullName -Filter '*.json' -File |
@@ -342,4 +335,6 @@ foreach ($repository in $repositories) {
 
 & (Join-Path $PSScriptRoot 'strict-cross-repo-comparison.ps1') -RepositoryRoot $RepositoryRoot
 & (Join-Path $PSScriptRoot 'check-rendered-plots.ps1') -RepositoryRoot $RepositoryRoot
-& (Join-Path $PSScriptRoot 'check-snapshot-spelling.ps1') -RepositoryRoot $RepositoryRoot
+if (-not $SkipSpellingCheck) {
+  & (Join-Path $PSScriptRoot 'check-snapshot-spelling.ps1') -RepositoryRoot $RepositoryRoot
+}

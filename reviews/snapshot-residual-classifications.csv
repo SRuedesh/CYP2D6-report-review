@@ -1,5 +1,0 @@
-"Repository","ParameterPath","Classification","Rationale"
-"Atomoxetine-Model","Compound|Atomoxetine|Lipophilicity|ChemAxon|Lipophilicity","Inactive reference value","Alternative ChemAxon reference value. Not the qualified model's default lipophilicity selection."
-"Atomoxetine-Model","Compound|Atomoxetine|Lipophilicity|Mohan 2015|Lipophilicity","Inactive reference value","Alternative Mohan 2015 reference value. Not the qualified model's default lipophilicity selection."
-"Paroxetine-Model","Compound|Paroxetine|Lipophilicity|ChemAxon|Lipophilicity","Inactive reference value","Alternative ChemAxon reference value. Not the qualified model's default lipophilicity selection."
-"Paroxetine-Model","Compound|Paroxetine|Lipophilicity|Zhong 2014|Lipophilicity","Inactive reference value","Alternative Zhong 2014 reference value. Not the qualified model's default lipophilicity selection."

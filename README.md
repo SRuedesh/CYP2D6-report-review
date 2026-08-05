@@ -4,17 +4,11 @@ Review infrastructure for CYP2D6 drug-drug-gene interaction qualification report
 
 ## Contents
 
-- **REVIEW_INSTRUCTIONS.md** — Review methodology, checklist, and issue-routing conventions
-- **literature/** — Source manuscripts and supplements used as evidence during review
-- **reviews/** — Pipeline scripts and review tools (past run outputs are git-ignored)
-- **review-source-text/** — Extracted text from source PDFs for evidence lookup
+1. `external_review/` contains the independent-review instructions and active review-target bindings.
+2. `internal_review/` contains internal-review instructions and reusable pipeline tools.
+3. `literature/` contains source manuscripts and supplements.
+4. `review-source-text/` contains page-marked source extracts.
 
-## Structure
+## Running the internal pipeline
 
-- `reviews/` contains the review pipeline (`run-review-pipeline.ps1`), comparison scripts, and extraction tools. Per-model review outputs (`*_review.md`, `review_round*.md`) and past CSV outputs are git-ignored.
-- `review-source-text/` contains page-marked text extracts from source PDFs used during evidence lookup.
-- `tmp/` contains temporary working files (git-ignored).
-
-## Running the pipeline
-
-Review records are generated with `reviews/run-review-pipeline.ps1`. See `REVIEW_INSTRUCTIONS.md` for details.
+Run `internal_review/tools/run-review-pipeline.ps1`. Store generated review outputs outside this repository or in an ignored run-specific folder.

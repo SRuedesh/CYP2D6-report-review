@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-  [string]$RepositoryRoot = (Join-Path $PSScriptRoot '..\..\repos'),
+  [string]$RepositoryRoot = (Join-Path $PSScriptRoot '..\..\..\repos'),
   [string[]]$RepositoryNames = @(),
   [switch]$SkipSpellcheck
 )
